@@ -1,0 +1,46 @@
+{
+  "symbol": "IEF",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "IEF.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "dcaf57f82c901a86a97b66269a76b4b72d092a92e53f02b971b653cadc3c6899",
+      "retrieved_utc": "2026-12-19T22:17:01.659324+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "f631cf5157b2a77b924f21633c07903f743211bdc5e3ef4916230113a873312c"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "e065821eb2038a77533a22ea91b68daa44a23dcb3643af29202cd2ec1dfdd345"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "3636d1d107cfd651c7a1f3df541eea59c7959dc5f7eaea4495c3c48c9bb99db5"
+    }
+  },
+  "dividends": 252,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 46273105.73883057
+}

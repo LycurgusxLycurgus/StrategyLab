@@ -1,0 +1,46 @@
+{
+  "symbol": "XLP",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "XLP.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "84f3934e6654df9062cd3e07909d712baf638c61f922b86c5328b35c75bf3c9e",
+      "retrieved_utc": "2026-12-19T22:16:56.414871+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "08d9e07b004a73eab2777e30e5b31e76a6a3f637cb6fd3faf355c53c085b88ac"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "bde020fb6da36f25aa729dbdf1c203ddb6c234a92ae09ad23ba616bf5a98809b"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "0008c5de2dd8bf2cb1abc9c01382186deb097838431a42f64c3fd98cd6b808e1"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 139316808.7360382
+}

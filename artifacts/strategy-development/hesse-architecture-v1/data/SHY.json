@@ -1,0 +1,46 @@
+{
+  "symbol": "SHY",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "SHY.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SHY?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "8166b1d9d8c5b7c48f30ee3e7ccb593b19c324725c3a34d7d1f32cd6053669fd",
+      "retrieved_utc": "2026-12-19T22:16:53.839811+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "d90653dca05c7174dc6358eb8faa39223e142552fd70d905f724c3ed88089d96"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "840b390398170fe8767c70a4e78547e6e91ae4a1382c21cc06ca5dfe0e3ded23"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "fd07b9d69bcd699b18f0f970c2876915914f1287dc0e24e377c9ddb09efedc89"
+    }
+  },
+  "dividends": 251,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 62725322.05505371
+}

@@ -1,0 +1,515 @@
+STRATEGYLAB  /  HESSE                                      19 DICIEMBRE 2026
+INVESTIGACIÓN ECONÓMICA DE LAS FASES 1–3
+============================================================================
+
+DECISIÓN
+
+Ningún proceso produjo una estrategia que mantuviera los requisitos de
+rentabilidad y riesgo al pasar a datos posteriores. El objetivo económico
+sigue pendiente. Mantener las fases oficiales. No promover ni optimizar
+ninguna de estas estrategias.
+
+La mejor ganancia observada después de costes fue de 6.364,68 USD en QQQ.
+Esa regla ya había perdido 14,06 USD bajo estrés en la validación anterior.
+Elegirla ahora aprovecharía el conocimiento del resultado final.
+
+Dos candidatas pasaron los filtros numéricos locales antes de abrir el
+periodo posterior. Las dos perdieron. La segunda, además, procedía de una
+regla que había fallado en su mercado de origen.
+
+                          Validación         Periodo posterior
+  Mercado y regla         Neto base        Neto base      Bajo estrés
+  QQQ     A01              +2.152,80          −12,90         −350,48 USD
+  LTCUSDT A02              +3.383,94       −2.360,68       −2.935,35 USDT
+
+  72 pruebas de regla y mercado              71 secuencias finales distintas
+      |
+      +-- 55 positivas en desarrollo
+      +-- 37 positivas en validación
+      +-- 33 positivas en datos posteriores
+      |       17 positivas en validación y después
+      |       11 positivas bajo estrés en ambos periodos
+      |        0 de esas 11 en los dos mercados reservados
+      |
+      +--  2 finalistas numéricas reproducidas con otro programa
+               0 confirmadas. No hay ganador económico.
+
+Los tres primeros recuentos se hicieron sobre las mismas 72 pruebas. Una
+regla rechazada siguió calculándose con fines diagnósticos y no recuperó
+su elegibilidad. Ninguna cifra suma dólares con USDT.
+
+Qué merece otro ensayo. Mantendría Phase 1 como control. Probaría una
+asignación adaptativa con una plaza para refutar la propuesta principal.
+A08 escogió más reglas con beneficios en ambos periodos, pero en mercados
+reservados perdió un 0,64 % de mediana y un 1,07 % bajo estrés. Aún no se
+justifica sustituir el proceso vigente.
+
+
+1  QUÉ PASÓ CON LAS DOS FINALISTAS
+----------------------------------------------------------------------------
+
+Cada cuenta empezó con 100.000 unidades de la moneda de cotización. Las
+órdenes buscaban unos 10.000 por posición, sin apalancamiento. Los retornos
+son acumulados sobre toda la cuenta. La caída máxima incluye el mínimo de
+cada barra durante la posición y compara con máximos de equity al cierre.
+
+                          QQQ                        LTCUSDT
+                       2015–19       2020–25      2022–23       2024–25
+  Operaciones               34            43           26            48
+  Bruto con dividendos   2.356,35       241,89     4.066,03    −1.115,57
+  Comisión                  68,00        86,00       524,69       957,78
+  Coste de ejecución       135,55       168,79       157,41       287,33
+  Ganancia neta          2.152,80       −12,90     3.383,94    −2.360,68
+  Retorno neto               2,15 %     −0,01 %       3,38 %     −2,36 %
+  Neto bajo estrés       1.881,70      −350,48     3.069,13    −2.935,35
+  Factor de beneficio        2,70        1,00*        3,31        0,51
+  Aciertos                  70,59 %     51,16 %      65,38 %     41,67 %
+  Media por operación       63,32       −0,30       130,15      −49,18
+  Caída máxima               1,94 %      1,70 %       1,28 %      3,17 %
+  Sharpe diario anualizado   0,68        0,00         1,33       −1,06
+  Tiempo en mercado          5,41 %      5,70 %       1,78 %      3,28 %
+
+  * El valor sin redondear es 0,9954. El neto es negativo.
+
+QQQ · A01_low_dislocation · L04, registro de un operador · M02
+
+Comprar en la siguiente apertura si el cierre queda más de 1,5 desviaciones
+poblacionales por debajo de la media de los diez mínimos diarios, incluido
+el de hoy. Salir en la apertura dos sesiones después de entrar. La idea
+procede de James Altucher y de una comprobación publicada en 2009. La salida
+fija es una decisión de este estudio. La regla original tenía otra salida.
+
+El programa independiente reprodujo las 81 operaciones de desarrollo y las
+34 de validación. Después, la ventaja bruta se redujo a 5,63 USD por operación.
+Las fricciones medias fueron de 5,93 USD. La comparación contra retrocesos
+menos extremos también empeoró. El intervalo del 95 % para la media neta
+posterior fue de −41,42 a +36,23 USD. La pérdida fue pequeña, pero tampoco
+hay evidencia de una ventaja que compense los costes. Mantener la asignación
+pasivamente habría producido 23.866,16 USD con una caída del 7,15 % y una
+exposición mucho mayor.
+
+LTCUSDT · A02_print_demand · L15, incentivos · M03
+
+En tres velas de cuatro horas, exigir más del 55 % del volumen ejecutado por
+compradores agresivos y un tamaño medio por transacción superior al de las
+42 velas anteriores. Esperar una vela completa después de la señal, comprar
+en la apertura siguiente y salir tres velas después. La hipótesis era que
+los grandes compradores continuarían ejecutando órdenes divididas. Los datos
+registran transacciones, sin identificar al comprador ni su cantidad pendiente.
+
+Ya perdía 1.115,57 USDT antes de costes en confirmación. La primera mitad
+perdió 1.226,21 netos y la segunda 1.134,47. El intervalo del 95 % por
+operación fue de −114,99 a +22,76 USDT. La compra pasiva ganó 626,66 USDT
+con una caída del 11,48 %. En ADAUSDT, origen de la regla, la validación
+perdió 1.721,07 USDT. La aplicación a LTC es una comprobación local de
+portabilidad fallida. Al exigir éxito en origen, sólo QQQ era admisible.
+
+La prueba de horarios revisada arrojó p = 0,675 para QQQ y 0,777 para LTC.
+Las dos candidatas superan ampliamente el máximo de 0,025 previsto para dos
+pruebas. Ni una interpretación más permisiva con p = 0,05 cambia la decisión.
+
+
+2  DÓNDE APARECIERON GANANCIAS
+----------------------------------------------------------------------------
+
+Mejor resultado posterior por mercado, elegido con conocimiento del periodo.
+Sirve para investigar el fallo de selección. Ninguna fila es una recomendación.
+
+  Mercado   Regla                        Validación    Posterior    Estrés     DD
+  ETHUSDT   CTRL_quiet_turn                 −2.294       +3.067     +1.875   3,16 %
+  QQQ       CTRL_session_loss                 +575       +6.365     +5.324   1,80 %
+  ADAUSDT   CTRL_PulseCarry                 −7.646       +5.715     +4.975   2,61 %
+  XRPUSDT   A02_week_cross                  +1.361       +5.829     +5.165   4,82 %
+  IWM       A02_inventory_bid                 +899       +3.195     +2.449   1,86 %
+  GLD       A01_monthly_cash_cycle            +715       +4.846     +4.314   0,91 %
+  LTCUSDT   CTRL_FridayWindow                 +528       +2.387     +1.144   7,16 %
+  TLT       A01_monthly_cash_cycle            +179         +950       +417   2,22 %
+
+Las tres primeras columnas económicas son importes redondeados en USD para
+fondos y USDT para cripto. Estrés y DD corresponden al periodo posterior.
+DD es la caída con costes base. De las 72 pruebas, 42 ganaron antes de
+costes, 33 después y 29 con ejecución adversa en el periodo posterior.
+
+Tres resultados merecen conservarse con sus limitaciones.
+
+  QQQ. Tras perder más del 1 % diario con mayor presión durante la sesión
+  que antes de la apertura, comprar al día siguiente y mantener tres sesiones.
+  En confirmación produjo 132 operaciones, PF 1,60 y 48,22 USD por operación.
+  El control horario original permitía solapamientos. Al exigir el mismo
+  régimen de una sola posición, ningún desplazamiento fue válido. Faltan un
+  control viable y una muestra nueva. La validación adversa fue negativa.
+
+  GLD. Comprar después del primer cierre que cruza el día 25 del mes desde
+  una fecha anterior y salir seis sesiones después. En confirmación hubo
+  67 operaciones, PF 2,34 y 72,33 USD netos por operación. El intervalo del
+  95 % fue de +19,63 a +129,20 USD. La validación anterior falló estabilidad
+  y precisión. Una prueba de horarios recalculada después dio 0,0495 frente
+  al 0,056 inicial. La corrección no permite volver a elegir esta regla.
+  Comprar y mantener produjo 15.879 USD con una caída mayor, del 2,74 %.
+
+  XRPUSDT. Tras un cierre por encima del máximo de las 42 velas anteriores,
+  mantener doce velas. En confirmación hubo 55 operaciones y PF 1,47. El
+  intervalo por operación va de −145,82 a +430,67 USDT. La validación dependió
+  de una operación y falló en una mitad. Una media atractiva oculta ese riesgo.
+
+
+3  QUÉ PROCESO APROVECHÓ MEJOR EL PRESUPUESTO
+----------------------------------------------------------------------------
+
+Cada proceso recibió tres plazas por instrumento, 24 en total. Las columnas
+son medianas por plaza, no retornos de una cartera. La última columna cuenta
+plazas positivas bajo estrés tanto en validación como en el periodo posterior.
+
+  Proceso                    Valid.   Posterior   Estrés    Caída   Dos veces
+  CTRL  Phase 1 actual       −0,12 %    +1,07 %   +0,11 %   2,85 %     2/24
+  A01   Torneo por fuente    +0,45 %    −0,20 %   −0,51 %   2,37 %     3/24
+  A02   Mecanismo primero    +0,19 %    −0,46 %   −0,66 %   2,36 %     6/24
+  A03   Datos primero        +0,64 %    +0,29 %   −0,24 %   2,20 %     6/24
+  A05   Señal frente a rival +0,64 %    −0,16 %   −0,58 %   2,78 %     5/24
+  A06   Prueba adversa       +0,55 %    +0,29 %   −0,24 %   2,23 %     5/24
+  A08   Asignación adaptable +0,58 %    +0,61 %   +0,01 %   2,48 %     6/24
+
+Las siete filas dieron cero descubrimientos confirmados por 24 plazas.
+Los valores de A06 son los registrados inicialmente. Su revisión está en
+el apartado 6. Las medianas de validación y confirmación usan periodos de
+longitud diferente. Las comparaciones pertinentes son entre procesos dentro
+del mismo periodo y mercado.
+
+Se compararon tres procesos de descubrimiento y cuatro políticas de selección
+que reutilizan los mismos candidatos. Sería engañoso presentarlos como
+siete investigaciones independientes de principio a fin.
+
+  CTRL, A01 y A02 investigaron por separado usando el mismo mandato. A01
+  dio a cada fuente viable una oportunidad y fusionó duplicados antes de
+  seleccionar. A02 registró las motivaciones de los participantes antes de
+  buscar evidencia. Ningún investigador conoció los resultados de los demás.
+
+  A03 ordenó por ventaja bruta de desarrollo frente a horarios desplazados.
+  A05 usó diferencia neta por barra frente al rival. A06 penalizó la peor
+  mitad y la dependencia de la mejor operación. A08 reservó dos plazas a
+  candidatas fuertes bajo el peor de tres criterios por barra, neto base,
+  neto adverso y ventaja sobre horarios desplazados. La tercera plaza buscó
+  otra fuente principal. Se eliminaron duplicados y mecanismos repetidos.
+  La asignación se adaptó al panel de desarrollo de cada instrumento. No se
+  entrenó una política que aprendiera a invertir capital entre mercados.
+
+Por qué cambiaron los resultados. Los tres equipos de IWM convergieron en
+liquidez mensual, ventas con volumen y ruptura de máximos. En QQQ, dos
+produjeron exactamente las mismas fechas de entrada y salida de la semana
+de vencimientos. Proponer desde más fuentes aportó pocas decisiones nuevas.
+Cuatro procesos eligieron la misma finalista de QQQ y otros cuatro, la misma
+de LTC. Los siete no aportan siete votos independientes.
+
+Antes de reservar LTC y TLT, cuatro procesos empataban con una candidata
+numérica. A08 ganó el desempate por mediana bajo estrés en los seis mercados
+iniciales, +0,071 % frente a +0,055 % de A03. En los dos mercados reservados,
+A08 ganó en tres de seis plazas, con mediana de −0,64 % y −1,07 % bajo estrés.
+Ninguna de las seis ganó bajo estrés en ambas ventanas. El control obtuvo
+−1,20 % y −1,47 %. La pérdida menor no basta para declarar superioridad.
+
+A08 rindió mejor en los fondos, con una mediana posterior de +0,99 % y
++0,56 % bajo estrés. En cripto cayó de +0,27 % a −0,22 %. El control tuvo
+la mayor mediana posterior del conjunto, pero sólo dos resultados positivos
+bajo estrés en las dos ventanas. La clasificación cambia según el criterio
+y el mercado. El objetivo primario quedó empatado en cero. Con cero
+diferencias de descubrimientos no hay prueba de superioridad. El protocolo
+pedía más de medio descubrimiento extra por encargo y una prueba pareada
+con al menos siete diferencias independientes. Dos reservas son insuficientes.
+
+
+4  QUÉ INFORMACIÓN RESULTÓ ÚTIL
+----------------------------------------------------------------------------
+
+Resultado descriptivo por origen de las propuestas. Se mantienen las
+repeticiones entre activos y entre equipos para que los totales cuadren.
+La tercera columna cuenta validación y confirmación positivas bajo estrés.
+
+  Fuente principal                     Pruebas   Ambas    Mediana posterior
+  L01 Literatura académica                 18       1          +0,45 %
+  L04 Registros de operadores               2       0          −2,62 %
+  L07 Precios y volumen                    11       1          +1,79 %
+  L08 Flujos de transacciones                7       1          −0,38 %
+  L14 Reglas del mercado                    2       0          −1,23 %
+  L15 Incentivos y obligaciones            32       8          −0,19 %
+
+L07 tuvo la mayor mediana y L15 el mayor número de resultados positivos
+repetidos. L15 también recibió más oportunidades. Su mezcla de buenas y
+malas ideas produjo una mediana negativa. Los mecanismos, las fuentes y los
+mercados variaron juntos. No se puede atribuir causalmente el resultado a
+una fuente por la etiqueta que recibió.
+
+  Método principal                      Pruebas   Ambas    Mediana posterior
+  M02 Aislar el efecto                     19       1          −0,01 %
+  M03 Partir del mecanismo                 32       8          −0,19 %
+  M05 Microestructura                       7       1          −0,38 %
+  M06 Mecánica institucional                1       0          −1,23 %
+  M08 Evento de calendario                  1       0          −1,23 %
+  M09 Condición de régimen                  3       1          −1,31 %
+  M10 Descomponer la regla                  5       0          +2,13 %
+  M11 Intentar refutarla                    4       0          +0,22 %
+
+El método M10 parece atractivo por la mediana y no repitió ningún resultado
+positivo bajo estrés en ambas ventanas. M06 y M08 describen la misma regla
+de calendario. La fecha es una aproximación al vencimiento y no recoge
+cambios por festivos. No se verificaron anuncios fechados ni libros de
+órdenes. M07 se probó como transferencia secundaria en cuatro mercados.
+M01 no tuvo una réplica íntegra de una estrategia original. Para M04 se
+evaluó selección en datos de desarrollo, sin búsqueda libre de patrones.
+M12 no se usó para combinar efectos sin respaldo independiente.
+
+Se revisaron los 17 canales en cada expediente de origen. Los dictámenes
+y las fuentes están en lanes.csv y proposals/. L02, L03, L05, L06, L09–13 y
+L16–17 quedaron como apoyo, ideas iniciales o exclusiones. No se demostró
+que sean inútiles. Faltaron datos verificables de profundidad, posiciones,
+vintages macroeconómicos, noticias fechadas y señales externas comparables.
+No se probaron A04, A07 ni A09 completos. Los identificadores son los del
+documento Hesse, distintos de los del estudio anterior sobre instrucciones.
+
+
+5  COSTES, DATOS Y LÍMITES DE LA PRUEBA
+----------------------------------------------------------------------------
+
+Se estudiaron 8 instrumentos, 4 encargos originales y 4 aplicaciones de
+reglas congeladas. El foco fue creación sistemática. No se estudió traducción
+de un bot en esta campaña. Sólo posiciones largas sin préstamo ni derivados.
+
+  Binance spot, 4 horas  ETHUSDT, ADAUSDT, XRPUSDT, LTCUSDT
+    Desarrollo 2019–2021 · validación 2022–2023 · confirmación 2024–2025
+    Comisión de 10 puntos básicos por lado y ejecución de 3 o 9 puntos.
+    El coste de ida y vuelta ronda el 0,26 % o el 0,38 % del importe.
+    Tras el cierre de señal se espera una barra completa para entrar.
+
+  Fondos de EE. UU., diarios  QQQ, IWM, GLD, TLT
+    Desarrollo 2005–2014 · validación 2015–2019 · confirmación 2020–2025
+    Comisión de 0,005 USD por acción con mínimo de 1 USD por orden. Fricción
+    de 2 o 6 puntos básicos por lado. Compra en la apertura siguiente. Se
+    abonan las distribuciones si se tenía la posición antes de la apertura
+    de la fecha exdividendo. Precios históricos normalizados por particiones.
+
+El tamaño se calculó al cierre de señal. La mayor entrada real del simulador
+fue de 13.908,55 USDT por salto de precio. El 10 % era un objetivo y no un
+límite garantizado. Se mantuvo el mismo presupuesto nominal, sin igualar la
+volatilidad de los activos. El efectivo ocioso no recibió intereses. Bajar
+exposición puede bajar la caída sin mejorar el pronóstico.
+
+Se conservaron 82.480 barras de ocho series. Las cuatro interrupciones en
+la serie de cada cripto están en desarrollo. Se usó la siguiente
+barra observada, sin fabricar precios. Ningún caso de validación o posterior
+atravesó esos huecos. En el archivo inicial, el indicador gaps exigía además
+un saldo positivo al quitar las operaciones afectadas. Un fallo de ese
+indicador en las dos últimas ventanas sólo refleja saldo no positivo.
+
+La auditoría contó 412 lados de operación que superaron el 1 % del volumen
+de toda la vela. El peor llegó al 11,05 % en ADA. La disponibilidad de
+liquidez al comienzo de una barra sigue sin verificarse. Las tarifas de
+referencia sirven para escenarios y no acreditan costes históricos reales.
+Nueve entradas de IWM anteriores a la partición de 2005 equivaldrían a lotes
+históricos fraccionarios. Las cifras de ese tramo son aproximaciones.
+
+Coste de investigación. Doce expedientes originales con ocho consultas
+web declaradas cada uno, 96 en total, incluidos reintentos, sin contar
+las verificaciones de coordinación. Cuatro expedientes por proceso de
+origen. Después se reutilizaron las reglas sin modificar parámetros. Los
+selectores compartieron hasta nueve propuestas y tres plazas por mercado.
+No se compraron datos. No hay medición fiable de gasto en tokens ni de coste
+monetario total. La igualdad de plazas y del panel computado no garantiza
+igual gasto de descubrimiento ni cuatro investigaciones adicionales gratuitas.
+
+Se ejecutaron 72 reglas-contexto, cada una con rival, tres ventanas y dos
+escenarios de costes. Son 864 filas económicas más 16 de revisiones. En el
+escenario base se registraron 14.314 operaciones principales y 17.396 de
+rivales. No se cuentan las mismas operaciones con estrés como más evidencia.
+Dos implementaciones independientes conciliaron 63.420 registros contando
+ambos costes, con error neto inferior a 0,000001 por operación. La repetición
+local completa con comprobaciones tardó 81,35 segundos. Recalcular una ventana
+ya abierta sirve para verificar el programa y no constituye evidencia nueva.
+
+
+6  CÓMO SE INTENTÓ MEJORAR Y QUÉ SE CORRIGIÓ
+----------------------------------------------------------------------------
+
+La regla de QQQ perdió hasta 688,08 USD en una operación de desarrollo.
+Se probaron dos cambios estructurales manteniendo el mismo tamaño y salida.
+Ya se conocía la validación del padre, por lo que sus resultados son
+exploratorios. Ningún cambio consumió el periodo final de la regla original.
+
+  Regla de QQQ                     Desarrollo   Validación   Estrés validación
+  Padre congelado                   +1.799,82    +2.152,80      +1.881,70
+  Nuevo mínimo y recuperación         +908,98      −241,59        −329,08
+  Volumen máximo en diez sesiones   −1.614,99    +1.162,48        +947,35
+
+Esperar una recuperación redujo la actividad a once operaciones de validación.
+Exigir un máximo de volumen dejó 27 y perdió 990,32 USD frente al padre en
+esa ventana. Se descartaron ambos cambios. No se ajustó ningún umbral.
+
+La revisión corrigió estas deficiencias sin cambiar los precios ni las reglas.
+
+  • El proveedor devolvió un dividendo de TLT anterior al inicio solicitado.
+    Se excluyó antes de medir. Una suma inicial de consola mezcló la estrategia
+    con su rival. Se conciliaron por identificador y escenario por separado.
+  • La primera revisión de QQQ falló antes de operar al desplazar una serie
+    lógica. Se corrigió el tipo del relleno durante el calentamiento y se
+    repitieron los pilotos. Los resultados previos coincidieron byte a byte.
+  • El comparador de horarios bajo estrés reutilizaba costes base. Se recalculó
+    con el coste correspondiente en las 880 filas. Usar metrics_reviewed.csv.
+    Los importes, caídas y filtros base nunca dependieron de ese error.
+  • El control inicial muestreó 499 desplazamientos con reemplazo. Podía
+    reutilizar horarios o crear solapamientos al envolver el calendario.
+    El control revisado enumera desplazamientos distintos sin colisiones.
+    En cuatro reglas finales no quedó ninguno. Se indica como no disponible.
+    Se conserva el dictamen inicial y se informa la sensibilidad aparte.
+  • A06 dividió el beneficio de cada mitad por la exposición completa. La
+    corrección usó la exposición de cada mitad y cambió dos de 24 plazas,
+    en ETH y GLD. No cambió la selección en reserva ni el resultado de cero
+    confirmaciones. A06_review.csv preserva ambas decisiones. La corrección
+    posterior no pretende ser una nueva prueba independiente.
+
+Criterios fijados antes de observar beneficios. Se exigió una señal de
+desarrollo al menos prometedora. En validación y confirmación hacían falta
+20 operaciones sin solapamiento y ocho meses activos, retorno mínimo de
+0,25 %, expectativa positiva, PF de al menos 1,15 si había pérdidas,
+resultado positivo al elevar costes y al quitar la mejor operación, ambas
+mitades positivas, caída adversa de hasta 8 %, y ventajas sobre rival y
+horarios alternativos. El límite inferior del 95 % de la media debía superar
+cero. Se usaron 2.000 remuestreos circulares de bloques de operaciones con
+semilla guardada y longitud igual a la raíz cuadrada del recuento redondeada
+hacia arriba. El máximo p de horario en validación fue 0,05. La corrección
+para las dos finalistas exigía 0,025 en confirmación.
+
+Los bloques aproximan dependencia. Cada periodo se reinicia con 64 barras
+de calentamiento y deja al final 32 barras sin señales nuevas. El control
+de horarios desplaza por semanas de cripto o grupos de cinco sesiones, con
+posibles cambios del día de la semana al envolver el periodo. Las pruebas
+son históricas. Los mismos mercados comparten ciclos, parte de la literatura
+ya había visto los primeros años y la selección de activos tiene sesgo de
+supervivencia. Se verificaron los datos y la lógica. No se puede certificar
+que un modelo nunca conociera historias públicas. La confirmación es posterior
+y separada dentro del estudio, no prospectiva. No se tocó la reserva oficial
+de StrategyLab ni se usaron cotizaciones de 2026.
+
+
+7  PROPUESTA PARA LAS FASES 1–3, PENDIENTE DE REVISIÓN
+----------------------------------------------------------------------------
+
+Mantendría la separación entre descubrir, comparar y reproducir. Cambiaría
+primero la manera de controlar los errores que alteraron decisiones reales.
+
+  FASE 1   Registrar la fuente y el mecanismo antes de proponer una regla.
+           Agrupar por mecanismo, fechas y órdenes. Verificar que el rival
+           puede generar suficientes eventos sin solapamientos. Separar la
+           evidencia del mercado de origen de la del mercado de destino.
+      |
+      v
+  FASE 2   Ejecutar una base fija y un rival con idéntica contabilidad.
+           Desglosar movimiento bruto, retraso, distribución, comisión y
+           ejecución. Medir capacidad por operación, no sólo volumen medio.
+           Si el efecto bruto desaparece, volver a investigar el mecanismo.
+           Si sólo desaparece el neto, revisar fills y costes observables.
+           Mantener visible el historial de descartes y de cambios.
+      |
+      v
+  FASE 3   Congelar una base y exigir que otro motor reproduzca cada orden.
+           Abrir una sola vez el periodo reservado para juzgar la decisión.
+           Separar las tablas de diagnóstico de las candidatas admisibles.
+           Una transferencia exige resultados en el origen y el destino.
+           Si falla la confirmación, volver a Fase 1 sin recalibrar en ella.
+
+La hipótesis para el próximo ensayo es una asignación de tres plazas. Una
+para el mejor efecto neto bajo estrés, otra para una explicación independiente
+y la tercera para una alternativa que pueda refutar a la primera. Compararla
+con el control actual y con A08 bajo idéntico coste medido. No convertir
+esta propuesta en la arquitectura oficial sin una confirmación nueva.
+
+Próximas tres preguntas concretas, todavía sin probar.
+
+  1. QQQ. ¿Se recupera una liquidación concentrada en la última hora si
+     se compra después de observar la subasta y descontar el salto nocturno?
+     Comparar con caídas de igual tamaño repartidas durante la sesión.
+  2. GLD. ¿Aporta información el calendario real de liquidación de fondos
+     frente a fechas fijas de fin de mes? Usar calendarios publicados antes
+     de cada decisión y comparar con semanas de igual día y volatilidad.
+  3. Cripto. ¿La desaparición de presión vendedora precede una recuperación
+     ejecutable a precios de compra y venta registrados? Comparar con días
+     de idéntico descenso donde persiste el desequilibrio. Limitar tamaño
+     por profundidad observada y probar por separado origen y destino.
+
+Para que el nuevo ensayo sea decisivo faltan cotizaciones y profundidad
+fechadas, un presupuesto de cómputo contabilizado por proceso y periodos
+nuevos que nadie elija mirando esta tabla. No se recomienda iterar sobre
+los periodos consumidos. Las ventas en corto, otras frecuencias y la
+traducción de estrategias quedan fuera de este primer diseño.
+
+
+8  REPRODUCIR Y AUDITAR
+----------------------------------------------------------------------------
+
+Raíz de trabajo
+  C:\Users\Fran\source\repos\StrategyLab
+  master · 004373f17f8abff0b8feaee790e4150df80de174, con cambios locales previos.
+
+Carpeta de la investigación
+  artifacts/strategy-development/hesse-discovery-20261219/
+
+En PowerShell, desde el equipo con el repositorio y las instantáneas locales
+
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  Set-Location 'artifacts\strategy-development\hesse-discovery-20261219'
+  python -B tests.py
+  python -B campaign.py verify
+  python -B children.py
+  python -B report_tables.py
+  python -B reviews/corrected.py
+  python -B reviews/dashboard.py
+
+Para examinar una estrategia, su fuente y su rival en una sola ventana
+
+  python -X utf8 -B inspect_rule.py QQQ A01_low_dislocation confirm
+  python -X utf8 -B inspect_rule.py LTCUSDT A02_print_demand confirm
+  python -X utf8 -B inspect_rule.py GLD A01_monthly_cash_cycle confirm
+
+Versión utilizada de Python 3.11 con NumPy 2.2.6. Las simulaciones se ejecutan
+sin conexión. La lectura original de datos y fuentes públicas requirió red.
+Las instantáneas se conservan localmente. No se autoriza su redistribución.
+El motor de BTC de StrategyLab limita las velas a 5 y 15 minutos. Se usaron
+sus objetos Candle y Execution y un simulador aislado para los calendarios
+de 4 horas y diarios. No se registró ningún motor en la aplicación.
+
+Archivos decisivos
+
+  protocol.txt, lock.json         Criterios e identidades previos.
+  inputs/                         Encargo y copias oficiales verificadas.
+  proposals/                      Reglas, fuentes, cambios y alternativas.
+  data/*.json                     URLs, fechas, comprobaciones y SHA-256.
+  results/leader.json             Elección antes de LTCUSDT y TLT.
+  results/decision.json           Dos finalistas y código congelado.
+  results/phase3_replay.json      Conciliación por motor y ventana previa.
+  results/*_trades.csv            Cada orden simulada, precios y costes.
+  ledger.csv                      72 pruebas y requisitos incumplidos.
+  metrics_reviewed.csv            880 filas y comparadores corregidos.
+  liquidity.csv                   Capacidad y excepciones de ejecución.
+  architecture.csv                Métodos de selección y grupos.
+  selections.csv                  Las 168 plazas enlazadas a las pruebas.
+  lanes.csv, attribution.csv      Fuentes, motivos y resultados por canal.
+  child_rules.json                Cambios propuestos y criterio de rechazo.
+  A06_review.csv                  Auditoría del cálculo adverso.
+  Resultados-Hesse.html           Explorador local con filtros y curvas.
+
+En ledger.csv, p2 indica que pasó los requisitos numéricos locales. La
+columna qualified indica confirmación. La columna gaps de los motivos y
+las métricas originales de horario deben interpretarse con el apartado 6.
+Consultar los controles revisados en metrics_reviewed.csv. Los archivos
+originales están preservados para poder reconstruir la decisión inicial.
+
+Fuentes de mercado y costes consultadas el 19 de diciembre de 2026
+
+  https://github.com/binance/binance-public-data
+  https://data.binance.vision/
+  https://www.binance.com/en/fee/trading
+  https://www.interactivebrokers.com/en/pricing/commissions-stocks.php
+  https://query1.finance.yahoo.com/v8/finance/chart/QQQ
+  https://www.thestreet.com/markets/the-crash-of-06-what-now-10285250
+  https://www.cxoadvisory.com/technical-trading/testing-the-qqqq-crash-trade-trigger/
+
+Las URL exactas por símbolo y mes constan en los manifiestos. Los demás
+artículos, fechas, periodos vistos por sus autores y restricciones de uso
+figuran en sources dentro de cada propuesta. Las fases oficiales no cambiaron.

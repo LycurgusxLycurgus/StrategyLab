@@ -1,0 +1,45 @@
+{
+  "sources": [
+    "https://www.newyorkfed.org/research/epr/00v06n2/0007osle.html Osler (2000) tested dealer support levels in intraday FX. Yesterday's equity low and multi-day persistence are conjectures.",
+    "https://www.finance.martinsewell.com/stylized-facts/dependence/LoMacKinlay1990.pdf Lo and MacKinlay (1990) documented larger stocks leading smaller stocks. Equal-weight index confirmation of large-stock gains is a proposed proxy for diffusion.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S1386418101000246 Amihud (2002) measured illiquidity using absolute return per dollar volume. A short-lived individual impact shock is an extrapolation."
+  ],
+  "candidates": [
+    {
+      "id": "Reclaim",
+      "peer": "SELF",
+      "signal": "(l<lag(l,1)) & (c<lag(c,1)) & (c>lag(l,1))",
+      "rival": "(l<lag(l,1)) & (c<lag(c,1)) & (c<=lag(l,1))",
+      "hold": 3,
+      "parent": "2_2",
+      "diagnosis": "Recovery cleared all gates for six names but BAC trailed its rival by 94. A bounce within today's range can leave yesterday's support broken.",
+      "mechanism": "After trading below yesterday's low, recapturing it by the close may identify exhaustion of stop-driven selling while the stock is still down.",
+      "falsifier": "If breaks that remain below support match reclaimed breaks after costs, the level adds no useful discrimination. Loss size can confound the split.",
+      "costs": "Three opens require roughly 4.7 to 6 bp per interval to pay 14 to 18 bp. The initial bounce is unavailable at entry."
+    },
+    {
+      "id": "Diffusion",
+      "peer": "RSP",
+      "signal": "(c>lag(c,5)) & (c<lag(c,1)) & (ref>lag(ref,1))",
+      "rival": "(c>lag(c,5)) & (c<lag(c,1)) & (ref<=lag(ref,1))",
+      "hold": 5,
+      "parent": "3_Persistence",
+      "diagnosis": "Persistence cleared QCOM, AMZN and TXN but trailed rivals in BAC and GS. Continuity also lagged rivals across three technology and consumer names. Neither measures diffusion on a pullback.",
+      "mechanism": "If a weekly winner pauses while equal-weight equities advance, broader buying may be catching up to a common positive shock and sustain demand for the leader.",
+      "falsifier": "Comparable stressed performance during nonpositive RSP sessions rejects breadth confirmation. A rising index can also mask stock-specific bad news.",
+      "costs": "A five-open position needs 2.8 to 3.6 bp per interval to cover stress. Any catch-up before entry is lost."
+    },
+    {
+      "id": "Dislocation",
+      "peer": "SELF",
+      "signal": "(c<o) & (c<lag(c,1)) & (abs(c/lag(c,1)-1)/(c*v)>lag(mean(abs(c/lag(c,1)-1)/(c*v),20),1))",
+      "rival": "(c<o) & (c<lag(c,1)) & (abs(c/lag(c,1)-1)/(c*v)<=lag(mean(abs(c/lag(c,1)-1)/(c*v),20),1))",
+      "hold": 3,
+      "parent": "4_Intermediation",
+      "diagnosis": "Aggregate stress trailed rivals for QCOM, ORCL and GS despite positive stressed dollars. Market volatility can miss local depth shortages.",
+      "mechanism": "A down session with outsized price movement per dollar traded versus the previous month may indicate temporarily thin bids. Returning liquidity can undo part of the concession.",
+      "falsifier": "No stressed advantage over ordinary impact declines rejects the depth hypothesis. Permanent news and overnight repricing can also inflate measured impact.",
+      "costs": "The reversal must exceed 14 to 18 bp after the next open. Thin liquidity may raise actual slippage above this allowance."
+    }
+  ]
+}

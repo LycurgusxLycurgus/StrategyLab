@@ -1,0 +1,59 @@
+{
+  "symbol": "VLO",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "VLO.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VLO?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "5d756f2292f72e44de7b08f7cd05e0a68601f56bd2ad89d5a0586cbc78cdf602",
+      "retrieved_utc": "2026-12-20T01:50:01.301821+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "09b63175a7daeb30f2d9922c4b71d87855fdb4f8b61ffbd6dc787c0b1ae1a46c"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "05102ed7fee76807d5770682468e50b1f0bd9eb624fbe7fdc767fb7b7433f948"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "138e9dc902dc737bfe0d758373768bb4e94482934c2b994aaa304233ab4be4a4"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1134743400": {
+      "date": 1134743400,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    },
+    "1367501400": {
+      "date": 1367501400,
+      "numerator": 1094.0,
+      "denominator": 1000.0,
+      "splitRatio": "1094:1000"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 338822750.0
+}

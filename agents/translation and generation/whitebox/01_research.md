@@ -10,6 +10,17 @@ Read `AGENTS.md`, `agents/translation and generation/agents/codex_phase_operator
 
 Accept the requested strategy or methodology, asset set, market, execution timeframe and separate holding horizon, direction choices, execution/risk constraints, available data, sources, prior failure/component ledger and explicit research/testing authorization scope. Preserve explicit user choices. When timeframes or directions are unspecified, research and justify the most pertinent choices, then freeze a bounded comparison matrix before testing.
 
+## Architecture 1.0 | Research cycle
+
+Read and apply [Meta-phases](../agents/meta_phases.md). Carry the campaign record across attempts. Specify a finite comparison plan and the decision that would end research. New campaigns may propose the following starting order. Justify any substitution, omission or additional route against the input and budget. For one mandate use absolute gates without a population quota. Alternatives must fit the authorized scope and count as proposals within that mandate. If a faithful translation cannot support a complete batch, report the shortfall and request scope clarification before introducing adaptations. These routes supply ideas within complete batches. They do not prescribe a cycle count or satisfy the distinctness requirement on their own.
+
+- NI. Investigate a measurement adapted to this input. Select sources for causal availability, explanatory value, reproducibility and cost before comparing returns. Include a simple control.
+- C. Challenge the measurement with an independent construction addressing the same decision. State what the first approach may have missed and how to distinguish the explanations.
+- External research. When the inventory lacks information, formulate the missing fact and seek evidence beyond it. Verify source dates, provenance, rights, availability at decision time, implementation feasibility and incremental value. Separate supporting literature from tradable evidence.
+- Structural repair. Preserve a supported component, change the failed causal link, and specify a matched rival. For weak coverage investigate observability. For fragile net economics investigate friction or exposure. For apparent signal without incremental value challenge the proxy or abandon the mechanism. A change of threshold alone is not a new hypothesis.
+
+For each dossier distinguish inherited heuristics from input-specific research for both sources and methods. Record the prior failure or opportunity, alternative explanation, proposed change, expected economic effect, falsifier and cost. Keep a static inventory challenger when warranted. Reject forced novelty, repeated variants and quotas by route. Stop at the authorized boundary. Phase 1 may use existing evidence and specify economic tests but cannot generate new trading results.
+
 ## Task
 
 1. First determine whether the requested approach is already inherently systematic/mechanical or still requires discretionary judgment. State the evidence and unresolved subjective decisions. Keep this assessment separate from historical origin/operation metadata; a discretionary-origin formulation may already be completely mechanical.

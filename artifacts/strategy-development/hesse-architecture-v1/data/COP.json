@@ -1,0 +1,59 @@
+{
+  "symbol": "COP",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "COP.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COP?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "0cb20b938d93ab4738f5291314f8ea93b4e5486ee7544f260ce3cad0392bb3ba",
+      "retrieved_utc": "2026-12-20T01:49:59.195941+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "3a5ba5bf0ec7c3ac9690f38b206e37863ebc71f819efbc687a0e364ab335fa28"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "9d670f70d36497810dcfdebc2570ee9fa03bbe718d43c4881b7493842ba83be1"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "1e9f635a14d9b73c2f41fd90308d3c12138f4cc183a27908a28ca32df4125b8f"
+    }
+  },
+  "dividends": 92,
+  "splits": {
+    "1117719000": {
+      "date": 1117719000,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    },
+    "1335879000": {
+      "date": 1335879000,
+      "numerator": 1311791.0,
+      "denominator": 1000000.0,
+      "splitRatio": "1311791:1000000"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 558426487.4041557
+}

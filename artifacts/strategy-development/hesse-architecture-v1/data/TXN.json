@@ -1,0 +1,46 @@
+{
+  "symbol": "TXN",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "TXN.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TXN?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "d6a745345fa8eaa888bbfbe5b48262daf0a2f0070fa02eddff34100d95170130",
+      "retrieved_utc": "2026-12-20T01:50:01.333636+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "cd659b2d24a1fde331dc805310e201008f1197eae7236ac2b3f9a5af124aea00"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "1bad11618236124c581ab008d24ce36c24308489136fa45ebeabeecbaec31a71"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "033f168c6d6878be70c432a8b12c0912e0a12d28560c38d2b4b92c4112a33c68"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 339478290.25535583
+}

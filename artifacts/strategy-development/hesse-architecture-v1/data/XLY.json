@@ -1,0 +1,53 @@
+{
+  "symbol": "XLY",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "XLY.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "4125e39e0f927324349ed5b7edcb4f7285c42b3b6bf8cfa1991efa2a272fe077",
+      "retrieved_utc": "2026-12-19T22:16:55.728777+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "c6d7752331e509a99aed3c59f58b3f21c30b25cfa4fd283f3c6d107c512eb18c"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "c4fdcfb404bd63abeb270e0b6b563f74177f1ad969da93b8e9a080e722570444"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "4d24d7b852c81b756cca104b2d566465cfe72de4e92148bc19ee46c814a09420"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1764945000": {
+      "date": 1764945000,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 182795555.40008545
+}

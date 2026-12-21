@@ -1,0 +1,29 @@
+# Meta-phases | StrategyLab 1.0
+
+Apply this review to the authorized phase. For Phases 1–3 use the cycle contract below. Elsewhere audit and recommend only. Follow AGENTS.md, the phase operator and the active prompt. Keep the official schedule, approval boundaries, mandatory tests, scope, reserved windows and runtime states. This is a review instruction, never a new phase or an authorization. Do not modify prompts, start experiments, tune parameters or deploy by invoking this review.
+
+## Before collecting outcomes
+
+Write a campaign record. Name the real decision, user objective, immutable parent, economic unit, context list, information cutoffs and owner of each decision. Separate fixed constraints, checks that require evidence plus judgment, and open research questions. Label unresolved inputs. For translation, protect source fidelity and classify intentional adaptations separately. For creation, state what would falsify the economic mechanism.
+
+Freeze the denominator, favorable event, loss and cost limits, independent controls, chronological split, review band, veto conditions, ranking, planned looks, research cost ceiling and stopping conditions before scoring. Record who approved them. Justify the minimum favorable fraction from the user's decision, consequences of false acceptance, sample resolution and costs. If unspecified propose it for approval in the protocol. A stretch objective never licenses extra looks. With a single mandate use its absolute gates and a meaningful comparison, never manufacture a population by counting correlated variants. Maintain a separate proposal ledger even when the decision unit is a mandate.
+
+## Between cycles
+
+1. Reconcile all attempts with the frozen scope. Show numerator and denominator for mandates and for proposals separately. Count each mandate at most once, including failures and withdrawals in the denominator. Mark missing evidence as unresolved and block unsupported conclusions. Keep duplicates, repairs, discarded ideas, costs and consumed windows visible. Never convert a research exception into a hit.
+2. Apply the Signal review. Name the outcome that matters, what each proxy actually observes, its availability at decision time and the strongest alternative explanation. Compare against an appropriate rival, exposure and timing control and an ablation where feasible. Trace a concrete decision changed by the signal. If a proxy improves while the objective deteriorates, quarantine it, preserve the counterexample and specify a replacement test.
+3. Apply the Default review. Explain how a researcher could raise the score without improving the user's outcome. Check selective abstention, easier inputs, repeated looks, family duplication, optimistic costs, leakage, concentrated wins and favorable accounting. Show unconditional and conditional economics, risk and dependence. Challenge the favored choice independently when material. A passing checklist never substitutes for a judgment about economic value.
+4. Attribute the dominant failure using development evidence. Choose the next action by its expected information value, plausible net benefit, evidence still available and cost. Keep a useful parent as a control. Change the suspected cause and specify what would reverse the decision. If multiple things must change, disclose confounding and design a separating test. Never infer causal credit from a winning batch alone.
+5. Compare eligible parents and challengers under the frozen protocol, including a simple incumbent and the cost of doing more research. Preserve rank stability, economic dispersion and reversals across contexts. Prefer simplicity when differences are unresolved under the agreed uncertainty rule. Do not lock the first passing proposal merely because it passed. An additional cycle requires a distinct question and remaining authorization.
+
+## Stop, confirm and learn
+
+At each planned development checkpoint, stop searching when the approved minimum and mandatory comparison obligations are met. Freeze one selection or abstention per mandate. If below target, continue only while an authorized, informative test remains. At exhaustion record the shortfall and escalate, even if some individual bases qualify. Report the actual disposition of each mandate separately. Neither aggregate success nor failure overrides individual requirements.
+
+Repeated checkpoint data are development data. Any evidence informing a change is consumed. Use fresh chronological evidence for an independent test. Freeze the selection, code, source identities, accounting, alternatives and review decisions before release. Release a designated confirmation window once within its authorized phase. Never consume a later phase's reserve. If confirmation misses, record failure. Require a new prospectively authorized cohort or window for any revised claim. Running until a favorable draw is forbidden.
+
+## Durable output
+
+Append one versioned record per review to the campaign evidence. Include mandate and parent IDs, phase, cycle, prior prediction, source and method provenance, counterexample, largest decision error, retained and retired components, economic change after costs, risk, effort, remaining budget, data already seen, explicit next action, authority and falsifier. Link evidence sufficient for another thread to reconstruct the decision.
+
+When evidence accumulates across campaigns, compare the proposed policy change against the unchanged process under matched constraints. Report adverse cases and transfer separately. Track both accepted cases that failed and near misses that would have helped under a predeclared shadow protocol. Distinguish local repairs from transferable improvements. Propose a reversible prompt diff, affected phases, regression cases, rollback and review date. Save as a recommendation until explicitly approved. Preserve prior versions. Never teach a future phase to reuse a spent evaluation set.

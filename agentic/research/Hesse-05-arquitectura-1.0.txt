@@ -1,0 +1,305 @@
+STRATEGYLAB  /  HESSE 05                                       19 DIC 2026
+FASES 1–3  /  ARQUITECTURA 1.0
+==========================================================================
+
+DECISIÓN
+
+Adopté la versión 1.0 como procedimiento de investigación. Actualicé los
+tres prompts y añadí el metaprompt de revisión. La meta económica falló.
+No recomendaría pasar ninguna de estas estrategias directamente a fase 4.
+
+  Pregunta                                         Respuesta
+  ¿Comparar ciclos ayudó frente al primer acierto?   Sí, de 4 a 6 de 24.
+  ¿Llegamos al 60 % en validación inicial?           Sí, 13 de 16.
+  ¿Se mantuvo en la confirmación posterior?          No, 6 de 24 (25 %).
+  ¿Añadir el quinto ciclo lo resolvió?               No, 7 de 24 (29 %).
+  ¿Qué alternativa dio más aciertos?                 Solo la cuarta, 8 de 24.
+  ¿Qué selección dio mayor neto medio?               Cinco ciclos, 1.921 USD.
+  ¿Cuántas tienen evidencia estadística fuerte?      Ninguna.
+  ¿El criterio de excepción quedó validado?          No. Faltan casos limpios.
+
+El mayor riesgo fue confundir encontrar muchas bases aceptables en el
+pasado con saber cuáles funcionarán después. El porcentaje sirve para
+terminar la búsqueda. La decisión económica requiere una prueba posterior.
+
+  ENCARGO Y LÍMITES FIJADOS
+          |
+          v
+  1  ¿Qué explica el resultado?  NI → C → investigar o corregir
+          |                                ^
+          v                                |
+  2  ¿Mejora en dinero y riesgo? ── fallo identificado y presupuesto
+          |
+          +── meta pendiente sin prueba útil → registrar insuficiencia
+          |
+          v
+     congelar elección o abstención → comprobar con evidencia nueva
+          |
+          v
+  3  ¿Puede reproducirse la misma conducta y su economía?
+          |
+          +── error de código → reparar y volver a comprobar
+          +── cambio de conducta → volver a comparar en fase 2
+          +── mecanismo débil → volver a investigar en fase 1
+          +── caso límite → revisión independiente y decisión registrada
+          |
+          v
+     base admisible → comprobar autorización de fase 4 por separado
+
+Meta-phases revisa cada decisión. Conserva fallos y propone correcciones.
+Ningún ciclo puede reabrir como prueba independiente datos que ya utilizó.
+
+
+1   CUÁNTO APORTÓ CADA DECISIÓN
+--------------------------------------------------------------------------
+
+Confirmación histórica 2020–2025. Acierto exige superar todos los filtros
+económicos. Se mantienen 24 encargos en cada fila. Abstenerse aporta cero
+al importe medio y cero aciertos. Importes por encargo en USD durante seis
+años. DD es la peor caída adversa individual en escenario base.
+
+Procedimiento             Elegidos   Aciertos    Neto    Estrés     DD máx.
+NI únicamente                 4          1         156       31       2,63 %
+C únicamente                  8          1         206      −24       5,63 %
+Tercera tanda sola            7          4       1.281    1.156       5,25 %
+Cuarta tanda sola            12          8       1.889    1.532       5,63 %
+Quinta tanda sola            12          4       1.545    1.104       6,79 %
+Comparar hasta la segunda    11          1         316       −2       5,63 %
+Comparar hasta la tercera    14          3       1.147      825       5,63 %
+Primer acierto hasta cinco   21          4         840      232       6,79 %
+Parada prevista en cuatro    19          6       1.551    1.081       5,63 %
+Comparar las cinco           21          7       1.921    1.366       6,79 %
+
+  Primer acierto      ####                     4
+  Parada prevista     ######                   6
+  Cinco ciclos        #######                  7
+  Cuarta por sí sola  ########                 8
+  Mínimo del 60 %     ###############         15 de 24
+
+La regla principal superó al primer acierto en promedio y mantuvo estrés
+positivo en ambos paneles. Aun así, solo 11 de los 24 encargos ganaron
+dinero en estrés y la mediana fue cero. Quitando la mayor contribución y
+manteniendo el denominador, el estrés medio fue +756 USD frente a −93 del
+primer acierto. La mejora media no fue una mejora generalizada.
+
+                                  Primeros 16           Otros 8
+                              Aciertos   Estrés     Aciertos   Estrés
+Primer acierto                   2        −177          2      1.050
+Parada prevista                  4         877          2      1.490
+Quinta incluida                  5       1.207          2      1.684
+Cuarta por sí sola               6       1.624          2      1.347
+
+En Hesse 04, comparar cuatro rondas superó al primer acierto por 15 a 11
+sobre 32 encargos. Aquí se repite la dirección. No sumo las muestras.
+Comparten años, mercados relacionados y parte del diseño. El mejor método
+aislado de este ensayo se conoce después de abrir la confirmación. Elegirlo
+ahora como ganador futuro requeriría otra prueba.
+
+
+2   QUÉ CAMBIÓ ENTRE CICLOS Y QUÉ MERECE CONSERVARSE
+--------------------------------------------------------------------------
+
+Cada ronda probó tres propuestas por acción. Las columnas distinguen el
+filtro inicial, la admisión tras validación y la posterior confirmación
+de esas mismas propuestas, aunque no fueran las elegidas por el ranking.
+
+                                       Propuestas   Desarrollo  Admit. Ambas
+1  NI, referencia adaptada                 72           32         4      1
+2  C, construcción independiente           72           41         9      2
+3  Calendario, visibilidad, persistencia    72           37         7      4
+4  Continuidad, participación, liquidez     72           31        13      9
+5  Correcciones según fallos observados    72           41        12      4
+                                          360          182        45     20
+
+De todas las propuestas, 20/360 (5,6 %) superaron la secuencia. De las
+admitidas, 20/45 (44,4 %). De los encargos, 6/24 con la decisión oficial
+del ensayo. Son tres preguntas distintas. Contar solo las 12 selecciones
+de la cuarta tanda daría 8/12 y aparentaría cumplir la meta. Sobre los
+encargos originales son 8/24. Nunca cambiar el denominador tras observarlo.
+
+NI ajustó la referencia entre 18 series mediante las primeras 500 sesiones.
+C desafió esa medición con alternativas sencillas. Sus mejores cifras de
+desarrollo no anticiparon buenos resultados. Conservarlas como herramientas
+para poner a prueba explicaciones. No exigir que ganen una cuota del lote.
+
+Las tandas tercera y cuarta reutilizaron investigación anterior. La cuarta
+produjo ocho propuestas confirmadas de intermediación y una de continuidad.
+La intermediación compra tras una caída conjunta de la acción y SPY cuando
+la volatilidad reciente de SPY ya se había expandido antes de la caída.
+Se mantiene tres sesiones. La explicación posible es una compensación por
+absorber ventas. El ensayo no observa directamente al intermediario.
+Ocho acciones bajo la misma regla no equivalen a ocho mecanismos distintos.
+
+La quinta tanda fue la única diseñada de nuevo con los fallos del panel
+inicial. Tres investigadores recibieron resúmenes de desarrollo, sin ver
+las evaluaciones posteriores. Estudiaron recuperación de mínimos, difusión,
+liquidez, presión de ventas y transmisión entre mercados. Para industria y
+energía solo dispusieron de analogías de otros sectores. El diseño cambió
+varias piezas conjuntamente. No permite atribuir la mejora a una fuente
+concreta, a un investigador o a la adaptación por sí sola.
+
+Cinco cambios frente a la cuarta parada explican todo el efecto adicional.
+                                   Estrés antes    Estrés después    Cumple
+  QCOM   Recuperación de mínimos         +436            +4.564          Sí
+  BAC    Difusión                      −2.736            +3.859          No
+  TGT    Profundidad                   −3.344            −2.104          No
+  BMY    Profundidad, antes sin base        0            −6.689          No
+  OXY    Transmisión, antes sin base        0            +1.558          No
+
+La quinta tanda mejoró la media y añadió un acierto. También introdujo la
+mayor pérdida de estas sustituciones. Antes de añadir otra ronda interesa
+saber si el diagnóstico distingue una mejora de una mera ampliación de
+cobertura. Conservar un padre o abstenerse deben seguir siendo opciones.
+
+
+3   BASES QUE SUPERARON EL FILTRO ECONÓMICO PRINCIPAL
+--------------------------------------------------------------------------
+
+Acción  Mecanismo          Oper.    Neto   Estrés    PF    DD %   Límite 95 %
+GS      Visibilidad          41    8.103    7.779   2,74   1,98       +90,17
+LOW     Intermediación       85    6.418    5.741   1,84   1,54        +6,46
+COST    Intermediación       90    4.690    3.989   1,88   1,47       +16,40
+ABT     Intermediación       82    1.423      770   1,26   1,39       −13,14
+BA      Intermediación       89    5.259    4.550   1,41   5,63       −69,41
+VLO     Visibilidad          34    8.072    7.799   2,17   2,58       +49,35
+
+Visibilidad detecta el primer cruce del volumen acumulado de cinco sesiones
+por encima del máximo de las veinte ventanas anteriores desplazadas cinco
+sesiones. Mantiene diez sesiones. El control usa volumen ordinario.
+El límite es el extremo inferior del intervalo de la media por operación
+en USD. En ABT y BA incluye pérdida. El mejor valor p de las 43 elecciones
+distintas fue 0,0290 frente a un máximo permitido de 0,00116. Ninguna
+superó el requisito fuerte. Tampoco se ha probado capacidad de ejecución
+real ni equivalencia con resultados de una institución financiera.
+
+De 19 bases elegidas, 11 fallaron ante su rival y 11 frente a entradas
+desplazadas en el tiempo. Los grupos se solapan. DE ganó 6.068 USD, pero
+falló el segundo control. El dinero por sí solo no separa señal de exposición.
+
+Cinco propuestas quedaron retenidas porque una operación explicaba más
+de la mitad de su neto de validación. Las de intermediación en GS y de
+calendario en OXY habrían pasado después. Otras tres fallaron. El caso GS
+de calendario fallaba por poco ante su rival y también tenía concentración.
+No hubo un caso limpio para probar el rescate por margen estrecho. No se
+reincorporó ninguno. La calibración de la banda sigue pendiente.
+
+
+4   PROTOCOLO Y COSTE DE LA INVESTIGACIÓN
+--------------------------------------------------------------------------
+
+Acciones diarias de EE. UU. y referencias de Yahoo Finance conservadas
+localmente. Desarrollo 2005–2014, validación reutilizada 2015–2019 y
+confirmación histórica 2020–2025. No se utilizó 2026 en este ensayo.
+
+Primer panel   QCOM AMZN ORCL TXN BAC GS AXP USB NKE LOW TGT COST
+               MRK PFE ABT BMY
+Transferencia  BA HON DE UPS COP SLB OXY VLO
+
+La transferencia usa desarrollo y validación propios para seleccionar,
+sin informar el diseño del quinto lote con sus resultados. No es una prueba
+en otra clase de activo. Las acciones supervivientes, los datos históricos
+revisados y la dependencia del mercado limitan la inferencia. Hay estrategias
+creadas en esta prueba. La traducción se revisó como procedimiento, sin un
+nuevo ensayo económico de fidelidad ni una comparación entre modelos LLM.
+
+Capital simulado independiente de 100.000 USD por encargo. Cantidad entera
+calculada para unos 10.000 al cierre de señal. Compra en la apertura
+siguiente y venta en una apertura posterior. Comisión por lado igual al
+mayor de 1 USD y 0,005 USD por acción. Deslizamiento por lado de 2 puntos
+básicos y 6 en estrés. Dividendos según los datos archivados. Costes
+modelados. Sin garantías de precio, capacidad, fiscalidad ni reinversión.
+Los resultados medios no representan una cartera simultánea.
+
+Desarrollo exige cobertura, neto positivo y ventaja sobre entradas
+desplazadas. Cobertura requiere al menos 30 operaciones en 12 meses activos,
+20 del rival, participación máxima del 1 % del volumen diario y calendario
+de control válido. En validación y confirmación se exige además media mayor
+de 2 USD, PF mínimo 1,10 sin penalizar ausencia de pérdidas, neto positivo
+con estrés y al quitar la mejor operación por separado, caída adversa máxima
+del 8 % en ambos escenarios y ventaja sobre el rival por sesión ocupada.
+La concentración se revisó al seleccionar. La banda exploratoria permitió
+un solo desvío de media desde 1,50 USD, PF desde 1,07 o diferencia frente
+al rival de hasta 1 USD por sesión, sin dispensar requisitos obligatorios.
+
+Se eligió el mayor de los peores netos en estrés por sesión ocupada entre
+desarrollo y validación. La regla se fijó antes de validar. Sobre 16
+encargos se alcanzaron sucesivamente 3, 8, 9, 13 y 14 admisibles. El mínimo
+del 60 % y la referencia del 80 % coincidieron en la cuarta ronda.
+El quinto lote se ejecutó por diseño para comparar alternativas en paralelo.
+Se congelaron las elecciones antes de calcular la confirmación. El barrido
+completo posterior sirve para auditoría y consume ese periodo para todas
+las alternativas. No se volvió a seleccionar según esos resultados.
+
+La incertidumbre se calculó con 2.000 remuestreos circulares por bloques
+de longitud raíz del número de operaciones redondeada hacia arriba y
+semilla por serie, expresión y duración. El control ordinario desplaza
+fechas de cinco en cinco sesiones. La prueba fuerte utilizó todos los
+desplazamientos sin solapamiento y corrección 0,05/43 para las selecciones.
+No cubre toda la búsqueda histórica acumulada.
+
+Coste medido   360 propuestas, 360 rivales, tres periodos, dos escenarios.
+               4.320 evaluaciones, incluidas réplicas bajo estrés.
+               193.844 operaciones base sumando rivales y periodos.
+               La decisión principal generó 1.419 en confirmación.
+               Costes de esas operaciones 8.619 USD y 19.886 en estrés.
+               Repetición local completa en 47,45 s con seis procesos.
+               No hay contabilidad fiable en dólares de investigación LLM.
+
+
+5   CAMBIOS OFICIALES Y PRÓXIMA DECISIÓN
+--------------------------------------------------------------------------
+
+Fase 1 conserva inventarios iniciales e incorpora investigación externa
+y reparación guiada por evidencia. Elige según la pregunta pendiente.
+Fase 2 conserva los padres y mide el cambio económico de cada decisión.
+Un lote nuevo fallido no borra un padre anterior todavía válido.
+Fase 3 separa reproducción de cambios de conducta. Permite revisar en
+ambas direcciones las preferencias flexibles acordadas de antemano.
+Un fallo obligatorio bloquea. Los prompts de fases 4–6 siguen intactos.
+
+El metaprompt exige buscar qué información cambió una decisión, cómo se
+podría inflar la métrica y qué evidencia refutaría la mejora. Las propuestas
+de edición requieren aprobación. El flujo sigue teniendo seis fases.
+
+Próxima prueba recomendada. En datos nuevos, fijar el mismo presupuesto
+para una tanda estructural, una reparación específica y el proceso
+acumulado. Evaluar por separado el método de generación y el ranking.
+Conservar el primer acierto como control. Registrar los casos cercanos a
+ambos lados del umbral antes de conocer los resultados. No repetir esta
+confirmación como si fuese nueva. La versión 1.0 queda operativa con esa
+pregunta abierta.
+
+
+6   REPRODUCCIÓN Y CONTROL DE CAMBIOS
+--------------------------------------------------------------------------
+
+PowerShell desde el repositorio, con Python 3.11.5 y NumPy 2.2.6 del ensayo
+
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  python -B artifacts/strategy-development/hesse-architecture-v1/reproduce.py
+
+No descargar datos nuevos. El programa compara archivos y resultados
+inmutables y comprueba la ejecución contra un segundo cálculo operación
+por operación. Conservar la carpeta local junto al informe.
+
+  design.txt, baseline.json       diseño y hashes iniciales
+  research/                       hipótesis, fuentes, diagnóstico y reglas
+  locked.json, decision.py        registro previo a validación y selección
+  shortlist.json, seal.json       decisiones previas a confirmación
+  comparison.csv, detail.csv      comparación, detalle y vetos
+  raw.csv, results/               todos los intentos, métricas y operaciones
+  audit.py, reproduce.py          auditoría y repetición
+
+Documentos en agents/translation and generation/
+  whitebox/01_research.md
+  whitebox/02_approach_trials.md
+  whitebox/03_base_strategy.md
+  agents/meta_phases.md
+
+Entrega entre hilos en agentic/research/Hesse-05-handoff.md.
+Originales verificados en agents/archive/2026-12-19-pre-hesse-v1/.
+
+Las dos pruebas de descubrimiento y enlaces activos pasan. La prueba del
+archivo anterior ya fallaba antes de editar. El README de la copia de
+2026-10-23 tiene 1.301 bytes frente a 11.180 esperados en su manifiesto.
+Quedó intacto. Cambios locales, sin publicación ni ejecución live.

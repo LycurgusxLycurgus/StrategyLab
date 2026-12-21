@@ -1,0 +1,59 @@
+{
+  "symbol": "EEM",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "EEM.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "d23f990db191b9e9ffcb1faceba01b00dc33055c80b049de00e9329343ece0bf",
+      "retrieved_utc": "2026-12-19T22:17:34.923437+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "6dcdfed4f19fed29860789da5ab728c2f7d8d5a7ec68f5e478685de61ce79ba5"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "906bc1e415a23257649a9ca197ab8c0f885ca815d415a93f58f8eebb5161345e"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "6a15e28d2686380414f67a9313c0ec61e15186e72e53c7f155421392494ef460"
+    }
+  },
+  "dividends": 43,
+  "splits": {
+    "1118323800": {
+      "date": 1118323800,
+      "numerator": 3.0,
+      "denominator": 1.0,
+      "splitRatio": "3:1"
+    },
+    "1216906200": {
+      "date": 1216906200,
+      "numerator": 3.0,
+      "denominator": 1.0,
+      "splitRatio": "3:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 2054024369.3580627
+}

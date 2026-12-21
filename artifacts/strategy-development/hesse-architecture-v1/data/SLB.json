@@ -1,0 +1,53 @@
+{
+  "symbol": "SLB",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "SLB.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SLB?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "bfd89c7841684181690bd02166383f5b7fd12d7f64c96408e1c98dcaf233d317",
+      "retrieved_utc": "2026-12-20T01:49:59.813141+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "711cf787ab1599317b40b4991d8c600f19e12f32bf7b24a811ca8432c19bca88"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "dd93814d6e2ce7817422b1889a97d9837598b2ceab3e1520c2243b9996666c5f"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "48c4a15763a7f9a0421beaf5e71b4022b60f901ff6081fe2ab85a1ea3b937720"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1144675800": {
+      "date": 1144675800,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 595551458.5098267
+}

@@ -1,0 +1,65 @@
+{
+  "symbol": "AAPL",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "AAPL.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "f59ea9b133289b4c495c61313eebd4fba2f19c44dac5ff0cc365ba514222a0bb",
+      "retrieved_utc": "2026-12-20T01:49:59.259372+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "8776c3c17588d2d8814827f4a35b4d1ddbe0822fee755ab911aff06bea5255c7"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "ed1efe81310e49ffe9e497ba0ac95028b6334625b7fa50a4e3f83910a0f0ef3d"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "0f1f0c4d224ec176a37b75106ebe4d318c7a6ca69fe4db1ace76eb50750d9512"
+    }
+  },
+  "dividends": 54,
+  "splits": {
+    "1109601000": {
+      "date": 1109601000,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    },
+    "1402320600": {
+      "date": 1402320600,
+      "numerator": 7.0,
+      "denominator": 1.0,
+      "splitRatio": "7:1"
+    },
+    "1598880600": {
+      "date": 1598880600,
+      "numerator": 4.0,
+      "denominator": 1.0,
+      "splitRatio": "4:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 4500684587.280273
+}

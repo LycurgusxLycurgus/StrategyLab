@@ -1,0 +1,53 @@
+{
+  "symbol": "EFA",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "EFA.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EFA?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "0c85c9f119f0e0cad35ea626acaaaee4abe9f15a158126e9538f2298719a28bf",
+      "retrieved_utc": "2026-12-19T22:16:53.046291+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "d5254efa892a4ad9d2fe5a5913798b02cd7cfd0caadefda10e5d2294ebcece7f"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "3c11c797650c8153ee46634ea58b240aa6bc5a1812f94b07193bd01fc2a7ad0b"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "66fa91831f6bda7f0b18380bc431d257ee906b41b489dd97a756838b6bdb9e83"
+    }
+  },
+  "dividends": 40,
+  "splits": {
+    "1118323800": {
+      "date": 1118323800,
+      "numerator": 3.0,
+      "denominator": 1.0,
+      "splitRatio": "3:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 869522370.8461761
+}

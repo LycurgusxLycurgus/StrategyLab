@@ -1,0 +1,6 @@
+# Local vendor snapshots. Only the identity manifests are shared with the study.
+source/
+data/*.csv
+__pycache__/
+
+joined/

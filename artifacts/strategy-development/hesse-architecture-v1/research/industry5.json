@@ -1,0 +1,45 @@
+{
+  "sources": [
+    "https://www.nber.org/papers/w4193 Campbell, Grossman and Wang (1992), volume and index reversals. Stock-level exhaustion after repeated selling is conjectural.",
+    "https://www.nber.org/papers/w8734 Grinblatt and Han (2002), unrealized gains and momentum. Volume-weighted closes approximate only recent acquisition prices.",
+    "Hong, Torous and Valkanov (2007), Do industries lead stock markets?, Journal of Financial Economics 83, 367-396. The Canadian equity proxy and short horizon are new extrapolations."
+  ],
+  "candidates": [
+    {
+      "id": "Exhaustion",
+      "peer": "SELF",
+      "signal": "(lag(c,1)<lag(o,1)) & (c<lag(c,1)) & (c<o) & (lag(v,1)>lag(mean(v,20),2)) & (v<lag(v,1)) & (o/c<lag(o/c,1))",
+      "rival": "(lag(c,1)<lag(o,1)) & (c<lag(c,1)) & (c<o) & (lag(v,1)>lag(mean(v,20),2)) & (v<lag(v,1)) & (o/c>=lag(o/c,1))",
+      "hold": 4,
+      "parent": "2_0",
+      "diagnosis": "QCOM passed on intraday selling while TXN failed stress. A single drop leaves the remaining supply unknown.",
+      "mechanism": "After heavy selling, a second down session with lower volume and a smaller intraday loss may indicate liquidation running out. A larger loss despite lower volume suggests bids withdrawing.",
+      "costs": "Four sessions need 3.5 to 4.5 bp each on average. Any bounce before the entry open is unavailable.",
+      "falsifier": "Equal or better net performance for widening losses on declining volume undermines exhaustion."
+    },
+    {
+      "id": "Overhang",
+      "peer": "SELF",
+      "signal": "(c>lag(c,5)) & (c*lag(summ(v,40),5)>lag(summ(c*v,40),5))",
+      "rival": "(c>lag(c,5)) & (c*lag(summ(v,40),5)<=lag(summ(c*v,40),5))",
+      "hold": 9,
+      "parent": "Persistence",
+      "diagnosis": "MRK passed persistence while BMY lost money. Consecutive gains ignore where most shares changed hands.",
+      "mechanism": "Among weekly gainers, prices above the preceding forty-session volume-weighted closing price suggest unrealized gains. Early profit-taking may slow initial price adjustment and leave delayed appreciation. Excluding the gain week fixes the reference in advance.",
+      "costs": "Nine sessions need about 1.6 to 2 bp per session to clear stress. Repeated turnover weakens the cost basis estimate.",
+      "falsifier": "Weekly gainers below the estimated basis doing equally well would reject the proposed incremental effect. Longer trend exposure could confound a win."
+    },
+    {
+      "id": "Transmission",
+      "peer": "EWC",
+      "signal": "(c<lag(c,5)) & (ref>lag(ref,5)) & (ref>rop)",
+      "rival": "(c<lag(c,5)) & (ref>lag(ref,5)) & (ref<=rop)",
+      "hold": 6,
+      "parent": "1_0",
+      "diagnosis": "AMZN passed the relative dip test but ORCL lost to its rival. Relative weakness alone gives little evidence that a common demand shock is still developing.",
+      "mechanism": "Canadian equities may register improving resource and investment demand before lagging US cyclicals. A positive US-hours move in EWC during an up week suggests continued repricing. Currency and financial stocks can contaminate this proxy.",
+      "costs": "Six sessions need roughly 2.3 to 3 bp per session after entry to cover stress. Rapid synchronization could erase the lead before the next open.",
+      "falsifier": "If weekly divergence without final-session Canadian buying does as well, continued transmission lacks support."
+    }
+  ]
+}

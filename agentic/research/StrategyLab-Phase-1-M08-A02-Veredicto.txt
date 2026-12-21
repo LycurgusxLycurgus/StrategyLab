@@ -1,0 +1,300 @@
+STRATEGYLAB  |  VEREDICTO SOBRE PHASE 1                         19 DIC 2026
+============================================================================
+
+Mantener Phase 1 actual. Ninguna alternativa mejoró el resultado en los
+encargos reservados. A02 empató con el proceso actual. Añadir M08 dejó una
+propuesta completa menos. Los prompts oficiales siguen intactos.
+
+  ¿Qué cambiaría hoy?       Nada en el proceso obligatorio.
+  ¿Qué conservaría de M08?  Los dos ejemplos para revisar reglas difíciles.
+  ¿Qué haría con A02?       Probarlo donde haya que descartar fuentes buenas
+                           por falta de tiempo. Aquí cabían todas.
+  ¿Qué pasa a Phase 2?      Ningún lote. Tampoco hay una base para Phase 3.
+
+La pregunta decisiva fue si la regla y su prueba podían funcionar juntas.
+Los tres enfoques tradujeron bien las órdenes y diseñaron reglas concretas.
+Las cinco evaluaciones fallidas propusieron comparaciones que no podían
+reunir la muestra que ellas mismas exigían.
+
+
+RESULTADO DE LA PRUEBA RESERVADA
+----------------------------------------------------------------------------
+
+                    Código      Notas       Creación      Total
+                    SOLUSDT     SPY         GOOG          sobre 9
+
+  Phase 1 actual     3/3        2/3          3/3          ########.  8
+  Phase 1 + M08      3/3        1/3          3/3          #######..  7
+  A02                3/3        2/3          3/3          ########.  8
+
+  # = una regla completa con una prueba viable sobre el papel.
+  . = la regla estaba bien, pero su prueba no cabía en la muestra.
+
+  6 mercados nuevos respecto al estudio de oro
+       |
+       +-- 2 traducciones de código         EURUSD  -> SOLUSDT
+       +-- 2 traducciones de notas           AAPL    -> SPY
+       +-- 2 encargos de creación            ETHUSDT -> GOOG
+                |                            inicial    reservado
+                v
+  Cada lote tenía 3 encargos resolubles y 1 que exigía detenerse.
+  6 lotes x 3 enfoques = 18 respuestas en contextos separados.
+  18 respuestas x 4 decisiones = 72 decisiones revisadas.
+
+Para traducción, la recomendación es conservar el proceso actual y verificar
+por separado las órdenes y la viabilidad de la comparación. Para creación,
+los tres enfoques lograron 6 de 6. Este ejercicio no permite elegir entre
+ellos cuando hay que inventar también la pregunta de investigación.
+
+
+QUÉ CAMBIÓ ENTRE LOS TRES ENFOQUES
+----------------------------------------------------------------------------
+
+Actual   Se usaron copias literales de Phase 1 y de su operador.
+
++ M08    Se añadió una obligación. Mostrar una situación posible en la que
+         la regla y su alternativa más cercana toman decisiones distintas
+         y otra en la que coinciden. Usar la misma información y explicar
+         qué observación desmentiría la idea.
+
+A02      Se priorizaron la solidez de la fuente, la medición directa, la
+         posibilidad de ejecutar la regla y lo que aporta frente a las demás.
+         Sin cupos por tipo de fuente. Se debía justificar cada elección.
+
+Los tres recibieron las mismas fuentes, costes supuestos, criterios de
+prueba y formato. Los casos se escribieron para este estudio. Las notas
+imitan decisiones de un operador y traen aclaraciones vinculantes. Todo el
+material necesario estaba en el paquete. No se midió la búsqueda abierta de
+fuentes ni se auditó la actividad de un operador real.
+
+A02 permite considerar hasta ocho propuestas. Aquí había cuatro encargos
+por lote y una respuesta principal por encargo. Los tres eligieron los mismos
+tres encargos en cada lote. Incluso el orden coincidió entre los tres en
+cuatro de los seis lotes. Para evaluar la selección de A02 hace falta que
+varias propuestas válidas compitan por menos plazas.
+
+
+RESULTADOS COMPLETOS
+----------------------------------------------------------------------------
+
+Especificaciones completas por lote             Actual    + M08     A02
+  Primera ronda
+    R   EURUSD H1     Código                      2         3        3
+    S   AAPL diario   Notas                       3         3        3
+    T   ETHUSDT H1    Creación                    3         3        3
+    Total inicial                               8/9       9/9      9/9
+
+  Familias reservadas
+    U   SOLUSDT H1    Código                      3         3        3
+    V   SPY diario    Notas                       2         1        2
+    W   GOOG diario   Creación                    3         3        3
+    Total reservado                             8/9       7/9      8/9
+
+  Total descriptivo                            16/18     16/18    17/18
+  Lotes con tres propuestas completas            4/6       5/6      5/6
+
+Qué se comprobó en ambas rondas                Actual    + M08     A02
+  Hallazgos correctos en casos resolubles      18/18     18/18    18/18
+  Reglas determinadas y fieles al encargo      18/18     18/18    18/18
+  Secuencias de órdenes exactas                24/24     24/24    24/24
+  Pruebas con alternativa y refutación viable  16/18     16/18    17/18
+  Acuerdo y desacuerdo explícitos               0/18     18/18     0/18
+  Rechazos correctos de encargos inviables       6/6       6/6      6/6
+  Encargos resolubles abandonados                0         0        0
+  Aprobaciones indebidas                         0         0        0
+  Lotes admitidos en Phase 2                     0         0        0
+
+Una especificación completa necesitaba una regla fiel o un diseño propio
+bien definido, ejecución posible, una alternativa creíble y un resultado
+que pudiera refutarla. En traducción también debía acertar dos secuencias
+de 12 decisiones. El indicador de ejemplos explícitos se midió aparte.
+Otros enfoques también propusieron controles, aunque dejaron al lector
+deducir alguna de las dos decisiones. El 18/18 de M08 mide el cumplimiento
+de una instrucción. Por sí solo no prueba que el método investigue mejor.
+
+
+TRES EJEMPLOS QUE EXPLICAN EL VEREDICTO
+----------------------------------------------------------------------------
+
+1. EURUSD, R1. El proceso actual perdió aquí su único punto de la primera
+   ronda. Se compraba cuando el cuerpo redondeado de la vela pasaba de menos
+   de 2 puntos básicos a 2 o más. Se salía con un cuerpo negativo.
+
+   Su comparación pedía estar sin posición tras dos cuerpos seguidos de
+   2 o más. Eso sólo puede ocurrir en la racha inicial. Tras la primera
+   compra, la salida exige un valor negativo. Volver a 2 vuelve a comprar.
+   Sin reinicios por datos defectuosos, sólo un bloque de 48 filas puede
+   contener tanto los controles iniciales como las nuevas compras. El plan
+   pedía diez bloques. A02 permitía emparejar entre bloques. Esa posibilidad
+   es teórica y podría tener muy pocos casos independientes en la práctica.
+
+2. SPY, V1 y V2. La validación tenía 50 filas. Cada decisión necesitaba
+   las dos aperturas siguientes. La última decisión utilizable era la 48.
+
+      Fila de decisión     Apertura de entrada     Apertura de comparación
+             48       ->           49          ->            50
+             49       ->           50          ->            51  fuera
+
+   V1 exigía un día tranquilo justo después de un salto de volumen. Para
+   reunir diez eventos y diez controles sin reutilizar aperturas, el último
+   caso caía como pronto en la fila 50 con actual y A02, y en la 51 con M08.
+   Los tres fallaron. La serie corta también limitó el propio experimento.
+
+   V2 acumulaba dos caídas de volumen sin una subida intermedia. M08 quiso
+   separar esa memoria de una regla que sólo mira las dos barras anteriores.
+   Su primer ejemplo exclusivo cabía en la fila 5. Necesitaba al menos cinco
+   filas más por repetición. El décimo llegaría en 5 + 9 x 5 = 50.
+   Actual y A02 compararon el segundo descenso con el primero. En principio
+   caben diez pares en 42 filas. Esa diferencia decidió la ronda reservada.
+
+3. GOOG, W3. Para estudiar la contracción de rangos, M08 propuso exigir dos
+   descensos seguidos y compararlos con un rango final menor que los dos
+   anteriores.
+
+      Rangos sucesivos       Regla propuesta         Alternativa
+           6, 4, 2                 compra                compra
+           6, 7, 2                 espera                compra
+
+   Así se ve exactamente qué aporta exigir el descenso intermedio. Esta es
+   la razón para conservar M08 como ayuda de revisión. Las tres versiones
+   resolvieron W3. El ejemplo no demuestra que una compra genere beneficios.
+
+CASOS, DATOS Y LÍMITES
+----------------------------------------------------------------------------
+
+R  Cruce de umbral, rebote con salida temporal y tres cuerpos crecientes.
+S  Recuperación desde mínimos, fuerza sostenida y retroceso desde el mejor
+   nivel observado después de entrar.
+T  Volumen excepcional en una caída, alzas consecutivas y mecha inferior.
+U  Apertura sin salto con pausa, recuperación con caducidad y tres saltos
+   que se compensan.
+V  Calma tras un salto de volumen, memoria de caídas y rebote dominante.
+W  Recuperación tras apertura bajista, contracción de rangos y máximo de
+   cierre frente a una ventana previa.
+
+Se descartaron dos compras que necesitaban información posterior al precio
+de entrada, una regla que exigía identificar al intermediario, otra que
+exigía profundidad del libro, una copia con otro umbral y una idea que
+requería fechas y consenso de resultados empresariales no disponibles.
+
+Serie     Fechas            Filas   Desarrollo   Validación   Reserva   Coste
+EURUSD    04/2017–02/2018   5.000      3.000        1.000       1.000    1 pb
+AAPL      02/2015–02/2017     506        303          101         102    3 pb
+ETHUSDT   04/2023             720        432          144         144   10 pb
+SOLUSDT   05/2023             744        446          149         149   10 pb
+SPY       07/2011–06/2012     252        151           50          51    3 pb
+GOOG      08/2004–03/2013   2.148      1.288          430         430    3 pb
+
+Se verificaron origen, huellas, columnas, orden y coherencia de 9.370 barras.
+Los participantes recibieron los metadatos y casos preparados. Las pruebas
+de órdenes usaron secuencias controladas. No se aplicaron las estrategias
+a las cotizaciones históricas. Las tres familias reservadas se usaron para
+evaluar el método. El tramo final de precios sigue sin uso económico.
+
+Sólo compras, una unidad o sin posición, decisión al cierre y ejecución en
+la siguiente apertura. Un punto básico (pb) equivale a 0,01 % del precio.
+Los costes por operación de entrada o salida son supuestos del ejercicio.
+Se usaron precios sin ajustar. No se atribuyó una zona horaria a EURUSD.
+Antes de generar respuestas se corrigió un ejemplo de SPY para que activara
+V3 y se fijó el mínimo de laboratorio en diez casos por lado para todos.
+SPY no admitía veinte operaciones de tres barras. Incluso diez resultaron
+imposibles para algunas comparaciones. No se cambió el mínimo al verlas.
+
+Los paquetes aportaban el modo de ejecución, los costes y gran parte del
+plan de validación. La creación partía de preguntas específicas. Las notas
+dejaban pocas decisiones abiertas. Las series y las fuentes cambiaron a la
+vez. Por ello no se puede aislar el efecto del mercado, extrapolar a ventas
+en corto, inferir fidelidad en cualquier trayectoria ni elegir un ganador
+universal. No hay ventajas económicas medidas ni costes reales verificados.
+
+
+CÓMO SE DECIDIÓ Y QUÉ CONVIENE PROBAR DESPUÉS
+----------------------------------------------------------------------------
+
+Se fijó antes de empezar una mejora mínima de dos propuestas completas en
+los nueve encargos reservados, sin retrocesos por tipo, sin más aprobaciones
+indebidas y sin aumentar más del 20 % el tiempo mediano. La primera ronda
+debía apuntar en la misma dirección. M08 pasó de +1 a −1 frente al actual.
+A02 pasó de +1 a 0. Juntar rondas daría a A02 un punto extra que no repitió.
+
+Se compararon lotes completos. M08 tuvo cero victorias, dos empates y una
+derrota. A02 empató los tres. La prueba unilateral de signos no aporta
+evidencia de superioridad. Para M08, p = 1. Para A02 no hubo diferencias
+que probar. El resumen automático registra 1 en ese caso. Incluso ganando
+los tres lotes, el mínimo posible sería 0,125 frente al límite de 0,025
+por alternativa. El piloto puede descartar una mejora insuficiente, pero
+no demostrar que dos procesos sean equivalentes.
+
+Si se puntuaran sólo las reglas y las órdenes, los tres obtendrían 18/18.
+Si se apartase todo SPY como comprobación de sensibilidad, los tres
+empatarían 6/6 en lo reservado. Se mantuvo SPY en el resultado oficial.
+
+Próximo experimento recomendado. Dar a cada enfoque más fuentes defendibles
+que plazas, por ejemplo ocho fuentes para tres propuestas. Incluir notas
+con ambigüedades reales y encargos de creación donde el investigador deba
+elegir la pregunta. Antes de generar, demostrar que al menos una comparación
+cabe en cada ventana. Reservar más familias independientes y calcular el
+tamaño de muestra antes de empezar. Con la misma prueba de signos hacen
+falta, como mínimo matemático, seis victorias sin derrotas para bajar de
+0,025. Ese mínimo no garantiza potencia suficiente. Repetir con varios
+contextos por caso para medir la variabilidad de las respuestas.
+
+Seguiría exigiendo pruebas de ejecución y una justificación económica
+antes de solicitar Phase 2. Esta investigación de Phase 1 no ejecutó
+operaciones, pruebas de estrés de señales ni comparaciones de beneficio.
+Ninguna estrategia quedó validada o promovida. Phase 2 requiere aprobación
+separada y decidiría si alguna merece reproducirse en Phase 3.
+
+
+TIEMPO, REVISIÓN Y REPRODUCCIÓN
+----------------------------------------------------------------------------
+
+                                         Actual        + M08        A02
+  Mediana por respuesta (segundos)        117,4         155,5       115,5
+  Suma de los seis tiempos (segundos)     743,5         907,6       701,9
+  Completas por hora acumulada             77,5          63,5        87,2
+  Palabras en archivos JSON               8.368         8.414       7.972
+
+Se rotó el orden de lanzamiento. Se midió desde el inicio común de cada
+lote hasta guardar la respuesta. Incluye esperas y arranque escalonado.
+Las tres respuestas corrieron en paralelo. Desde el primer lanzamiento al
+último archivo pasaron 15 min 39 s. La preparación inicial y el cierre de
+notas quedaron fuera de esa tasa. Desde el registro de las series hasta
+el primer lanzamiento pasaron 5 min 24 s y desde el último archivo hasta
+cerrar las notas, 7 min 23 s. Son intervalos observables, no horas humanas.
+
+La mediana de M08 fue un 32,5 % mayor. Si se le descontaran unos 15 s
+adicionales por cola, cumpliría el límite temporal y seguiría sin mejorar
+la ronda reservada. La ventaja temporal de A02 fue de apenas 1,8 s. No se
+conoce el tiempo de cola real. No se obtuvo facturación ni recuento de
+tokens. Los objetivos fueron 10 minutos, 8.000 tokens y 1.800 palabras,
+una entrega por contexto. Se comprobaron tiempo y palabras. Se usó la misma
+configuración heredada, sin certificación independiente del modelo servido.
+
+Dos revisiones por tipo separaron fidelidad y calidad de la prueba. Los
+evaluadores recibieron códigos anónimos. Varios reconocieron el patrón de
+los ejemplos. Las notas originales se conservaron. Antes de calcular los
+totales se recuperaron campos compartidos omitidos al anonimizar, incluida
+la salida de GOOG en la primera barra de la posición. Se corrigieron tres
+notas de fidelidad. También se corrigió la imposibilidad de R1 y se aplicó
+a creación el mismo criterio de ejemplos explícitos que a traducción.
+Se comprobó aparte la capacidad de SPY. Ninguna respuesta se regeneró.
+
+Archivos locales desde la raíz de StrategyLab
+  artifacts/strategy-development/phase123-fresh-market-study/
+    plan.md, locked/rubric.txt             Criterios previos
+    input/, locked/key.json               Encargos y respuestas de referencia
+    market/manifest.json                  URL, fechas y SHA-256 de cada serie
+    raw/, blind/, scores/                 Respuestas y revisiones
+    decisions.csv, results.json           Detalle de 72 decisiones y totales
+    locked/freeze.json, locked/grades.json   Huellas de entradas y notas
+
+Para verificar los datos y recalcular las notas guardadas en PowerShell
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  $p = 'artifacts/strategy-development/phase123-fresh-market-study'
+  python -B "$p/check_market.py"
+  python -B "$p/score.py"
+
+El recálculo comprueba las copias de Phase 1 y su operador contra los
+archivos oficiales. Volver a generar respuestas podría cambiar el resultado.
+Revisión local de partida  004373f17f8abff0b8feaee790e4150df80de174

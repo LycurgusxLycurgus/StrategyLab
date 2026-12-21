@@ -1,0 +1,14 @@
+{
+  "agentic\\research\\Hesse-05-handoff.md": "15cdfe1668db175d1ed2772444ff24bebbd6ae1432dae00ba488a72e343227a9",
+  "agentic\\research\\Hesse-05-arquitectura-1.0.txt": "1563751085c4d700c6c60c8dd3bff6eb3889fdee299e75ca081c49c42ca41d47",
+  "agents\\translation and generation\\whitebox\\01_research.md": "530b6d9890cb332434860e9b097b4468bbe8184168da79341c1abeaf5f3afd10",
+  "agents\\translation and generation\\whitebox\\02_approach_trials.md": "18c7f2743798a4c059c5161612e610691796b11ef58f0e80bbb874da81478ba5",
+  "agents\\translation and generation\\whitebox\\03_base_strategy.md": "6ee6a1bfbb0eb454b766d4727a751b312bfe80b894fdf2190ab23b9de2a3230f",
+  "agents\\translation and generation\\agents\\meta_phases.md": "86163d405aea41d6495d12c75afb50419d4fe8a3c4440ec7608070f28508701f",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\reproduce.py": "cd97d319c746fe8b4ee1f4095408cca46c523487ae2fd16008af6fb377974c1a",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\audit.py": "d4e63bbc2abcaae66df830dc9ae988554642f57ace239e27202e25ff21974fe7",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\seal.json": "684d18095e8ddf8befaed00ec47b5d915f180d629ce559cecff188e5241f81c6",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\raw.csv": "46df8324de9d7a71a07b28c128d46bc3cb89dd70e71f1dfec097d9659f4b9d46",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\detail.csv": "81b9ebc4324b82090f7f70add8839ae3a17957bf8c3347160d8c3df17cabe02b",
+  "artifacts\\strategy-development\\hesse-architecture-v1\\comparison.csv": "8aa7e06ffae57ce69a22cee805855ca85ef3cefb692015e0be03ee53e40636b5"
+}

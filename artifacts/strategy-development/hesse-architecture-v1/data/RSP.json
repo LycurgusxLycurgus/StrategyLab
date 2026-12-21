@@ -1,0 +1,53 @@
+{
+  "symbol": "RSP",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "RSP.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "941435e2ece00aec991498e84eeb05bab45abcf2618e91f1a3e420a751f8af13",
+      "retrieved_utc": "2026-12-19T22:17:34.288402+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "699160e1ecd0245ce7f980cda8260b228217c9fec364f23c88707e041f465f87"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "53cd9a1e9753151e99d88b8c74589ccbc7863a507d608c845154b30fbdf89e4e"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "5d3b25a6c0e5b8f879d8ab5a88179c4cc5472b6f3007efdcac390137a244ee58"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1146144600": {
+      "date": 1146144600,
+      "numerator": 4.0,
+      "denominator": 1.0,
+      "splitRatio": "4:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 27164074.72076416
+}

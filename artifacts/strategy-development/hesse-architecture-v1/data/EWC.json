@@ -1,0 +1,46 @@
+{
+  "symbol": "EWC",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "EWC.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWC?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "128bc8f7722f97288ba9a28b8ce670fb0cf07f711f9b75dc93c6c6c199f30248",
+      "retrieved_utc": "2026-12-19T22:17:01.057344+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "880e4c7597079ed4c4b0801ac6a32fcfd1f77378946835ad0a6f485c1ccadeca"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "fc739a84d7bf19996c30c6c263a93b5e0c35b37d747a85bfbc5d806059d5b602"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "a93f5846ca6fced9db07cf12b6742204dcd485ecabf4964164680587c7e09d54"
+    }
+  },
+  "dividends": 39,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 36535194.288253784
+}

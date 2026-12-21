@@ -1,0 +1,46 @@
+{
+  "symbol": "BMY",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "BMY.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BMY?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "463870283e46603525590f0db8a078209af1020b8cab0f17fbd53a237140833b",
+      "retrieved_utc": "2026-12-20T01:50:01.254328+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "6eac6a1cd167a75a760a2076c418e48bbf75356054b8215b1d743644d1bc3d7f"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "76d55c42f4248b86e6977979a31f6f07425fab38a3cc9c9ee7be8a686e316cf0"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "c2a6d566e62c00e81644bf66665cdccde5874b14a80612ed0483e7bffbbaa9fd"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 280075700.1010895
+}

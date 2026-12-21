@@ -1,0 +1,46 @@
+{
+  "symbol": "QCOM",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "QCOM.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "b5d1626466c4f9abfc4ad7cbdd5de8d29d8e1ba2fd70976397c1db6bd4ae8418",
+      "retrieved_utc": "2026-12-20T01:50:09.910402+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "a01e988e1d569f0e0b7a15ebc08c8b8185aa8a257cb05efb9e4b96d038e01931"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "8900b77a1fb6683efb3068dcefb0250c6e306f3fe0303e895942effd188ba388"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "b72dc637c4d79e5a72edad565b230f8bac117f59bc3a583c69c3b1e5ea63903a"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 691016135.4469299
+}

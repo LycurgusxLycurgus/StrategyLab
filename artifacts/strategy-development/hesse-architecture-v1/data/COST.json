@@ -1,0 +1,46 @@
+{
+  "symbol": "COST",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "COST.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COST?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "b514045e07d2cf7d491a30df14ee3b7aec79b4ea6a69005449d74d3e3cf7324a",
+      "retrieved_utc": "2026-12-20T01:50:01.492407+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "ee17d8fc7561fd37a8b083b49b329165c8c1b81a1a119781367e6546da3ee73e"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "544d2e41b27af90e23cbeaf44612c2155e70b88438984dc2bf3eeae6de974edd"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "cf717896057fdb18a24eb899fbc3ae6f8aa468df8e1a5af23fbd534d21c2d0c4"
+    }
+  },
+  "dividends": 89,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 202569308.2130432
+}

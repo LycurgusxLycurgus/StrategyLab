@@ -1,0 +1,436 @@
+STRATEGYLAB  /  HESSE 04                                      19 DIC 2026
+ARQUITECTURA POR CICLOS PARA LAS FASES 1–3
+==========================================================================
+
+DECISIÓN
+
+Recomiendo adoptar como diseño de investigación para revisión un proceso
+por ciclos. Empezar con NI, enfrentarla a C, investigar mecanismos nuevos
+y dedicar una última ronda a corregir o refutar lo aprendido. Conservar
+los padres y comparar todas las bases admisibles antes de elegir.
+
+El hallazgo principal es que detenerse en la primera base aceptable costó
+cuatro resultados económicos favorables. Comparar las cuatro rondas dio
+15 de 32, frente a 11 de 32 al parar en el primer acierto. Esta diferencia
+se reprodujo en ambos paneles. No demuestra que cuatro sea el número ideal.
+
+  ¿Hay bases con potencial para optimizar?       Sí. 15 cumplen el filtro
+                                                económico de investigación.
+  ¿Cuántas tienen prueba estadística fuerte
+   corregida por las alternativas elegidas?      Ninguna.
+  ¿Cuántas están autorizadas para Phase 4?       Ninguna.
+  ¿Cambió algún prompt oficial?                  No.
+
+La arquitectura alcanzó el criterio económico comparativo del ensayo.
+La recomendaría como procedimiento de trabajo. No declararía demostrada
+una fuente permanente de alpha ni equivalencia con Citadel. Todavía falta
+evidencia prospectiva. No iniciaría optimización con la reserva ya vista.
+
+
+1   EL BENEFICIO DE SEGUIR INVESTIGANDO
+--------------------------------------------------------------------------
+
+                                  Primer panel          Transferencia
+                                 20 entradas             12 entradas
+  Procedimiento                Aptas    Estrés         Aptas    Estrés
+  Sólo NI                         2     +202 USD          0      +52 USD
+  Sólo C                          3     +624              1     −121
+  NI y después C, parar           4     +740              1      −69
+  Hasta tres ciclos, parar        5     +886              2     +132
+  Hasta cuatro ciclos, parar      5     +960              6   +1.386
+  Ejecutar cuatro y comparar      7   +1.666              8   +1.984
+  Exigir mayor precisión previa   5     +916              5   +1.070
+  Priorizar la mitad más débil    7   +1.406              7   +1.867
+  Priorizar apoyo entre activos   7   +1.558              6   +1.663
+
+Aptas significa bases seleccionadas que pasaron el filtro económico en
+orden cronológico. Estrés es el beneficio medio de 2020–2025 por entrada
+presupuestada, con todos los costes adversos, incluidos los perdedores.
+Cada activo dispone de una cuenta simulada de 100.000 USD y una asignación
+objetivo de 10.000 USD por operación. Una abstención cuenta como cero.
+Las cifras son acumuladas, no anuales. No representan una cartera común.
+
+  Panel inicial     NI  ##       2   Primer acierto  #####     5
+                                    Comparación     #######   7
+  Transferencia     NI  —        0   Primer acierto  ######    6
+                                    Comparación     ########  8
+
+El procedimiento recomendado eligió 14 bases en el primer panel. Doce
+ganaron bajo estrés posterior y siete pasaron todos los criterios económicos.
+En el segundo eligió diez, nueve ganaron y ocho pasaron. La caída máxima
+mediana a coste base de las seleccionadas fue 1,52 % y 1,74 % sobre la
+cuenta. Retirando el mayor contribuyente de cada panel, la suma de saldos
+adversos de las cuentas separadas siguió positiva en 25.054 y 19.711 USD.
+
+La mejora sobre parar pronto estuvo concentrada. En el primer panel
+comparar ganó en cuatro activos y empató en dieciséis. En transferencia
+ganó en dos y empató en diez. Sólo siete y tres activos, respectivamente,
+ofrecieron más de una alternativa elegible. Conviene gastar los ciclos
+adicionales donde todavía pueda cambiar la decisión.
+
+La evidencia favorece continuar y comparar. No demuestra que mi fórmula
+de clasificación sea única. Ordenar por factor de beneficio después de los
+mismos filtros eligió exactamente las mismas bases en la segunda prueba.
+
+
+2   ARQUITECTURA PROPUESTA
+--------------------------------------------------------------------------
+
+  Mandato, fricción y datos disponibles
+                  |
+  Ciclo 1    NI   Investigar una medición adaptada al activo
+                  |  Guardar señal, rival, operaciones y fallos
+  Ciclo 2    C    Probar una solución independiente de la misma familia
+                  |  Conservar la primera aunque falle la segunda
+  Ciclo 3         Buscar fuera del inventario a partir del fallo observado
+                  |  Contrastar la nueva explicación con una alternativa
+  Ciclo 4         Corregir una causa concreta o refutar el mecanismo
+                  |
+  Phase 2         Comparar todos los padres y revisiones admisibles
+                  |  Si ninguna base supera los mínimos, abstenerse
+  Phase 3         Congelar una base por activo y reconstruirla por separado
+                  |  Consultar el tramo posterior una sola vez
+  Decisión        Descartar, conservar como evidencia o solicitar aprobación
+
+Cada ciclo constó de tres propuestas ejecutables, cada una con su rival.
+Los investigadores vieron resultados de desarrollo. La validación quedó
+cerrada hasta terminar las propuestas. La confirmación sólo se abrió con
+los ganadores ya registrados. Los descartes se simularon también como
+controles para poder auditar las pérdidas y el coste de abstenerse.
+
+NI estima la sensibilidad a otra serie y busca el menor error de seguimiento
+entre 18 referencias antes de consultar resultados de estrategia. C conserva
+la alternativa elegida en Hesse 02 para cada familia. Una caída intradiaria,
+una ruptura de máximos relativos y una recuperación con volumen alto.
+Las referencias son observaciones. Sólo se compró el activo objetivo.
+
+En los ciclos 3 y 4 tres investigadores de IA trabajaron por separado
+para fondos de estilo, fondos internacionales y acciones. Revisaron el
+historial de desarrollo de su grupo, buscaron literatura externa y
+formularon pruebas. Hubo 23 consultas de búsqueda declaradas y una apertura
+adicional. Los tres llegaron por separado a una entrada de fin de mes.
+Es un mecanismo compartido, aunque tenga varios nombres. En el cuarto ciclo
+se les pidió investigar otras explicaciones en lugar de repetirlo.
+
+La regla para elegir entre bases que ya pasaron los mínimos fue la siguiente.
+Para cada una, calcular el beneficio neto bajo estrés por sesión ocupada en
+desarrollo y en validación. Conservar el menor de los dos valores. Elegir
+la base cuyo peor valor fuera mayor. El método no ve el periodo posterior.
+
+Qué dejaría fijo. Semántica de la orden, disponibilidad temporal, cálculo
+del coste, identidad de datos, riesgo, separación cronológica, trazabilidad,
+reproducción y condiciones de descarte.
+
+Qué dejaría al juicio. Elegir la observación adecuada, cuestionar si es
+una aproximación engañosa, identificar la causa del fallo, proponer una
+fuente nueva y determinar qué comparación podría refutarla. Nunca usar
+ese juicio para cambiar un resultado económico ya observado.
+
+No exigiría cuatro ciclos por costumbre. Los cuatro fueron un presupuesto
+experimental. Detendría una línea si no ofrece una prueba nueva o si el
+dato necesario no puede obtenerse. No abriría otra ronda sólo porque el
+resultado anterior no gustó. Si se amplía la búsqueda tras abrir la reserva,
+la arquitectura revisada requiere evidencia nueva.
+
+
+3   BASES CON POTENCIAL ECONÓMICO
+--------------------------------------------------------------------------
+
+Las 15 filas pasaron los filtros económicos. No son 15 señales independientes.
+Validación y posterior son importes netos normales. Estrés corresponde al
+periodo posterior. DD es la caída máxima sobre el capital simulado, estimada
+con el mínimo de cada barra. PF utiliza ganancias y pérdidas netas.
+
+  Activo  Regla              Valid.  Posterior  Estrés     DD     PF   Oper.
+  Primer panel
+  IWD     3_Consumption       1.557     2.991    2.665   1,56%   1,97    41
+  VO      1_2                 1.666     1.210      875   0,78%   1,55    42
+  MSFT    2_0                 6.288     9.201    8.274   1,34%   2,21   117
+  KO      4_Intermediation    1.634     3.011    2.378   1,17%   1,68    79
+  WMT     4_Intermediation    4.281     4.344    3.695   1,33%   1,83    81
+  IBM     3_Calendar          820       3.452    2.918   0,81%   1,63    67
+  JNJ     1_0                 2.977     3.691    2.696   0,87%   1,55   125
+
+  Segundo panel
+  IJJ     4_Relief            3.753     4.193    3.403   1,55%   1,65    99
+  IJK     3_Consumption       1.990     2.751    2.415   1,64%   1,58    42
+  PEP     4_Intermediation    2.102     3.536    2.842   0,95%   1,79    87
+  PG      4_Intermediation    1.307     2.687    2.035   1,27%   1,57    82
+  HD      4_Intermediation    3.351     4.009    3.307   1,84%   1,53    89
+  CSCO    4_Intermediation    2.710     4.819    4.098   1,89%   1,73    90
+  INTC    2_1                 2.813     3.368    2.998   4,43%   1,35    46
+  MCD     4_Intermediation    3.662     1.529      872   1,53%   1,29    83
+
+MSFT destaca como base individual. Tras una pérdida diaria superior a una
+desviación de los veinte retornos previos y una sesión peor que el salto
+nocturno, compra en la apertura siguiente y sale tres sesiones después.
+En el tramo posterior ganó 78,64 USD por operación. El intervalo del 95 %
+para la media fue de 34,57 a 121,66 USD. Sharpe anualizado 1,27. Pasó
+también los filtros económicos anteriores de Hesse 03. Su resultado merece
+una réplica futura sin cambiar la regla.
+
+Intermediation es el hallazgo más interesante de arquitectura. El ciclo 2
+había dado resultados contradictorios al comprar caídas. El ciclo 4
+distinguió una caída aislada de una caída conjunta con SPY precedida por
+una expansión de la volatilidad de mercado. Compara la volatilidad de las
+cinco sesiones anteriores con la de las veinte previas a esas cinco.
+Si la acción y SPY caen y la volatilidad ya se había expandido, entra en la
+apertura siguiente y mantiene tres sesiones. El rival compra caídas conjuntas
+sin esa expansión. No se observa la identidad de los intermediarios.
+
+Aportó cinco de los ocho éxitos del segundo panel. El solapamiento mediano
+de fechas de entrada entre esas cinco acciones fue 68 % de la serie menor.
+Son aplicaciones de una exposición común. Por eso contrasté la señal con
+comprar SPY en las mismas fechas. Falta evaluar una cartera con riesgo
+conjunto limitado. Sumar cinco cuentas como si fueran cinco descubrimientos falsearía
+la diversificación.
+
+
+4   PRUEBAS CONTRA UNA EXPLICACIÓN MÁS SENCILLA
+--------------------------------------------------------------------------
+
+Tras detectar la concentración de fechas, repetí como diagnóstico la compra
+de SPY en exactamente las mismas entradas y salidas. Se utilizó el mismo
+presupuesto objetivo, cantidad entera calculada al cierre anterior y las
+mismas comisiones y fricciones. Se hizo después de los resultados. No se
+empleó para cambiar quién había aprobado.
+
+  Segundo panel           Acción       SPY        Diferencia a coste base
+  PEP                       3.536      3.546               −10 USD
+  PG                        2.687      3.697            −1.010
+  HD                        4.009      2.642            +1.367
+  CSCO                      4.819      3.848              +971
+  MCD                       1.529      3.675            −2.146
+
+La acción quedó, en promedio, 166 USD por debajo de SPY. La señal podría
+aportar información sobre cuándo participar en el mercado. No queda
+demostrado que escoger esas acciones aporte valor adicional. En el primer
+panel KO y WMT sí superaron a SPY. Una cartera concentrada en este resultado
+debería probarse en fechas nuevas.
+
+En MSFT, SPY ganó 6.021 USD en las mismas fechas frente a los 9.201 de la
+regla. MSFT también superó ese control en validación por 4.160 USD. Sin
+embargo, mantener la asignación inicial invertida en MSFT habría ganado
+22.298 USD durante el periodo posterior. La estrategia estuvo expuesta un
+23 % del tiempo. Son objetivos y exposiciones distintos.
+
+Entre todas las bases elegidas, incluidas las fallidas, nueve de catorce
+superaron a SPY en las mismas fechas en el primer panel y seis de diez en
+el segundo. Sólo dos de las 24 superaron la tenencia pasiva del propio
+activo con la asignación completa. Al dimensionar la tenencia pasiva según
+el importe medio invertido por la estrategia, lo hicieron siete de catorce
+y siete de diez. El ajuste por exposición es una aproximación retrospectiva.
+No neutraliza el riesgo sistemático ni la volatilidad.
+
+
+5   QUÉ SIGNIFICA UNA BASE RAZONABLE PARA PHASE 4
+--------------------------------------------------------------------------
+
+Phase 4 permite estudiar los parámetros legítimos de una base inmutable
+en dominios finitos y comprobar estabilidad y vecindad. Explorar uno a uno
+es compatible con el contrato. El archivo oficial no lo exige ni obliga a
+probar todas las combinaciones. Cambiar el sentido de una regla o transferir
+su resultado a otro marco temporal no es una optimización ordinaria.
+
+Separé dos decisiones que en los ensayos anteriores se solapaban.
+
+  Potencial económico. ¿Existe antes de optimizar una base que merece
+  ser estudiada? Exige una señal positiva de desarrollo, una muestra
+  utilizable y un resultado neto con margen en dos tramos sucesivos.
+
+  Evidencia fuerte. ¿Hay razones para descartar que el resultado se deba
+  a la búsqueda múltiple, el calendario o la concentración? Exige además
+  una prueba de incertidumbre y una comparación horaria corregida.
+
+El primer requisito evita pasar las pérdidas a la fase de optimización
+esperando que un parámetro las arregle. El segundo impide confundir una
+candidata de investigación con una ventaja ya probada. Ninguna de estas
+etiquetas autoriza una búsqueda por sí sola.
+
+Criterios fijados antes de generar resultados. Se requerían al menos 30
+operaciones, 12 meses activos, 20 controles rivales, calendario viable y
+tamaño no superior al 1 % del volumen diario observado. En desarrollo,
+beneficio neto positivo y superior a los horarios desplazados. En validación
+y después se pidió, por separado:
+
+  • Más de 2 USD netos por operación con unos 10.000 USD de posición.
+  • Factor de beneficio de al menos 1,10 y resultado positivo con estrés.
+  • Mantener resultado positivo sin la operación más rentable.
+  • Caída adversa máxima del 8 % tanto a coste base como con estrés.
+  • Superar el rival por sesión ocupada y la media de horarios alternativos.
+
+Son umbrales de este laboratorio. No son estándares universales. El margen
+de 2 USD es pequeño. La protección adicional es sobrevivir a triplicar la
+fricción. Requerir evidencia fuerte en cada subdivisión puede descartar
+una base útil para estudiar. Eliminar toda protección permitiría confundir
+el azar con potencial. Por eso conservé las dos lecturas.
+
+Un contraste sobre el segundo panel mantuvo las restricciones de validación
+más duras de Hesse 03. Sólo seleccionó dos bases y ambas superaron el filtro
+económico posterior. El filtro actual seleccionó diez, de las cuales ocho
+lo superaron. Al exigir íntegramente los filtros antiguos tanto en validación
+como después, ninguna de esas diez lo consiguió. La mayor cobertura tiene
+un coste en certeza. No atribuyo la diferencia a la arquitectura solamente.
+
+Problema de resolución estadística. Con las ventanas utilizadas cabían a
+lo sumo 282 desplazamientos semanales alternativos. El p mínimo era 1/283,
+aproximadamente 0,00353. El ensayo inicial exigía 0,05/25 = 0,002. El de
+transferencia tenía 15 candidatos preseleccionados entre los procedimientos,
+con límite de 0,00333. El primer diseño no podía certificar evidencia fuerte
+ni siquiera si la regla superaba todos los desplazamientos.
+
+Se conservó ese resultado. Recalculé todos los desplazamientos diarios
+viables con exclusión de solapamientos. Como cambia el día de la semana,
+sirven de sensibilidad. En el primer panel la prueba fue posterior y en
+el segundo quedó prevista antes de abrir resultados. Los menores valores
+fueron 0,00425 y 0,02550. Tampoco bastan. La corrección por finalistas
+no elimina todo el efecto de investigar 384 casos. No se declaró ningún
+ganador con evidencia fuerte. La próxima campaña debe comprobar de antemano
+la resolución mínima de su prueba y usar fechas nuevas.
+
+El paso oficial requiere además las pruebas de semántica, ejecución y datos,
+una base aceptada, dominios y autorización vinculada a esa base. No se
+modificó el estado de la aplicación ni se concedió esa autorización.
+
+
+6   QUÉ FALLÓ Y CÓMO EVITAR PREMIAR EL INDICADOR EQUIVOCADO
+--------------------------------------------------------------------------
+
+Ciclos de investigación. El tercero exploró calendario, atención por volumen,
+presión vendedora y difusión entre mercados. El cuarto cambió explicaciones
+tras revisar esas pruebas, sin buscar el mejor umbral. Para fondos de estilo
+se comprobó si el volumen cedía tras una semana de ventas. Para fondos
+internacionales se estudió si remitía un episodio de iliquidez. Para acciones
+se aisló el estrés conjunto con SPY. En los cuatro ETF internacionales
+del primer panel no se confirmó ninguna base de la selección recomendada.
+
+                                 Primer panel          Transferencia
+                             Desarrollo  Val.  Post.   Des. Val. Post.
+  NI                              25       5      2      11    1    0
+  C                               31       7      3      19    3    1
+  Investigación abierta           33       5      3      19    3    2
+  Corrección estructural          17       8      5      15    8    6
+
+Aquí se cuentan propuestas individuales que superaron cada paso. Las
+columnas Post. sólo cuentan las que pasaron antes los otros dos pasos. Los
+recuentos no se suman como activos independientes. Puede haber dos reglas
+económicamente aptas en un mismo mercado. El cuarto ciclo tuvo menos señales
+prometedoras al principio, pero obtuvo más resultados repetidos.
+
+La medición por factor de beneficio sin filtros fue un contraejemplo útil.
+En el primer panel obtuvo 2.377 USD adversos por activo, más que los 1.666
+de la recomendación. Sin embargo, sólo cuatro de veinte elecciones cumplían
+también los filtros previos y posteriores. En transferencia fueron cuatro
+de doce. La tabla inicial marcaba por diseño cero aprobaciones formales
+para ese control. La tabla auditada separa inelegibilidad de fracaso real.
+
+El coste adicional es material. Una búsqueda de cuatro ciclos evalúa hasta
+doce propuestas por activo, contra tres en NI. Si se cobra el máximo de
+intentos, NI produjo 2 éxitos por 96 propuestas entre ambos paneles. Cuatro
+ciclos con comparación produjeron 15 por 384. Por cada cien propuestas,
+aproximadamente 2,1 frente a 3,9. El cuarto ciclo aislado habría dejado
+once éxitos, pero su diseño utilizó los fallos anteriores y por tanto no
+cuesta lo mismo que una investigación independiente de tres ideas.
+
+No trataría las rondas como cuatro sorteos para encontrar un gráfico ganador.
+La siguiente ronda necesita una pregunta que la anterior no respondió, un
+cambio identificable, una explicación rival y una prueba económica que
+pueda obligar a descartar la nueva versión. Si falta cualquiera de ellos,
+se detiene la rama.
+
+
+7   DATOS, REPRODUCCIÓN Y PROPUESTA DE ADOPCIÓN
+--------------------------------------------------------------------------
+
+Primer panel
+  ETF  IWD IWF IWN IWO IVV VBR VB VO EWM EWQ EWN EZA
+  Acciones reservadas para transferencia de contexto
+       MSFT JPM KO XOM WMT IBM CAT JNJ
+
+Segundo panel
+  ETF  IVE IVW IJJ IJK
+  Acciones  PEP PG HD DIS CSCO INTC MCD CVX
+
+En el primero se investigaron reglas propias para cada grupo usando sólo
+desarrollo. Sus ocho acciones no constituyen una transferencia ciega de la
+regla de los fondos. En el segundo se aplicaron sin cambios las recetas de
+estilo y acciones, sin pedir a los investigadores que las adaptaran a los
+símbolos nuevos. GE se descartó antes de estudiar beneficios por las
+operaciones corporativas que complicaban el historial. Se usó CVX.
+
+Ambos paneles tienen fechas comunes y sesgo de supervivencia. Cambiar el
+activo no borra la información que se adquirió sobre esos años. La reserva
+es cronológica respecto a cada búsqueda, no una prueba prospectiva en
+tiempo real. No se abrieron precios de 2026. No hay base para comparar
+estos resultados con los de Citadel ni para deducir sus métodos internos.
+
+Barras diarias de Yahoo Finance. Las primeras 500 sesiones desde 2005
+sirvieron para estudiar las referencias. Desarrollo posterior hasta 2014,
+validación 2015–2019 y comprobación 2020–2025. La señal se decide al cierre.
+La compra se simula en la apertura siguiente con acciones enteras. Una sola
+posición por prueba. Distribuciones cuando se poseía el activo antes de la
+apertura exdividendo. Los precios históricos están normalizados por
+particiones. Los lotes equivalentes, la profundidad y los costes efectivos
+del pasado no se certifican. Comisión de 0,005 USD por acción, mínimo de
+1 USD por orden. Fricción de dos puntos básicos por lado y seis bajo estrés.
+Se excluyen impuestos e intereses del efectivo.
+
+Los cálculos incluyen 384 combinaciones principales de regla y activo, cada
+una con un rival, tres ventanas y dos escenarios de costes. Hubo 92.169
+operaciones principales a coste base y 393.610 registros contando rivales
+y costes. No son observaciones independientes. Se verificaron las selecciones
+con un segundo intérprete escalar, los precios desde las fuentes guardadas
+y la transformación de las referencias. La incertidumbre de las medias usa
+2.000 remuestreos en bloques. No se dispone del coste monetario exacto de
+inferencia. Las fuentes y la descripción de cada cambio están en research/.
+
+Decisión propuesta para las fases
+  1. Aprobar para prueba el proceso NI → C → investigación → corrección,
+     manteniendo el registro completo y el presupuesto flexible.
+  2. Clasificar económicamente a los padres y las revisiones sin sustituir
+     la explicación por una puntuación. Registrar las abstenciones.
+  3. Congelar, reconciliar y reproducir. Separar base con potencial, ventaja
+     confirmada y autorización para optimizar. Al no haber prueba fuerte,
+     conservar MSFT y el mecanismo de estrés como prioridades de réplica.
+  4. Conservar en backlog. No cambiar parámetros ni prompts todavía.
+
+Repetición local en PowerShell con Python 3.11 y NumPy 2.2.6
+
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  Set-Location 'artifacts\strategy-development\hesse-cycles-04'
+  python -B replay.py MSFT WMT
+  python -B replay.py
+  python -B review.py
+  python -B sensitivity.py
+  python -B audit.py
+  python -B proof.py
+  python -B bench.py
+
+  Set-Location '..\hesse-cycles-04-transfer'
+  python -B replay.py PEP CSCO
+  python -B replay.py
+  python -B review.py
+  python -B sensitivity.py
+  python -B audit.py
+  python -B proof.py
+  python -B bench.py
+
+Archivos principales de cada carpeta
+  plan.txt, challenge.txt       Criterios y límites iniciales
+  transfer_plan.txt             Compromisos adicionales del segundo panel
+  cycle.py, challenge.py        Ejecución y política de elección
+  research/                     Dossiers, fórmulas, rivales y justificación
+  seal.json, challenge_seal.json Selecciones y huellas anteriores a la reserva
+  comparison_audited.csv        Comparación revisada de procedimientos
+  trials.csv, selection.csv     Intentos completos y decisiones por activo
+  finalists.csv                 Riesgo y horarios de las bases preseleccionadas
+  exposures.csv                 Concentración, años y referencia pasiva
+  clock_spy.csv                 SPY con las fechas de cada estrategia
+  results/*_fills.csv           Órdenes, precios, cantidades y costes
+  results/*_metrics.csv         Métricas de cada prueba, rival y escenario
+  data/*.json                   URL, periodo e identidad de cada instantánea
+
+Las simulaciones se ejecutaron sin conexión a cuentas. Las consultas de
+investigación y descarga de datos públicos sí utilizaron red. Reproducir
+las instantáneas locales no genera evidencia nueva. Las fases oficiales
+permanecen intactas.

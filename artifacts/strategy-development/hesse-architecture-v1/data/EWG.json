@@ -1,0 +1,46 @@
+{
+  "symbol": "EWG",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "EWG.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWG?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "a854125e2917c60e8214dff16e4d38d3b9562c4e4ce55b1c01a3c31c1b39c42e",
+      "retrieved_utc": "2026-12-19T22:16:59.513955+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "f2e4283ab4e14eb5698ce00ae375b1dd700936bc1d4fe555fb15f3fc11ee91b5"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "87db4dbe623fe145627cb952e93acf5eb0fea06263a410892334bbb7e43793b2"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "1e0d34582bd450130029b2ce66dbde51e9abfa0d7ad4cfb8821767aff7b98528"
+    }
+  },
+  "dividends": 30,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 39167400.0
+}

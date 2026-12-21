@@ -1,0 +1,46 @@
+{
+  "symbol": "LQD",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "LQD.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQD?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "0a4e9ad1146f4dbdefcb0b461810e012d138ee595f806504556d75f4aea91294",
+      "retrieved_utc": "2026-12-19T22:17:02.452383+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "c609eb38c25632343ec83311c2120a40ffd0febf8760bd283d3a81334f96dc29"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "63f00a507fc325640fa07182b9a75ab29f7bbfcff840247971bfe3d4c0806b2f"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "ba505fe69272f601d77aa270381ee7e6c6d88a638dc6794ba0086948d69952f8"
+    }
+  },
+  "dividends": 251,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 90399791.1643982
+}

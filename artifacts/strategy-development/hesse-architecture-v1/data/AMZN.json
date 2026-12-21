@@ -1,0 +1,53 @@
+{
+  "symbol": "AMZN",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "AMZN.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "6be52388b9cc614ee1dcb4f8481db88a3b19105289b2a7ec27234ba5d06520b2",
+      "retrieved_utc": "2026-12-20T01:49:59.892438+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "6053f4ee9205bca75ef169c1c73e1f3c352aaa475e4396d84005f7530f8e0a91"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "d21ea92ff6d41ad65d2b991f16a7e648784f63d3e2ce2d98f6b2a4d1b0d94fc4"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "ea835b63d3adf2c05597299d40388838889d72ab7ef5dbb9234b4eb0024b1d46"
+    }
+  },
+  "dividends": 0,
+  "splits": {
+    "1654522200": {
+      "date": 1654522200,
+      "numerator": 20.0,
+      "denominator": 1.0,
+      "splitRatio": "20:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 680026309.6809387
+}

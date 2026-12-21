@@ -1,0 +1,46 @@
+{
+  "symbol": "TGT",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "TGT.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TGT?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "f11ab3651227ad80b7dbe5b6d82936e127c0c3bc84d2157eb883415cd9184948",
+      "retrieved_utc": "2026-12-20T01:50:00.970162+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "c27c61ee387f8fbb458b00f8077021a8f5d3e02fe6622d5e9639d38cc47c2aa6"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "22500a12d506724f4d792d541b4fcb9517727c8a51a02566e4868ef71beccad1"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "cbf64e8516e54336c3e01b9823be37fa1b0608c90574a03a027dca54ee1c2b01"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 297772185.21461487
+}

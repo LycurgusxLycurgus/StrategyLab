@@ -1,0 +1,447 @@
+STRATEGYLAB  /  HESSE 03                                       19 DIC 2026
+CÓMO ELEGIR FUENTES, DESCARTAR RUIDO Y CORREGIR LA INVESTIGACIÓN
+===========================================================================
+
+DECISIÓN
+
+No adoptaría la combinación fija C + NI. Mantendría NI como primera
+hipótesis de medición y C como alternativa independiente. Exigiría que
+cada sustitución explique un fallo observable y supere al padre en datos
+nuevos. Este es mi candidato de arquitectura para revisión. La parte
+económica todavía no está validada.
+
+Ningún proceso consiguió una estrategia apta para Phase 4. No inicié
+optimización ni modifiqué las fases oficiales.
+
+  ¿Combinar C y NI?      La mezcla que parecía buena en Hesse 02 perdió
+                         67 USD por plaza en el primer panel bajo estrés.
+                         NI ganó 1.005 USD. C ganó 487 USD.
+
+  ¿Eliminar cuotas?      Sí para el origen de las ideas. No eliminar el
+                         presupuesto, el requisito de diversidad real ni
+                         la obligación de registrar los descartes.
+
+  ¿Dejar decidir a la IA? Usarla para investigar y cuestionar supuestos.
+                         No confiarle sin control la selección económica.
+                         En el primer panel sólo completó 1 de 12 lotes.
+
+  ¿Encontramos alpha?    No hay evidencia suficiente de una ventaja neta
+                         independiente y repetible. Sí hay hipótesis precisas
+                         para una prueba nueva. Son cosas diferentes.
+
+Los dos paneles se midieron por separado. Las cifras anteriores son medias
+del resultado posterior con ejecución adversa, por plaza presupuestada,
+sobre cuentas de 100.000 USD con unos 10.000 invertidos por operación.
+Una plaza vacía vale cero. No son rendimientos anuales ni de una cartera.
+
+
+1   ARQUITECTURA QUE SOMETERÍA A APROBACIÓN
+---------------------------------------------------------------------------
+
+  Encargo y restricciones reales
+       |
+       +--> NI. Buscar una medición adaptada al activo
+       |         ¿Qué información del activo explica la referencia?
+       |
+       +--> C. Proponer el método que funcionó en otros mercados
+       |         ¿Sigue funcionando aquí sin ajustarlo?
+       |
+       +--> Investigación abierta cuando falta un dato decisivo
+                 ¿Qué resultado haría cambiar de opinión?
+       |
+       v
+  Comparar el padre, el rival y el cambio aislado
+       |
+       +-- Error de datos o de reloj   -> reparar y repetir las ramas afectadas
+       +-- Falta de casos              -> declarar incertidumbre
+       +-- Sin efecto bruto            -> revisar la explicación
+       +-- Bruto positivo, neto débil  -> revisar ejecución y capacidad
+       +-- Señal útil                  -> intentar refutarla y simplificarla
+       |
+       v
+  Congelar sólo si supera desarrollo y validación
+       |
+  Rehacer datos y órdenes por una ruta independiente
+       |
+  Abrir la reserva una vez
+       |
+       +-- Falla  -> conservar el fallo y pedir evidencia futura
+       +-- Pasa   -> revisión humana de la base antes de Phase 4
+
+Las tres rutas son opciones de trabajo, no tres plazas obligatorias.
+La regla de investigación es adaptable. La regla que opera la posición
+debe quedar completamente determinada antes de simularla.
+
+C había elegido, a partir de otros mercados, una caída concentrada en
+sesión, una ruptura relativa frente a la segunda referencia más parecida
+y una recuperación intradiaria con volumen alto. NI busca una referencia
+entre 18 series y estima cuánto suele moverse el activo con ella. Ajusta
+la referencia por esa sensibilidad y evalúa las tres familias sobre el
+precio relativo. Sólo compra el activo. Si la referencia cae con fuerza,
+se puede acertar la relación de precios y perder dinero en la compra.
+
+La mezcla fija tomó el rebote de NI y la continuación y presión de C.
+Era una hipótesis razonable a partir del ensayo anterior. En los doce ETF
+nuevos quedó por debajo de NI en diez. En los ocho siguientes mejoró a NI
+en dos, empató en dos y volvió a quedar por debajo de C en seis.
+El diagnóstico de una familia en un panel no se transfirió automáticamente.
+
+
+2   QUÉ CAMBIÓ AL LEER BRIDGECODE
+---------------------------------------------------------------------------
+
+Contrasté el operador y las fases con AGENTS.md, las tarjetas del motor,
+bridgecode/signal.md y bridgecode/default-practices.md. Utilicé también
+las pautas de best-agent, escritura y diseño de instrucciones. Los criterios
+que importa conservar son los siguientes.
+
+SIGNAL. Una información merece el coste si cambia una decisión y esa
+decisión mejora el objetivo. Medir el volumen de documentación, número de
+fuentes, coincidencia entre evaluadores, menor error de seguimiento o un
+PF alto puede ayudar a investigar. Ninguno equivale a ganar después de
+costes con riesgo admisible. La comparación contra horarios alternativos
+y contra una regla rival pregunta si importa el momento elegido.
+
+DEFAULT D1 y D2. Antes de añadir otro filtro, quitar una pieza y revisar el
+proceso completo. Las rutas libre, libre con control de solapamiento, libre
+con una fuente abierta y reparación estricta eligieron los mismos resultados
+en el primer panel. Esas etapas no demostraron valor económico incremental.
+Se conserva la verificación de duplicados como protección de identidad.
+
+DEFAULT D3. Una métrica fácil puede sustituir al objetivo. Elegir por PF
+de desarrollo obtuvo la mejor media posterior del primer panel. Ese mismo
+selector perdió 596 USD por plaza en validación adversa. Premiar sólo la
+columna ganadora sería elegir un criterio después de conocer la respuesta.
+
+DEFAULT D4. Separar las decisiones por su naturaleza.
+
+  Deterministas    Fechas, disponibilidad indicada por los datos, aritmética,
+                   lotes, comisiones, posición, órdenes y reproducción exacta.
+
+  Híbridas         El código detecta coincidencias de eventos. El investigador
+                   decide si las historias económicas son realmente distintas.
+                   El código mide volumen. Una revisión decide si el volumen
+                   diario representa liquidez ejecutable en la apertura.
+
+  De juicio        Qué participante tiene un motivo para actuar, qué fuente
+                   falta, qué confusión es más peligrosa, qué alternativa
+                   merece una prueba y cuándo cambiar la pregunta.
+
+DEFAULT D5. Volver a los datos originales. Se reconstruyeron las referencias
+personalizadas con cálculo escalar desde las observaciones de origen y se
+comprobaron 95.660 filas. Eso permite detectar errores que dos simuladores
+podrían compartir si ambos recibieran una transformación equivocada.
+
+La analogía con Citadel debe limitarse a la exigencia de evidencia. No
+conocemos sus procedimientos internos. Este estudio no prueba acceso a una
+ventaja institucional. Faltan profundidad en la apertura, ofertas y demandas
+históricas, eventos con hora verificable, capacidad al crecer el capital y
+evidencia prospectiva. Un cierre diario extremo no identifica a un vendedor
+forzado. El mercado no remunera el nombre que le demos a esa historia.
+
+
+3   PRIMER PANEL. CUOTAS, JUICIO Y FUENTES ABIERTAS
+---------------------------------------------------------------------------
+
+SMH, IBB, IYR, IYT, EWW, EWZ, EWT, EWY, DIA, MDY, IJH e IJR.
+XBI se sustituyó por IYT antes de los resultados porque faltaba 2005.
+Se congelaron siete reglas por mercado, sus rivales y 13 formas de elegir.
+El control HH de Hesse 02 se reconstruyó aparte, después de la comparación
+principal. Es diagnóstico y no compite por un pase.
+
+                              Plazas  Validación  Posterior  Posterior   DD
+                              usadas     estrés     normal     estrés  mediana
+  C                             36/36     −560      +1.048      +487    2,28 %
+  NI                            36/36     −160      +1.589    +1.005    1,69 %
+  Mezcla fija                   36/36     −501        +510       −67    2,04 %
+  Una por familia               36/36     −282      +1.409      +852    1,97 %
+  Selección libre               36/36     −498      +1.579      +973    2,09 %
+  Libre con abstención          32/36     −517      +1.601    +1.089    1,89 %
+  PF de desarrollo              36/36     −596      +1.742    +1.176    1,89 %
+  Retador en ámbito válido      36/36     −514      +1.230      +548    2,39 %
+  Retador aun fuera de ámbito   36/36     −839      +1.170      +479    2,26 %
+  Juicio abierto de IA          18/36      −22        +462      +201    2,67 %
+
+DD es la mediana de la caída máxima intrabar con coste base de las reglas
+activas. La tabla presenta el diseño inicial. Algunas ramas de comparación
+permitieron medir reglas sin viabilidad completa. No eran promocionables.
+El filtro común de viabilidad se muestra en el apartado 5.
+
+La selección libre ordenó las seis propuestas de C y NI por el peor de
+tres valores por barra ocupada, media neta, media adversa y ventaja sobre
+horarios desplazados. La cuota aplicó el mismo criterio dentro de cada
+familia. La diferencia posterior fue +121 USD a favor de la libertad,
+pero perdió 216 USD en validación frente a la cuota. Ganó en seis mercados,
+empató en uno y perdió en cinco. La prueba de cambios de signo por mercado
+dio p = 0,223. La libertad dejó una familia sin representación en nueve
+de doce lotes. No hubo superioridad estable.
+
+La ventaja de NI también dependió del grupo. Bajo estrés produjo una media
+de −123 USD en sectores, +2.643 en fondos de países y +495 en índices
+estadounidenses. Atribuir los 1.005 USD agregados a una capacidad general
+para encontrar señales ocultaría el origen del resultado.
+
+Investigación abierta. Tres investigadores de IA trabajaron por separado
+antes de conocer los resultados. Luego otros tres eligieron a partir de
+desarrollo. No se les impuso cubrir las tres familias. Las ideas fueron:
+
+  • Reversión del movimiento nocturno del bono largo TLT frente a un fondo
+    inmobiliario que apenas se movió en sesión. Admitida sólo para IYR.
+  • Fondos asiáticos que conservan parte de la ventaja nocturna sobre SPY
+    pese a ceder parte durante la sesión estadounidense. EWT y EWY.
+  • Transmisión tardía de una subida de SPY a índices de empresas de menor
+    tamaño. MDY, IJH e IJR.
+
+La primera produjo +1.571 USD posteriores bajo estrés. La segunda dio
+−4.308 en EWT y +2.403 en EWY. Las tres aplicaciones de la tercera perdieron.
+Exigir una idea nueva en lugar de la tercera propuesta habitual empeoró
+el resultado. Dejarla competir con el mismo criterio no cambió la selección
+del primer panel. Que una idea tenga una buena explicación no acredita que
+aporte algo al precio disponible para entrar.
+
+
+4   SEGUNDO BARRIDO. ¿PUEDE EL PROCESO CORREGIRSE?
+---------------------------------------------------------------------------
+
+Se añadieron VTI, VTV, VUG, DVY, EWP, EWI, EWL y EWD después de estudiar
+el primer panel. Se preservaron los resultados anteriores. Se compararon
+15 procedimientos. Dos investigadores propusieron mecanismos de calendario
+y dos revisores distintos cuestionaron NI sin ver la validación del activo.
+
+                             Plazas   Validación  Posterior  Posterior   DD
+                             usadas      estrés     normal     estrés  mediana
+  C                            24/24      −678     +1.714    +1.173    1,91 %
+  NI                           24/24      −205     +1.267      +737    1,56 %
+  Mezcla fija                  24/24      −559     +1.391      +854    1,52 %
+  Una por familia              24/24      −291     +1.791    +1.268    1,63 %
+  Selección libre              24/24      −388     +1.361      +833    1,85 %
+  Con viabilidad y solapamiento 13/24       −85       +891      +578    1,35 %
+  Con búsqueda abierta         14/24       −91       +899      +554    1,65 %
+  Reparación condicionada      14/24      −150       +970      +634    1,41 %
+  Transferencia del panel 1    24/24      −324     +1.590    +1.055    1,75 %
+  Sustitución automática de NI 24/24      −193     +1.289      +762    1,58 %
+  Revisión de NI por IA         7/24       +68       +331      +188    1,24 %
+
+La sustitución automática exigió que NI perdiera con costes altos y que
+la alternativa de C ganara bajo estrés, frente al calendario y frente a
+su rival. Sólo cambió una decisión, en VUG. Mejoró 25 USD por plaza.
+El diseño pedía una sustitución máxima. El programa evaluó cada familia
+por separado. Sólo una cumplió, sin efecto sobre el resultado observado.
+
+La revisión de IA conservó siete plazas y no completó ningún lote. Detectó
+que algunas reglas carecían de liquidez, pero también conservó hipótesis
+deficitarias por resultar mejores que un rival aún peor. Hay que separar
+el interés de seguir investigando del permiso de avanzar.
+
+La transferencia eligió cada familia por su mediana en el panel anterior.
+Ganó 318 USD frente a NI en la ventana posterior y perdió 119 USD frente
+a NI en validación adversa. Reutilizó los mismos años en mercados que
+comparten factores. Es evidencia retrospectiva de transferencia, no una
+confirmación temporal nueva.
+
+Las dos fuentes abiertas de esta ronda volvieron a fechas de vencimiento
+y fin de mes ya conocidas. El abridor de una búsqueda debe comprobar la
+novedad del mecanismo contra el historial. Otra redacción no crea una
+estrategia nueva. Se cobraron como intentos y se usaron como comparaciones.
+
+
+5   ¿HUBO REWARD HACKING?
+---------------------------------------------------------------------------
+
+Encontré tres maneras de mejorar la puntuación sin demostrar más alpha.
+No hay base para atribuir intención al modelo.
+
+A. Cambiar el denominador. En el segundo panel la abstención dejó diez
+plazas activas de 24. Declarar sólo las activas da +1.345 USD posteriores
+bajo estrés. Sobre todas las plazas son +560 USD. La revisión de IA pasa
+de +645 a +188 por la misma razón. La posición en efectivo se registra
+a cero, no desaparece de la evaluación.
+
+B. Escoger los mercados fáciles. En desarrollo, las siete reglas excedieron
+el límite de volumen en EWI, EWL y EWD. En EWP fallaron cinco. Omitir esos
+mercados del informe beneficia al selector que puede abstenerse. Forzar
+a otros a operar en ellos tampoco es una comparación justa.
+
+Repetí la contabilidad sobre los mismos resultados, imponiendo a todos
+viabilidad de desarrollo y ámbito declarado. Una exclusión se queda en
+efectivo, sin reemplazo. Es una sensibilidad posterior al diseño inicial.
+Promedios por plaza inicial con coste adverso en el segundo panel:
+
+                                Activas    Validación    Posterior
+  C                               12           −208         +663 USD
+  NI                              13             −0,44      +416 USD
+  Una por familia                 13           −156         +703 USD
+  Libre                           13            −85         +578 USD
+  Transferencia                   13            −13         +628 USD
+  Sustitución automática          13            +11         +441 USD
+  Revisión de IA                   7            +68         +188 USD
+
+C. Ganar por elegir la métrica. El PF de desarrollo, la mediana de caída,
+el porcentaje de aciertos o el número de rechazos cambian el orden. Exigir
+que una sola métrica mande habría premiado procesos diferentes. La medida
+primaria fue el número de estrategias distintas confirmadas por presupuesto.
+Todos empataron en cero. La comparación económica adicional exigía mejorar
+más de 250 USD por plaza frente a C y NI bajo estrés en ambas ventanas,
+con mayoría de victorias por mercado y sin pérdida de estrategias aprobadas.
+Nadie lo consiguió.
+
+Conclusión sobre las cuotas. No impondría una plaza a cada fuente. La
+prueba directa de cuota frente a libertad fue por familia, no por todo
+proveedor posible. También se forzó una plaza a un retador investigado.
+Los resultados no justifican declarar superior ninguna política universal.
+Conservaría la libertad de elegir con un registro obligatorio de cobertura,
+coste, exclusiones y similitud. Una propuesta excluida puede medirse aparte
+para auditar el veto. No se reactiva después de conocer el resultado.
+
+
+6   OPERACIONES Y DESCARTES QUE CAMBIAN LA INTERPRETACIÓN
+---------------------------------------------------------------------------
+
+IBB · HI_0. Rebote después de una caída concentrada durante la sesión.
+Ganó 3.530 USD en validación, 2.653 con estrés y 1.632 con estrés posterior.
+En desarrollo había perdido 204 USD bajo estrés y no superó al calendario.
+En el último tramo volvió a quedar por debajo del rival y falló estabilidad.
+Una ventana ganadora aislada habría dado una aprobación falsa.
+
+EWW · NI_0. Ganó 7.402 USD posteriores, 6.362 bajo estrés, PF 1,76 y caída
+1,20 % en 130 operaciones. Cumplió los filtros del último tramo. Antes falló
+PF, estabilidad, rival e incertidumbre en validación. Este es precisamente
+el resultado que no debe elegirse al abrir la reserva.
+
+EWT · NI_0. Ganó 3.754 USD posteriores, 3.418 bajo estrés, PF 2,60 y caída
+1,37 % en 42 operaciones. La validación sólo tenía 21 operaciones y falló
+precisión y horario. Conservaría la hipótesis de rebote relativo para un
+periodo futuro. No es admisible para optimización.
+
+Sobre las 140 combinaciones principales de regla y mercado, 103 ganaron
+después de costes en el tramo posterior y 85 bajo estrés. Sólo 30 ganaron
+bajo estrés en validación y después. Ninguna superó en orden todos los
+requisitos. Estas combinaciones se solapan. El control HH tardío se conserva
+en archivos separados y no participa en estos recuentos.
+
+
+7   PROPUESTA CONCRETA PARA LAS FASES
+---------------------------------------------------------------------------
+
+Phase 1. Usar la evidencia acumulada para formular una pregunta y escoger
+la primera medición. No convertir el inventario en menú obligatorio. Pedir
+una ficha breve por decisión que pueda cambiar el resultado. Si una nueva
+fuente da las mismas órdenes, exigir un beneficio verificable de calidad
+o coste. Si dos fuentes discrepan, describir la situación que permitiría
+distinguirlas. El modelo puede proponer una fuente ajena al inventario.
+Debe justificar su relación con el activo y el coste de incorporarla.
+
+Phase 2. Automatizar sólo las invariantes del simulador y del presupuesto.
+Mostrar al investigador las pérdidas por retraso, comisiones, capacidad,
+concentración y falta de efecto frente a controles. El diagnóstico guía
+la siguiente prueba sin dictar la respuesta. La búsqueda abierta se paga
+cuando exista una pregunta que las fuentes actuales no resuelvan. Antes de
+aceptar una revisión, comparar el padre intacto y el rival sobre las mismas
+oportunidades y registrar también los mercados donde no se pudo operar.
+
+Phase 3. Reconstruir datos y órdenes de manera independiente. Dejar espacio
+a objeciones fundamentadas sobre causalidad, dependencia, horarios y datos
+revisados. El revisor puede bloquear una contradicción material, pero no
+inventar un pase ni mover el objetivo. Al no haber una candidata aprobada,
+no se ejercitó el juicio de promoción con una ganadora real. La parte
+verificada aquí es la reproducción mecánica y la disciplina de descarte.
+
+Phase 4. No la modificaría. Optimizar una ventaja no establecida premia
+el ajuste al pasado. La próxima decisión útil sería una evaluación
+prospectiva con las dos reglas NI_0 de EWW y EWT como hipótesis previas,
+un tercer mecanismo genuinamente diferente y un rival que discrimine el
+rebote del activo frente a la simple caída de su referencia. Medir primero
+las dos patas por separado y la rentabilidad del activo que se compraría.
+No cambiar a una operación cubierta sin definir un contrato nuevo.
+
+La versión para revisar de estas instrucciones está en el archivo
+propuesta-para-revision.txt. No se instaló como prompt ni se presenta como
+un conjunto de instrucciones ya probado de principio a fin.
+
+
+8   COSTE, LÍMITES Y REPRODUCCIÓN
+---------------------------------------------------------------------------
+
+20 ETF nuevos como objetivo. Sólo compras diarias. Los periodos fueron
+2005–2014 para desarrollo, 2015–2019 para validación y 2020–2025 para
+comprobación posterior. Las primeras 500 sesiones sirvieron para calibrar
+las referencias sin medir beneficios. Quedó fuera 2026. Nuevos símbolos no
+equivalen a nuevos años. Los fondos comparten factores y los investigadores
+pudieron conocer relatos históricos. No hay confirmación prospectiva.
+
+Cada posición se dimensionó al cierre de señal y se compró en la siguiente
+apertura, sólo en acciones enteras ajustadas históricamente. Se mantuvo
+dos, tres o cinco sesiones según la regla, con dividendos y sin posiciones
+simultáneas por estrategia. Comisiones supuestas de 0,005 USD por acción
+con mínimo de 1 USD por orden. Ejecución de dos puntos básicos por lado,
+seis con estrés. El presupuesto es nominal, no volatilidad igualada.
+Los filtros diarios no demuestran liquidez real en la apertura.
+
+Se exigieron al menos 20 operaciones y 20 ejemplos rivales, ocho meses
+activos, límite de volumen de 1 % por lado y control horario viable en
+desarrollo. En cada ventana posterior, al menos 250 USD netos, PF de 1,15,
+media positiva, ganancias en ambas mitades y sin la mejor operación,
+estrés positivo, caída máxima de 8 %, ventaja frente al rival y al
+calendario, límite inferior del 95 % positivo y p de horario hasta 0,05.
+Se usaron 2.000 remuestreos en bloques y horarios desplazados que respetan
+la posición única. Se exigió señal prometedora previa. No hubo finalistas
+para aplicar la corrección múltiple de confirmación. Las pruebas pareadas
+de arquitecturas son diagnósticas. Las propuestas descartadas continuaron
+sólo como auditoría histórica.
+
+140 diseños por mercado y regla, cada uno frente a un rival, tres periodos
+y dos costes. Se conciliaron 1.680 filas de métricas y 164.266 registros de
+operaciones contando ambos costes y controles. Hubo 33.700 operaciones
+principales a coste base. Dos implementaciones calcularon las decisiones
+y el neto. Se reprodujeron los veinte mercados sin cambiar los registros.
+El ancla HH, omitida en la primera ejecución, se calculó después en los
+veinte mercados. Su resultado bajo estrés fue −993 y +776 USD por plaza
+en validación y ventana posterior en el primer panel, y −854 y +112 en
+el segundo. No se usó para reordenar las selecciones congeladas.
+
+Cinco expedientes de investigación abierta con cinco revisiones de juicio.
+El coste de inferencia y los tokens no estuvieron disponibles. El mismo
+panel histórico se reutilizó en cada selector. Igual número de plazas no
+equivale a igual gasto. La comparación separa el rendimiento de selección
+del coste adicional de investigar. Las ideas de calendario se solapan con
+estudios anteriores y no cuentan como evidencia independiente.
+
+Fuentes consultadas por los investigadores, con detalles en research/
+  https://ideas.repec.org/a/ire/issued/v06n012003p1-21.html
+  https://www.sciencedirect.com/science/article/pii/S0378426612000866
+  https://doi.org/10.1111/j.1540-6261.1996.tb02711.x
+  https://www.sciencedirect.com/science/article/abs/pii/S0378426613003051
+
+Las publicaciones motivan hipótesis, sin avalar estos resultados. Los
+manifiestos de data/ identifican las series históricas de Yahoo Finance.
+Los archivos de precios son locales. No se presupone su redistribución.
+
+Ruta local y comandos de PowerShell, Python 3.11 y NumPy 2.2.6
+
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  Set-Location 'artifacts\strategy-development\hesse-adaptive-03'
+  python -B verify_inputs.py
+  python -B replay.py EWW EWT IBB
+  python -B replay.py SMH IBB IYR IYT EWW EWZ EWT EWY DIA MDY IJH IJR
+  python -B replay.py VTI VTV VUG DVY EWP EWI EWL EWD
+  python -B fair.py
+
+El programa replay.py verifica las huellas originales de cada panel por
+separado. Usarlo en lugar de regenerar el cierre del primer panel, que por
+su patrón de nombres también incluiría archivos del segundo. No se necesita
+red para reproducir los resultados locales.
+
+  plan.txt y wave2.txt              Compromisos antes de cada panel
+  study.py y sweep.py               Selección y revisión de propuestas
+  research/                         Fuentes y razones de cada decisión
+  comparison.csv y comparison2.csv  Procesos y coste de abstenerse
+  fair.csv                          Mismo filtro de viabilidad para todos
+  choices.csv y choices2.csv        Cada plaza, incluidas las vacías
+  ledger.csv y ledger2.csv          Todas las reglas y causas de descarte
+  paired.csv y paired2.csv          Diferencias por intervención
+  results/*_fills.csv               Precios, cantidades, costes e importes
+  results/*_metrics.csv             Riesgo, exposición, controles e intervalos
+  seal.json y sealed2.json          Cierre previo a las ventanas posteriores
+
+El operador y las tres fases oficiales coinciden con las copias anteriores.
+No se inició ninguna operación en cuenta ni se promovió ninguna estrategia.

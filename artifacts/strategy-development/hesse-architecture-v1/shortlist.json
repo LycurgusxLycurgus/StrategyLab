@@ -1,0 +1,495 @@
+{
+  "stop": 4,
+  "counts": [
+    3,
+    8,
+    9,
+    13,
+    14
+  ],
+  "picks": {
+    "QCOM": {
+      "only1": "1_2",
+      "rank1": "1_2",
+      "only2": null,
+      "rank2": "1_2",
+      "only3": null,
+      "rank3": "1_2",
+      "only4": null,
+      "rank4": "1_2",
+      "only5": "5_Reclaim",
+      "rank5": "5_Reclaim",
+      "first": "1_2",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "1_2",
+        "5_Reclaim"
+      ],
+      "stop": "1_2"
+    },
+    "AMZN": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": "3_Persistence",
+      "rank3": "3_Persistence",
+      "only4": "4_Intermediation",
+      "rank4": "3_Persistence",
+      "only5": "5_Reclaim",
+      "rank5": "3_Persistence",
+      "first": "3_Persistence",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "3_Persistence",
+        "4_Intermediation",
+        "5_Reclaim"
+      ],
+      "stop": "3_Persistence"
+    },
+    "ORCL": {
+      "only1": "1_0",
+      "rank1": "1_0",
+      "only2": null,
+      "rank2": "1_0",
+      "only3": null,
+      "rank3": "1_0",
+      "only4": "4_Intermediation",
+      "rank4": "1_0",
+      "only5": "5_Dislocation",
+      "rank5": "1_0",
+      "first": "1_0",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "1_0",
+        "4_Intermediation",
+        "5_Dislocation"
+      ],
+      "stop": "1_0"
+    },
+    "TXN": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": "4_Continuity",
+      "rank4": "4_Continuity",
+      "only5": "5_Reclaim",
+      "rank5": "4_Continuity",
+      "first": "4_Continuity",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "4_Continuity",
+        "5_Reclaim"
+      ],
+      "stop": "4_Continuity"
+    },
+    "BAC": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_0",
+      "rank2": "2_0",
+      "only3": null,
+      "rank3": "2_0",
+      "only4": null,
+      "rank4": "2_0",
+      "only5": "5_Diffusion",
+      "rank5": "5_Diffusion",
+      "first": "2_0",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "2_0",
+        "5_Diffusion"
+      ],
+      "stop": "2_0"
+    },
+    "GS": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_0",
+      "rank2": "2_0",
+      "only3": "3_Visibility",
+      "rank3": "3_Visibility",
+      "only4": null,
+      "rank4": "3_Visibility",
+      "only5": null,
+      "rank5": "3_Visibility",
+      "first": "2_0",
+      "veto": [
+        "3_Calendar",
+        "4_Intermediation"
+      ],
+      "review": [],
+      "eligible": [
+        "2_0",
+        "3_Visibility"
+      ],
+      "stop": "3_Visibility"
+    },
+    "AXP": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_0",
+      "rank2": "2_0",
+      "only3": null,
+      "rank3": "2_0",
+      "only4": "4_Intermediation",
+      "rank4": "2_0",
+      "only5": "5_Dislocation",
+      "rank5": "2_0",
+      "first": "2_0",
+      "veto": [
+        "1_0"
+      ],
+      "review": [],
+      "eligible": [
+        "2_0",
+        "4_Intermediation",
+        "5_Dislocation"
+      ],
+      "stop": "2_0"
+    },
+    "USB": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": null,
+      "rank4": null,
+      "only5": null,
+      "rank5": null,
+      "first": null,
+      "veto": [],
+      "review": [],
+      "eligible": [],
+      "stop": null
+    },
+    "NKE": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": "5_Breadth",
+      "rank5": "4_Intermediation",
+      "first": "4_Intermediation",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "4_Intermediation",
+        "5_Breadth"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "LOW": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_1",
+      "rank2": "2_1",
+      "only3": "3_Visibility",
+      "rank3": "3_Visibility",
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": null,
+      "rank5": "4_Intermediation",
+      "first": "2_1",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "2_1",
+        "3_Visibility",
+        "4_Continuity",
+        "4_Intermediation"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "TGT": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": "5_Depth",
+      "rank5": "5_Depth",
+      "first": "4_Intermediation",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "4_Intermediation",
+        "5_Depth"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "COST": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_0",
+      "rank2": "2_0",
+      "only3": null,
+      "rank3": "2_0",
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": null,
+      "rank5": "4_Intermediation",
+      "first": "2_0",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "2_0",
+        "4_Intermediation"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "MRK": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": null,
+      "rank4": null,
+      "only5": null,
+      "rank5": null,
+      "first": null,
+      "veto": [],
+      "review": [],
+      "eligible": [],
+      "stop": null
+    },
+    "PFE": {
+      "only1": "1_0",
+      "rank1": "1_0",
+      "only2": null,
+      "rank2": "1_0",
+      "only3": "3_Calendar",
+      "rank3": "3_Calendar",
+      "only4": null,
+      "rank4": "3_Calendar",
+      "only5": null,
+      "rank5": "3_Calendar",
+      "first": "1_0",
+      "veto": [
+        "5_Depth"
+      ],
+      "review": [],
+      "eligible": [
+        "1_0",
+        "3_Calendar"
+      ],
+      "stop": "3_Calendar"
+    },
+    "ABT": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": "5_Depth",
+      "rank5": "4_Intermediation",
+      "first": "4_Intermediation",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "4_Intermediation",
+        "5_Depth"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "BMY": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": null,
+      "rank4": null,
+      "only5": "5_Depth",
+      "rank5": "5_Depth",
+      "first": "5_Depth",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "5_Depth"
+      ],
+      "stop": null
+    },
+    "BA": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_0",
+      "rank2": "2_0",
+      "only3": null,
+      "rank3": "2_0",
+      "only4": "4_Intermediation",
+      "rank4": "4_Intermediation",
+      "only5": null,
+      "rank5": "4_Intermediation",
+      "first": "2_0",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "2_0",
+        "2_1",
+        "4_Intermediation"
+      ],
+      "stop": "4_Intermediation"
+    },
+    "HON": {
+      "only1": "1_0",
+      "rank1": "1_0",
+      "only2": "2_2",
+      "rank2": "2_2",
+      "only3": null,
+      "rank3": "2_2",
+      "only4": "4_Intermediation",
+      "rank4": "2_2",
+      "only5": null,
+      "rank5": "2_2",
+      "first": "1_0",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "1_0",
+        "2_2",
+        "4_Intermediation"
+      ],
+      "stop": "2_2"
+    },
+    "DE": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": "4_Participation",
+      "rank4": "4_Participation",
+      "only5": null,
+      "rank5": "4_Participation",
+      "first": "4_Participation",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "4_Participation"
+      ],
+      "stop": "4_Participation"
+    },
+    "UPS": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": "3_Calendar",
+      "rank3": "3_Calendar",
+      "only4": null,
+      "rank4": "3_Calendar",
+      "only5": null,
+      "rank5": "3_Calendar",
+      "first": "3_Calendar",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "3_Calendar"
+      ],
+      "stop": "3_Calendar"
+    },
+    "COP": {
+      "only1": null,
+      "rank1": null,
+      "only2": "2_1",
+      "rank2": "2_1",
+      "only3": "3_Calendar",
+      "rank3": "2_1",
+      "only4": null,
+      "rank4": "2_1",
+      "only5": "5_Overhang",
+      "rank5": "2_1",
+      "first": "2_1",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "2_1",
+        "3_Calendar",
+        "5_Overhang"
+      ],
+      "stop": "2_1"
+    },
+    "SLB": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": null,
+      "rank4": null,
+      "only5": null,
+      "rank5": null,
+      "first": null,
+      "veto": [],
+      "review": [],
+      "eligible": [],
+      "stop": null
+    },
+    "OXY": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": null,
+      "rank3": null,
+      "only4": null,
+      "rank4": null,
+      "only5": "5_Transmission",
+      "rank5": "5_Transmission",
+      "first": "5_Transmission",
+      "veto": [
+        "3_Calendar"
+      ],
+      "review": [],
+      "eligible": [
+        "5_Transmission"
+      ],
+      "stop": null
+    },
+    "VLO": {
+      "only1": null,
+      "rank1": null,
+      "only2": null,
+      "rank2": null,
+      "only3": "3_Visibility",
+      "rank3": "3_Visibility",
+      "only4": null,
+      "rank4": "3_Visibility",
+      "only5": null,
+      "rank5": "3_Visibility",
+      "first": "3_Visibility",
+      "veto": [],
+      "review": [],
+      "eligible": [
+        "3_Visibility"
+      ],
+      "stop": "3_Visibility"
+    }
+  }
+}

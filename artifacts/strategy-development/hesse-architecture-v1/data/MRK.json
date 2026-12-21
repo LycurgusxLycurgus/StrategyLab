@@ -1,0 +1,53 @@
+{
+  "symbol": "MRK",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "MRK.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRK?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "7d6cabc4ad73b6ea7d8885329664336714903ded345fbaf9ded20f734b730a41",
+      "retrieved_utc": "2026-12-20T01:49:59.306531+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "50a5874f6c81734914f20c23744a347b72e8e92c1eba78d2da1b6ec8cc704e01"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "5908701acbdc4116f0495dac0d1d10bddd09150bf18491a61920072c5fd80b9b"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "499432fc5c6e46cfea301cd0f3033df2aadf0372e663b08bdd719834e1837207"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1622727000": {
+      "date": 1622727000,
+      "numerator": 1048.0,
+      "denominator": 1000.0,
+      "splitRatio": "1048:1000"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 483265936.04382324
+}

@@ -1,0 +1,53 @@
+{
+  "symbol": "XLU",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "XLU.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "1f6b56b7e3eb2e084286ac1842a30ac3152e79082701fd80e0c0ccbea3cc08e1",
+      "retrieved_utc": "2026-12-19T22:16:57.228298+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "7d5bcb81ed209eb96dd11935b5d00c61452d994eb8d87346db9c295e9677ffe1"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "91b67581e984017d33b935ed04c73aaf1b73c37e618a06673c69e6b159a95e07"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "d804818a22fc106c4228ebbd918fe2c35417988f0da32fe8456ec8ffe5165396"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1764945000": {
+      "date": 1764945000,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 203282429.2869568
+}

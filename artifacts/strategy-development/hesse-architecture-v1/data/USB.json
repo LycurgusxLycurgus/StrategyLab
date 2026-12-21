@@ -1,0 +1,46 @@
+{
+  "symbol": "USB",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "USB.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/USB?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "5d80427b5e74fb29977d26a6271f019d9164d1cc3df9ec35278606cd2d745116",
+      "retrieved_utc": "2026-12-20T01:50:01.510049+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "dd8c7be76b3323e40db2257b16e86239b8ed1bc7a9bcda9a8fc32afe962df503"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "178f8f86fc4c4b883770ac1ca24893ff0c3540fb84441eee1a41b8422ccb8f81"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "43eacd0f613217ba961e5b21ca8e70a0e222371f6beea623574ceaa582f59115"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 289266600.0
+}

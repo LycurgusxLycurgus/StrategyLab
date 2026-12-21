@@ -1,0 +1,46 @@
+{
+  "symbol": "BAC",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "BAC.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BAC?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "d190d97a43c8a23dba9435ffbcc69b844ea7781875199cb0221b9c923b3a48b4",
+      "retrieved_utc": "2026-12-20T01:49:59.152951+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "b5c721e4329f21ce8511cb14f667a564a6a445196e91bc87a4cde001193eec5f"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "8fbcb70caa5f7339e6ad80d1f8ba67b30ef0bc2c51c335766afa4df77bfe4690"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "7423968e21239e6d914d3b6671bc8b16eb9b335c8af60f4497dbd4afeed376b2"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 1445947417.1600342
+}

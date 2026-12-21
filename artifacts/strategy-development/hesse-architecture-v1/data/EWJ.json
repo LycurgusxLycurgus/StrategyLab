@@ -1,0 +1,53 @@
+{
+  "symbol": "EWJ",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "EWJ.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWJ?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "7424d587cf17454a52a8e77b4050cf7479d75df8a474f548f5d41b0b8c26b5bd",
+      "retrieved_utc": "2026-12-19T22:16:58.778987+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "18e7c2c289df66cd810e9d59e19fd6b564a237053cd22a73f89861b6084c5397"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "03ecbdd22effa60169572ec39cf0a070a90400e01b2a4c094139c8a10b214176"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "c53ccb108bbc38bfde312d4a33495b6926b3812d310443616e1eb2ab761ade52"
+    }
+  },
+  "dividends": 39,
+  "splits": {
+    "1478529000": {
+      "date": 1478529000,
+      "numerator": 1.0,
+      "denominator": 4.0,
+      "splitRatio": "1:4"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 238350278.6239624
+}

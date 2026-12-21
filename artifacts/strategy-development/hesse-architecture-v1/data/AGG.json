@@ -1,0 +1,46 @@
+{
+  "symbol": "AGG",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "AGG.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGG?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "2d1a31b6a142981a906cd3c8837347a3e0cf9b2c69a3da99dd56c65d0ce8df94",
+      "retrieved_utc": "2026-12-19T22:17:35.701261+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "741dffe129bf96bfb5b312b3e335c3a21bf26a82319ab17ade180526db58e297"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "f33f90bd0dc9e47dbabebaa2910b203750ecabcd55e5a1a553b2b481851fa313"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "7699615c3a8b70fd43854f3f34b62d17064fff77a60e7bbad04a67fc4863bb69"
+    }
+  },
+  "dividends": 252,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 63240000.0
+}

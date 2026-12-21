@@ -1,0 +1,65 @@
+{
+  "symbol": "NKE",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "NKE.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NKE?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "35e6c04eca48c3be13d774b58cecb3d6576a735ccf387154cd6a67ca1b3e8648",
+      "retrieved_utc": "2026-12-20T01:49:59.473333+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "c525b265f916b41aa1bea3e832b51b9ab0bd3ebef6b6feeedbd4fc49b501ca2e"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "bb1c61119d4e23d29d0bed4d6c244f08bd05f5f27e3f444e146433df9cc110d4"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "d703aa4013628dd74840da528e00dff092ee72b17ffdbf10c5d613041331f466"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1175607000": {
+      "date": 1175607000,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    },
+    "1356532200": {
+      "date": 1356532200,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    },
+    "1450967400": {
+      "date": 1450967400,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 196174756.7047119
+}

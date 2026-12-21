@@ -1,0 +1,45 @@
+{
+  "sources": [
+    "https://www.tandfonline.com/doi/abs/10.2469/faj.v64.n2.11 McConnell and Xu (2008), US market 1926?2005, exact trading-day window, no single-stock open execution evidence.",
+    "https://scholars.duke.edu/publication/773086 Gervais, Kaniel and Mingelgrin (2001), extreme trading activity and subsequent month, no ten-day mega-cap estimate.",
+    "https://finance.martinsewell.com/stylized-facts/dependence/CooperGutierrezHameed2004.pdf Cooper, Gutierrez and Hameed (2004), 1929?1995 portfolio momentum over months conditioned on multi-year market moves. Shorter horizons exploratory."
+  ],
+  "candidates": [
+    {
+      "id": "Calendar",
+      "peer": "SELF",
+      "signal": "(dom>=26) & (lag(dom,1)<26)",
+      "rival": "(dom>=12) & (lag(dom,1)<12)",
+      "hold": 5,
+      "parent": "independent",
+      "diagnosis": "KO 2_0 and 2_1 both failed timing. No prior test isolated monthly timing from return selection.",
+      "mechanism": "Monthly cash deployment could concentrate demand around the turn. First close crossing day 26 approximates this without future calendar data. February may miss a signal.",
+      "falsifier": "Similar net returns starting two calendar weeks earlier would undermine a turn-specific effect.",
+      "costs": "Historical value-weighted 15 bp per turn day could cover 6?10 bp or even 14?18 bp per trade if enough survives. Calendar mismatch and overnight gaps may erase it."
+    },
+    {
+      "id": "Visibility",
+      "peer": "SELF",
+      "signal": "(summ(v,5)>lag(high(summ(v,5),20),5)) & (lag(summ(v,5),1)<=lag(high(summ(v,5),20),6))",
+      "rival": "(summ(v,5)>lag(mean(summ(v,5),20),5)) & (lag(summ(v,5),1)<=lag(mean(summ(v,5),20),6)) & (summ(v,5)<=lag(high(summ(v,5),20),5))",
+      "hold": 10,
+      "parent": "independent",
+      "diagnosis": "JNJ and WMT 2_2 lost money despite elevated volume on a partial recovery. Weekly attention shocks independent of price direction remain untested.",
+      "mechanism": "First weekly volume record against a preceding month of rolling weeks may attract new buyers over subsequent sessions. Large familiar names may already saturate attention.",
+      "falsifier": "An ordinary weekly volume crossing above its historical mean without a record matching or beating the signal rejects incremental visibility.",
+      "costs": "Delayed demand would need roughly 1 bp per session ordinary or 1.8 bp stressed at the upper bounds. Monthly evidence leaves shorter accumulation uncertain."
+    },
+    {
+      "id": "Persistence",
+      "peer": "SPY",
+      "signal": "(lag(c,5)>lag(c,25)) & (lag(c,25)>lag(c,45)) & (ref>lag(ref,40))",
+      "rival": "(lag(c,5)>lag(c,25)) & (lag(c,25)>lag(c,45)) & (ref<=lag(ref,40))",
+      "hold": 10,
+      "parent": "independent",
+      "diagnosis": "MSFT and JPM lost on both relative breakouts. CAT 2_1 failed timing. New highs do not establish repeated gains in a supportive market.",
+      "mechanism": "Two consecutive positive twenty-session blocks excluding the latest week proxy persistent buying. A rising market may reinforce investor extrapolation beyond the initial move.",
+      "falsifier": "Equal or stronger results for the same stock path in flat or falling SPY refute market reinforcement. Even a win could reflect market beta.",
+      "costs": "Historical 93 bp monthly long-short spread after up markets motivates testing against 6?10 and 14?18 bp round trips. Neither the long leg nor this compression to weeks is established."
+    }
+  ]
+}

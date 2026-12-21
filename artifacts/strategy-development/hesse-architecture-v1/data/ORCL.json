@@ -1,0 +1,46 @@
+{
+  "symbol": "ORCL",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "ORCL.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "91f4d80b391c2ec8125443a3a3dd2aeac33d0c255fda072c9287961320d2de0b",
+      "retrieved_utc": "2026-12-20T01:50:00.494838+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "2817bfff808641f130f6de7608cfd79d11d937d4065d429e41536f091af7eddd"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "83a00c272bf44a7e32cadf5ffd9bd02bb7c62993b6a546a84439647f5e1f9828"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "4ba8ca423ae62f7edc952ac52167394e3bb339ce6aaa2024784074ad4e747133"
+    }
+  },
+  "dividends": 66,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 646090800.4302979
+}

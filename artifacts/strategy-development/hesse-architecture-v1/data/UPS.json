@@ -1,0 +1,46 @@
+{
+  "symbol": "UPS",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "UPS.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/UPS?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "cfe9eab9e74fb8e2e72193205f065de6724e8d918eb3c0d7db6ebccd373d49ee",
+      "retrieved_utc": "2026-12-20T01:50:00.970162+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "b8a3052b58719dfd889127ee937d42c22fa2d5b4d710dd6c7f6e2a6b65dbabdd"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "81ca275e7630347bd7d93ea2c7611b7f560d505b46daa4e8796a80690d27a96f"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "52ee09d57899e20079388f9b19e551e887f1aef1e0e42c6a9c8562fcb13c5b99"
+    }
+  },
+  "dividends": 84,
+  "splits": {},
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 267964622.14736938
+}

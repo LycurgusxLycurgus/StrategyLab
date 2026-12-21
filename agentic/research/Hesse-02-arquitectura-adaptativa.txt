@@ -1,0 +1,497 @@
+STRATEGYLAB   /   HESSE 02                                  19 DIC 2026
+ARQUITECTURA PARA DESCUBRIR, CORREGIR Y DESCARTAR ESTRATEGIAS
+==========================================================================
+
+VEREDICTO PARA DECIDIR
+
+Conservaría dos candidatos de arquitectura para Phase 1. Usaría C para
+escoger cómo investigar cada familia de reglas y NI como alternativa que
+busca una referencia propia para el activo. Probaría su combinación antes
+de incorporarla. La combinación exacta que recomiendo aún no está validada.
+
+Ninguna estrategia se ganó el pase a Phase 4. La única que llegó desde
+desarrollo hasta una validación satisfactoria ganó 195 USD en los seis años
+siguientes y perdió 977 USD al exigir una ejecución más costosa.
+
+La prueba decisiva de arquitectura fue una segunda ronda de ocho ETF nuevos.
+En cada mercado se compararon tres propuestas por proceso, con el mismo
+capital, fechas y costes. C y NI mejoraron al control en los ocho mercados
+bajo estrés posterior. Ambos quedaron en positivo en sólo cuatro de ocho
+al comparar la mediana de cada mercado. El control perdía en siete.
+
+                                     Validación    Posterior   Caída mediana
+                                      adversa       adverso     a coste base
+  HH  Heurísticas de partida          −1.505 USD    −1.510 USD      2,65 %
+  C   Elegir por familia                −704 USD      +353 USD      1,94 %
+  NI  Investigar para el activo         −280 USD       +88 USD      1,41 %
+
+Son medianas de 24 resultados individuales. No representan una cartera.
+La primera cifra negativa de C y NI importa. Hubo una mejora relativa
+grande sin rentabilidad sostenida. Tampoco fueron los únicos diseños que
+mejoraron al control en ocho mercados. II también lo hizo, pero terminó
+con una mediana de −178 USD bajo estrés posterior.
+
+Decisión recomendada
+  • Llevar C y NI a una prueba prospectiva de arquitectura.
+  • Conservar la comparación con la regla original y con un rival sencillo.
+  • No imponer una cuota por fuente. Sustituir una fuente cuando pueda
+    medirse qué información falta y por qué otra fuente debería aportarla.
+  • Mantener las fases oficiales intactas. No optimizar ninguno de estos
+    resultados en los periodos ya utilizados.
+
+
+1   QUÉ DEBE HACER LA ARQUITECTURA
+--------------------------------------------------------------------------
+
+  Encargo concreto
+       |
+       +-- Qué acción se pretende anticipar, cuándo y con qué limitaciones
+       |
+       +-- H. Regla sencilla con datos disponibles y un rival creíble
+       |      |
+       |      +-- ¿Tiene efecto bruto? ¿Sobrevive al retraso y al coste?
+       |      +-- ¿Hay casos independientes para separar ambas reglas?
+       |
+       +-- C. Elegir una primera prueba con evidencia de OTROS mercados
+       |      de la misma familia, sin usar el resultado futuro del activo
+       |
+       +-- NI. Si falta contexto, buscar una medición propia del activo
+       |      y comprobarla antes de mirar el beneficio de operar con ella
+       |
+       +-- Comparar con el padre cambiando una cosa por vez
+       |      |
+       |      +-- Mejora repetible   -> conservar ambas versiones y explicar
+       |      +-- Resultado similar  -> preferir la regla más simple
+       |      +-- Resultado peor     -> descartar el cambio y guardar el fallo
+       |
+       +-- Phase 2. Simular a coste base y adverso con controles posibles
+       |
+       +-- Phase 3. Reproducir la base congelada y consultar la reserva
+                  una vez. Si falla, volver a investigar con datos nuevos.
+
+Los dos candidatos resuelven problemas diferentes.
+
+C pregunta qué forma de investigar suele funcionar para esta familia.
+Se calculó el resultado mediano de cada alternativa en desarrollo en otros
+mercados. En la segunda ronda eligió la misma estructura para los ocho ETF.
+Para el rebote, separó la pérdida durante la sesión del salto nocturno.
+Para la continuación, comparó el precio con la segunda referencia más
+correlacionada. Para la presión vendedora, buscó recuperación intradiaria
+con volumen alto. Esta receta quedó fijada con los mercados anteriores.
+La identidad de la referencia sí dependía del activo.
+
+NI pregunta cuánto del movimiento del activo se explica por otra serie.
+Buscó entre 18 referencias. Estimó la sensibilidad del activo en las primeras
+250 sesiones y midió el error en las siguientes 250. Eligió el menor error,
+sin calcular qué referencia daba más dinero. Dividió el precio del activo
+por el de la referencia elevado a esa sensibilidad. Sobre esa relación,
+separó lo sucedido en sesión y fuera de ella. Sólo se compró el ETF objetivo.
+No se operó una cobertura ni se presupuso neutralidad de mercado.
+
+La propuesta combinada asignaría la primera plaza a C, la segunda a NI
+cuando presente una medición defendible y la tercera al rival que mejor
+pueda refutar la explicación. Si las dos producen los mismos eventos,
+se fusionan. Si faltan tres ideas diferentes con evidencia, el lote queda
+incompleto. El rival no cuenta como una tercera estrategia para aprobarlo.
+
+Por qué probar esa combinación. En la segunda ronda, C rindió mejor en
+continuación y presión. NI destacó en rebotes. Medianas posteriores bajo
+estrés de ocho pruebas por familia, en USD.
+
+                       Rebote      Continuación      Presión
+  C                     −710            +488           +683
+  NI                    +876            −596           −232
+
+Elegir ahora el mejor de cada columna produciría una cifra artificial.
+Estas diferencias sirven para formular una hipótesis nueva. No he sumado
+las columnas ganadoras ni les he atribuido una rentabilidad conjunta.
+
+
+2   FUENTES Y MÉTODOS. CÓMO SE ELIGIERON
+--------------------------------------------------------------------------
+
+Una fuente aporta observaciones. Un método establece qué comparar para
+intentar desmentir una explicación. La arquitectura decide cuándo gastar
+otra prueba, qué cambiar y cuándo detenerse.
+
+Fuentes heurísticas. Apertura, máximo, mínimo, cierre, volumen y dividendos
+del activo. Reglas iniciales inspiradas en los rebotes, rupturas y presiones
+que aparecieron en Hesse 01. HH es un control económico sencillo. No se
+volvió a ejecutar el prompt completo de Phase 1 como si fuera HH.
+
+Fuentes investigadas. En la primera ronda se buscó qué serie se movía más
+con cada activo entre SPY, RSP, EFA, EEM, SHY y AGG. Se conservaron también
+las segundas referencias. En la segunda ronda se añadieron los doce activos
+anteriores. El investigador pudo escoger una referencia distinta y ajustar
+su influencia. Se buscaron relaciones dentro de ese universo predefinido.
+El ensayo no demuestra que un agente pueda descubrir cualquier proveedor
+externo ni que conozca la causa económica de una correlación.
+
+Métodos heurísticos. En cada fila se negocia desde la apertura siguiente.
+  0  Rebote. Retorno diario inferior a menos una desviación de los veinte
+     retornos anteriores. Mantener tres sesiones. Rival de caída moderada.
+  1  Continuación. Cierre por encima de los veinte cierres anteriores.
+     Mantener cinco sesiones. Rival de subida sin ruptura.
+  2  Presión. Retorno negativo con volumen mayor que su media previa de
+     veinte sesiones. Mantener dos sesiones. Rival de volumen ordinario.
+
+Métodos investigados. Se probó si importa cómo se produjo el resultado.
+En rebotes se exigió una sesión peor que el salto nocturno. En rupturas,
+una sesión positiva. Con presión, un cierre superior a la apertura pese
+a la caída diaria. El rival toma la otra rama. Cuando existe referencia
+se aplica la regla a precios relativos. El volumen siempre es del activo.
+
+La motivación fue separar movimientos comunes de movimientos específicos
+y contrastar el horario en que se forma el precio. Las fuentes de contexto
+se documentan al final. Los umbrales y aplicaciones son diseños del ensayo.
+No se ha observado quién compró o vendió ni su motivo.
+
+Principios que exigiría para ampliar la búsqueda en cada nuevo encargo
+
+  1. Escribir el dato que falta y la decisión que podría cambiar. Si el
+     supuesto es venta forzada, una caída de precio no identifica al vendedor.
+  2. Buscar primero el registro más directo accesible. Revisar procedencia,
+     derechos, versiones, hora de publicación, correcciones y muestra vista
+     por el autor. Una copia del mismo proveedor no añade evidencia.
+  3. Seleccionar la fuente por la calidad de la medición en un tramo previo.
+     Por ejemplo, error de seguimiento en un segundo tramo, no ganancia de
+     la estrategia. Rechazarla si no mejora la medición sin referencia.
+  4. Inventar o adaptar el método sólo tras indicar qué alternativa separa.
+     Exigir ejemplos posibles de acuerdo y desacuerdo con el mismo reloj.
+  5. Cobrar cada búsqueda al presupuesto. Guardar fuentes rechazadas,
+     decisiones coincidentes y candidatos fallidos. Conservar el padre.
+  6. Si el bruto funciona y el neto falla, investigar liquidez, retraso y
+     ejecución. Si no hay bruto, cambiar la explicación. Si faltan eventos,
+     ampliar evidencia antes de añadir filtros. Si funciona, intentar
+     eliminar el componente más caro y comprobar si el resultado se mantiene.
+
+El punto 3 se ensayó mediante el error de seguimiento. El rechazo obligatorio
+frente a no utilizar referencia y la búsqueda abierta de datos externos son
+recomendaciones para la próxima versión.
+
+
+3   PRIMER ENSAYO. SEPARAR FUENTE Y MÉTODO
+--------------------------------------------------------------------------
+
+Ocho mercados iniciales, XLK, XLF, XLY, XLP, EWJ, EWG, IEF y LQD.
+Cuatro reservados, XLU, XLV, EWA y EWC. Se investigaron seis formas de
+medir cada una de las tres familias. Total de 216 pruebas de regla y mercado.
+
+Cada nombre de dos letras identifica fuente y método, en ese orden.
+H usa la heurística. I usa la primera referencia o la separación intradiaria,
+según la posición. B utiliza la segunda referencia. Las restantes filas
+son procedimientos para elegir tres reglas del mismo conjunto.
+
+                            Doce mercados                  Cuatro reservados
+                     Valid.    Posterior   Posterior       Valid.   Posterior
+                     estrés       base       estrés        estrés     estrés
+  HH Control         −1.493       +857         −39         −1.663      +467
+  IH Fuente            −825       +756          −2           −530      +273
+  HI Método            −608       +941        +360           −608       −45
+  II Ambos             −284       +365        −201           −115      −198
+  A08 adaptado         −607     +1.270        +441           −524       +17
+  D Diagnóstico        −622     +1.347        +515           −620      −123
+  R Resistencia        −294     +1.347        +515           −354       +31
+  C Por familia        −445       +607        +237           −608      +386
+
+Medianas en USD. Las dos columnas reservadas son un subconjunto de las
+anteriores. IH fue el único proceso con un pase numérico en validación,
+EWJ. Esa prioridad se fijó antes de consultar los cuatro mercados reservados.
+Ninguno superó el margen exigido frente a HH en la reserva.
+
+Qué aportó cambiar una sola decisión. Sobre las mismas 36 combinaciones
+de familia y mercado, usando el resultado posterior bajo estrés, la mediana
+de las diferencias emparejadas fue la siguiente.
+
+  Cambiar sólo el método frente a HH              +209 USD   22 mejoras
+  Cambiar sólo la fuente frente a HH               +66 USD   21 mejoras
+  Añadir la fuente al método investigado           −399 USD   14 mejoras
+  Añadir el método a la fuente investigada         −175 USD   15 mejoras
+  Sustituir la primera fuente por la segunda        −99 USD   16 mejoras
+
+La mejora de cada pieza por separado no se sumó. Medir un rendimiento
+relativo ya elimina parte del movimiento común. Filtrar después por el
+horario puede eliminar también movimientos aprovechables. Esa explicación
+es plausible y todavía tiene que probarse frente a la pérdida de actividad.
+
+A08 eligió por familia la mejor de cuatro combinaciones usando el peor
+valor entre la media neta, la media adversa y la ventaja sobre horarios
+desplazados, por barra ocupada. Es una adaptación de Hesse 01.
+D intentó corregir primero el método ante falta de cobertura o efecto,
+y primero la fuente en los demás casos. Exigió mejora en neto adverso y
+expectativa. R evaluó las seis combinaciones y priorizó el peor resultado
+por barra de las dos mitades, de quitar la mejor operación y de comparar
+con el rival. C eligió según la mediana de desarrollo de otros mercados,
+excluyendo al propio mercado cuando pertenecía al grupo inicial.
+
+
+4   SEGUNDO ENSAYO. INVESTIGACIÓN ESPECÍFICA PARA EL ACTIVO
+--------------------------------------------------------------------------
+
+Se congeló un segundo diseño después de revisar el primero. Ocho ETF
+adicionales, 24 pruebas por mercado. Se conservaron los controles originales.
+La búsqueda N estima una relación propia para cada entrada al laboratorio.
+
+  Activo    Referencia simple   Investigada   Sensibilidad   Menor error
+  XLB             RSP               EEM           0,57          42 %
+  XLI             RSP               RSP           0,91          49 %
+  XLE             EEM               EWC           1,11          35 %
+  EWH             EEM               EEM           0,53          36 %
+  EWS             EEM               EEM           0,45          36 %
+  EWU             EFA               EFA           0,86          50 %
+  TIP             AGG               IEF           0,88          46 %
+  VNQ             RSP               RSP           0,87          22 %
+
+La reducción compara la desviación de los retornos logarítmicos residuales
+con la de los retornos sin ajuste en el segundo tramo de perfilado. Ese
+tramo sirvió para elegir, por lo que las cifras son optimistas. En cinco de
+ocho mercados se conservó el mismo símbolo de referencia y cambió su peso.
+El beneficio de cambiar sólo ese peso no se aisló del de ampliar la búsqueda.
+
+Resultados de las 24 plazas por proceso. Importes en USD. La última columna
+cuenta mercados donde la mediana de sus tres plazas mejoró a HH bajo estrés
+en 2020–2025. El control se compara consigo mismo.
+
+                         Validación   Posterior   Posterior  Caída  Mejora
+                            estrés       base      estrés    base
+  HH  Control               −1.505       −357      −1.510    2,65 %    —
+  IH  Sólo fuente             −903       +489        −616    2,10 %   6/8
+  HI  Sólo método             −608       −196        −534    1,93 %   8/8
+  II  Ambos                   −484       +417        −178    1,40 %   8/8
+  A08 Selección por margen    −902       +138        −346    1,71 %   6/8
+  D   Diagnóstico             −989       +567         −77    1,81 %   6/8
+  R   Resistencia             −846       +359         −77    1,72 %   6/8
+  C   Elección por familia    −704       +813        +353    1,94 %   8/8
+  K   Un cambio cada vez      −860       −218      −1.031    2,26 %   4/8
+  K+  Con búsqueda adicional  −622       +289        −793    1,84 %   6/8
+  NH  Nueva fuente y peso   −1.333       −173      −1.429    1,90 %   6/8
+  NI  Nueva medida y método   −280       +555         +88    1,41 %   8/8
+
+El criterio previo para seguir investigando pedía mejorar la mediana de HH
+en más de 250 USD en ambas ventanas bajo estrés, mejorar en más de cuatro
+mercados y no perder estrategias calificadas. Varios diseños lo cumplieron.
+Para recomendar adopción también se exigía una estrategia confirmada.
+Ninguno la produjo. C y NI fueron los únicos con una mediana posterior
+positiva bajo estrés. Su elección para el próximo ensayo es exploratoria.
+
+Comprobación de la capacidad de corregirse. K prueba primero el método
+para rebote y presión, y la fuente para continuación. Cuando fracasa,
+prueba el otro cambio desde la base. K+ abre una tercera vía si ambos fallan.
+Después de aceptar un cambio ensaya el complemento una vez. Sólo acepta si
+mejoran la media por operación, el total adverso y la resistencia, con
+suficientes datos. K+ hizo 68 comparaciones contra padres. Aceptó 18 y
+rechazó 50. La nueva referencia entró en cuatro ramas. En dos también ganó
+el cambio de método. Frente a K mejoró la mediana adversa posterior en
+238 USD, pero siguió perdiendo dinero. No conviene imponer ese recorrido
+como único camino. Puede descartar una combinación útil si su primer paso
+aislado falla. Mantendría un presupuesto separado para comprobarlo.
+
+
+5   QUÉ GANÓ DINERO Y POR QUÉ NO AVANZÓ
+--------------------------------------------------------------------------
+
+EWJ · IH_0 · Única finalista numérica de las dos rondas
+
+Se utilizó el cierre de EWJ dividido por EFA. Si el retorno diario de esa
+relación caía más de una desviación anterior, se compraba EWJ durante tres
+sesiones. La comparación era contra descensos relativos menores.
+
+                                    2015–2019       2020–2025
+  Operaciones                             127             147
+  Bruto con distribuciones           3.928,32        1.075,54
+  Comisiones                           257,94          294,07
+  Ejecución                            507,51          586,32
+  Neto                               3.162,86          195,15
+  Neto adverso                       2.147,84         −977,49
+  Factor de beneficio                    1,54            1,02
+  Caída adversa intrabar                 0,94 %          2,19 %
+  Intervalo 95 % por operación    +7,59 a +42,98   −22,56 a +24,99
+  Valor p del control horario          0,034           0,696
+
+La mayoría del efecto se perdió antes de restar los costes. En el segundo
+periodo quedaron 1,33 USD netos por operación. El rival fue mejor por barra.
+Un programa independiente obtuvo las mismas operaciones. Se reprodujo la
+regla y se descartó su ventaja económica.
+
+XLI · NI_0 · Ejemplo del peligro de rescatar una regla con el último tramo
+
+En 2020–2025 ganó 7.298 USD netos y 6.357 bajo estrés en 118 operaciones,
+PF 2,48 y caída 0,62 %. En validación perdió 135 USD bajo estrés y falló
+frente al rival. Una regla que habría sido rechazada no puede rehabilitarse
+con ese mismo tramo. Hace falta una muestra nueva.
+
+XLI · NI_1 y BH_1 · Casos útiles para investigar continuación
+
+NI_1 usa XLI frente a RSP con la sensibilidad aprendida. Exige un máximo
+relativo de veinte sesiones y una sesión positiva. Ganó 2.365 USD bajo
+estrés en validación y 2.484 en confirmación. La segunda ventana tuvo
+75 operaciones, PF 1,57 y caída 1,26 %. Falló precisión y comparación
+horaria. El rival de validación tampoco tuvo suficiente cobertura.
+
+BH_1 usa XLI frente a SPY y una ruptura sin filtro de sesión. Ganó 1.887 y
+3.597 USD bajo estrés respectivamente. Su prueba de horario posterior dio
+p = 0,110. Una compra pasiva de la misma asignación en XLI produjo unos
+18.976 USD en esa ventana con exposición mucho mayor. La dirección del
+mercado es una alternativa real a la explicación de la señal.
+
+De las 408 combinaciones de regla y activo, 70 ganaron bajo estrés en
+ambas ventanas. Las combinaciones comparten activo, periodo y decisiones.
+No son 70 descubrimientos independientes. No hubo pase a optimización.
+
+
+6   CAMBIOS CONCRETOS QUE PROPONGO PARA STRATEGYLAB
+--------------------------------------------------------------------------
+
+Phase 1 · Descubrir
+
+En 01_research.md propondría añadir una ficha de decisión a cada
+propuesta. Debe registrar la pregunta,
+el observable necesario, la fuente inicial, el método inicial, qué no
+explica el padre, qué buscar, cómo se medirá la calidad sin beneficios,
+la evidencia que descartaría el cambio y su coste. Las fuentes habituales
+serían sugerencias ampliables. Guardar una nueva fuente por su procedencia
+y el problema que resuelve, no sólo por su nombre.
+
+Para el primer lote empezaría con el método de C por familia. NI tendría
+presupuesto para cuestionar esa elección. Una fuente sin hora verificable
+de disponibilidad o con una versión revisada posteriormente queda excluida
+de las conclusiones. Los mercados con horarios diferentes necesitan una
+comprobación explícita de la hora en la que podía conocerse cada dato.
+
+Phase 2 · Corregir la causa
+
+En 02_approach_trials.md exigiría la matriz de cuatro comparaciones
+HH, IH, HI, II siempre que se discuta el valor de una fuente y un método.
+Congelar reglas y escenarios antes de abrir resultados. Contabilizar las
+pruebas descartadas y el rendimiento marginal de cada paso. Verificar que
+el control respeta la misma ocupación, volumen, calendario y costes.
+Separar poca evidencia de una hipótesis económica refutada. No confundir
+un cambio de régimen con un problema de ejecución.
+
+Phase 3 · Congelar
+
+En 03_base_strategy.md pediría una segunda lectura independiente del dato
+nuevo, además de reproducir las órdenes. Los dos simuladores de este ensayo
+comparten el archivo que contiene la referencia transformada. Pueden coincidir
+aunque la transformación esté mal. El siguiente control debe reconstruirla
+desde las fuentes originales. Registrar huella del dato, regla y costes,
+criterio de rechazo y única apertura autorizada de la reserva. Conservar
+la exigencia de reproducir una base sin optimizar antes de pasar a Phase 4.
+
+Siguiente prueba concreta. Comparar C, NI y la política combinada con HH
+en grupos temporales y de mercado aún no utilizados. Reservar el mismo
+número de consultas y oportunidades por proceso. Incluir una prueba sin
+ajuste de sensibilidad y otra que mantenga la sensibilidad y cambie
+únicamente la referencia. Exigir rentabilidad absoluta bajo estrés, no sólo
+mejora frente al control. Registrar el coste de oportunidad de abstenerse.
+No utilizar la tabla de este informe para escoger ventanas ni parámetros.
+
+
+7   PRESUPUESTO, AUDITORÍA Y LÍMITES
+--------------------------------------------------------------------------
+
+20 ETF objetivo. Todas las operaciones son compras simuladas de fondos
+estadounidenses en barras diarias. Datos de enero de 2005 a diciembre de
+2025. Las primeras 500 sesiones se usaron sólo para investigar las fuentes.
+Después se reinició la serie. Desarrollo hasta 2014, validación 2015–2019
+y comprobación posterior 2020–2025. El segundo ensayo utiliza símbolos
+adicionales, pero comparte los mismos años y puede compartir choques de
+mercado. La comprobación histórica no equivale a una prueba prospectiva.
+
+Capital 100.000 USD por serie y regla. Tamaño objetivo 10.000 calculado
+al cierre y redondeado a acciones enteras. Las aperturas pueden modificar
+el importe efectivo. Una sola posición. Se compró en la siguiente apertura
+y se liquidó en la apertura programada. Comisiones de 0,005 USD por acción
+con mínimo de 1 USD por orden. Ejecución de dos puntos básicos por lado
+y seis en estrés. Precios normalizados por particiones y dividendos de la
+posición. No se observaron spreads ni profundidad histórica. La comisión
+y la ejecución son supuestos. El volumen diario no certifica capacidad en
+la apertura. Los lotes anteriores a particiones son equivalentes ajustados.
+
+Los filtros incluían veinte operaciones y ocho meses activos, al menos veinte
+ejemplos del rival, 250 USD netos, PF de 1,15, media positiva, dos mitades
+positivas, resultado sin el mejor negocio positivo, estrés rentable, caída
+máxima de 8 %, límite inferior del 95 % positivo y ventaja sobre un rival
+y horarios desplazados. Se utilizaron 2.000 remuestreos en bloques de
+operaciones. El valor p de horario compara la media con la de calendarios
+desplazados en múltiplos de cinco sesiones sin violar la ocupación. En 25
+filas principales entre los tres periodos faltó un desplazamiento válido. Se bloquearon
+con p = 1 por construcción. No interpretar ese código como estimación.
+El control de comparaciones múltiples sólo alcanzó una finalista previa.
+Las comparaciones entre procesos y sus subgrupos son exploratorias.
+
+Presupuesto económico. Se realizaron 216 pruebas en el primer panel y
+192 adicionales en el segundo. Cada prueba incluye candidato y rival,
+tres periodos y dos escenarios de costes. Total de 4.896 filas de métricas,
+134.170 operaciones principales a costes base y 664.602 registros incluyendo
+rivales y repeticiones de costes. Cada simulación se contrastó con un segundo
+intérprete escalar. Se conciliaron los registros de operaciones con los
+netos por identificador y escenario. EWJ y XLI se reprodujeron además desde
+los programas guardados.
+
+Todos los procesos tuvieron tres plazas por activo. Los datos de desarrollo
+se calcularon una vez y se compartieron. En el segundo ensayo, K habría
+requerido 74 evaluaciones contando los padres, y K+ 92. D habría requerido
+121. NI evaluó 18 series por mercado para obtener la referencia. Esos costes
+no equivalen a consultas de lenguaje ni a tiempo de analista. No hay una
+medición monetaria fiable del coste total. No se compraron datos.
+Un error al guardar el símbolo de referencia interrumpió los cuatro primeros
+grupos de la ampliación antes de escribir resultados. Se conservó el código
+original, se separó el identificador de la referencia y se reinició la
+ampliación sin tocar hipótesis, umbrales ni periodos.
+
+Limitaciones adicionales. No se ha ensayado selección de señales en corto,
+otros horarios de ejecución, datos de operaciones individuales ni traducción.
+La selección de activos supervivientes y la correlación entre fondos limitan
+la interpretación de 8/8. Las propuestas estudiadas proceden de familias
+predefinidas y de fuentes públicas. Este ensayo mide una búsqueda adaptativa
+acotada, no la capacidad ilimitada de inventar métodos nuevos.
+
+
+8   ARCHIVOS Y REPRODUCCIÓN
+--------------------------------------------------------------------------
+
+Desde PowerShell con Python 3.11 y NumPy 2.2.6
+
+  Set-Location 'C:\Users\Fran\source\repos\StrategyLab'
+  Set-Location 'artifacts\strategy-development\hesse-adaptive-02'
+  python -B replay.py EWJ
+  python -B replay.py XLI
+  python -B replay.py all
+  python -B audit.py
+  python -B summary.py
+
+Las instantáneas están dentro del estudio y los programas de reproducción
+no necesitan conectarse. No distribuir los datos brutos sin comprobar
+los permisos. Repetir cálculos no genera otra muestra independiente.
+
+  plan.txt y extension_plan.txt     Presupuesto y criterios previos
+  lock.json y extension_lock.json   Huellas de código y entradas
+  run.py y extension.py             Políticas, fuentes y reglas exactas
+  engine.py y economics.py          Contabilidad y comparación
+  independent.py                   Segunda lectura de señales y operaciones
+  lead.json y seal.json             Elección y reserva del primer ensayo
+  extension_seal.json              Sin finalista aprobada en el segundo
+  comparison.csv                   Ocho procesos del primer ensayo
+  extension_comparison.csv         Doce procesos en ocho mercados adicionales
+  paired.csv                       Diferencias emparejadas por cambio
+  ledger.csv y extension_ledger.csv   Todas las reglas y sus fallos
+  choices.csv y extension_choices.csv   Selección por proceso
+  results/*_research.csv           Referencias candidatas, peso y error
+  results/*_decisions.csv          Cambios aceptados y rechazados por K y K+
+  results/*_metrics.csv            Riesgo, intervalos, costes y exposición
+  results/*_fills.csv              Operaciones con precios y cantidades
+  data/*.json                      Procedencia, fechas y huellas de los datos
+
+Contexto consultado el 19 de diciembre de 2026
+
+  https://www.newyorkfed.org/research/staff_reports/sr513.html
+  https://www.sciencedirect.com/science/article/pii/S0378426612000866
+  https://www.bis.org/publications/anatomy-bond-etf-arbitrage
+  https://www.interactivebrokers.com/en/pricing/commissions-stocks.php
+
+Las publicaciones motivan separar componentes y observar el reloj de
+mercado. No validan las reglas diseñadas aquí. Las URL exactas de las series
+de Yahoo Finance se conservan en sus manifiestos. El operador y los tres
+archivos oficiales de fases se verificaron contra las copias anteriores.
+No se modificaron. No se ejecutó ninguna acción en vivo.

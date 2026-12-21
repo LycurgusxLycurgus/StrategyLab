@@ -1,0 +1,361 @@
+s,id,cycle,dev,admitted,confirmed,both,net,stress,blocks
+QCOM,1_0,1,False,False,False,False,5551.682595678709,4626.849190844726,rival
+QCOM,1_1,1,True,False,False,False,-680.7931155502322,-1092.5926761184687,coverage mean stress pf top clock
+QCOM,1_2,1,True,True,False,False,707.1480772964477,435.7801297164918,top rival
+QCOM,2_0,2,True,False,False,False,5918.156947978211,5121.793240785219,rival
+QCOM,2_1,2,False,False,False,False,380.90052583160417,-88.06119044952402,stress pf top clock
+QCOM,2_2,2,True,False,True,False,1447.1735034118653,1184.6213867004394,
+QCOM,3_Calendar,3,False,False,False,False,930.8780629913338,397.93087476501444,pf top clock
+QCOM,3_Visibility,3,True,False,False,False,5746.475164143371,5419.462556028748,rival
+QCOM,3_Persistence,3,True,False,False,False,3462.617432951355,3008.8047933609014,coverage clock rival
+QCOM,4_Continuity,4,False,False,True,False,9787.24381855774,9244.484470809935,
+QCOM,4_Participation,4,False,False,True,False,6996.937903590391,5902.283540483094,
+QCOM,4_Intermediation,4,True,False,True,False,3911.2030394943254,3167.8321684097295,
+QCOM,5_Reclaim,5,True,True,True,True,5450.086820457457,4564.442404121399,
+QCOM,5_Diffusion,5,False,False,True,False,3659.4278917083743,3039.1291243438727,
+QCOM,5_Dislocation,5,True,False,True,False,11451.275867558285,10031.793166029356,
+AMZN,1_0,1,True,False,False,False,-1181.3880816162116,-2053.6036674560555,mean stress pf top clock rival
+AMZN,1_1,1,False,False,False,False,-3566.085073907471,-3970.409304974365,coverage mean stress pf top clock rival
+AMZN,1_2,1,True,False,True,False,2841.458631665039,2586.948618383789,
+AMZN,2_0,2,True,False,False,False,7392.287741792297,6499.035024082947,rival
+AMZN,2_1,2,False,False,False,False,613.1174695739741,127.41231472778372,pf top clock rival
+AMZN,2_2,2,True,False,False,False,921.3262131851196,659.5829944137574,rival
+AMZN,3_Calendar,3,False,False,False,False,-1307.6431526870738,-1841.8059991989142,mean stress pf top clock rival
+AMZN,3_Visibility,3,False,False,False,False,2262.6858094146723,1961.1603029998787,clock
+AMZN,3_Persistence,3,True,True,False,False,3275.6987105987555,2790.2585463470455,coverage clock rival
+AMZN,4_Continuity,4,False,False,False,False,5251.29228124237,4667.623746192932,clock rival
+AMZN,4_Participation,4,False,False,False,False,-260.3121317153932,-1351.0547270553584,mean stress pf top risk clock rival
+AMZN,4_Intermediation,4,True,True,True,True,7024.819545246887,6322.987673216248,
+AMZN,5_Reclaim,5,True,True,True,True,7805.3554571258555,7032.944575723266,
+AMZN,5_Diffusion,5,False,False,True,False,4074.3286086975086,3431.082109051514,
+AMZN,5_Dislocation,5,False,False,False,False,4266.4890475235,2832.342066276552,rival
+ORCL,1_0,1,True,True,False,False,301.08191720046915,-511.4596973121646,stress pf top clock rival
+ORCL,1_1,1,False,False,False,False,3956.8082438270576,3532.4640994621273,coverage
+ORCL,1_2,1,True,False,False,False,-11.625742427826026,-319.8247294197083,mean stress pf top clock rival
+ORCL,2_0,2,True,False,True,False,8022.867161342621,7223.0178002510065,
+ORCL,2_1,2,False,False,True,False,5987.580990864562,5474.856151304627,
+ORCL,2_2,2,False,False,False,False,1720.6636206352232,1472.3093662391664,rival
+ORCL,3_Calendar,3,True,False,False,False,2616.24075550003,2081.0719121910097,clock
+ORCL,3_Visibility,3,True,False,False,False,7926.874360980224,7659.662145440673,rival
+ORCL,3_Persistence,3,False,False,False,False,4601.26351190033,4114.011054499818,coverage clock rival
+ORCL,4_Continuity,4,True,False,True,False,9515.982703347014,8939.307855219267,
+ORCL,4_Participation,4,False,False,False,False,2782.8073018241876,1691.9077724769597,clock rival
+ORCL,4_Intermediation,4,True,True,True,True,7882.839267539979,7184.626580696106,
+ORCL,5_Reclaim,5,False,False,False,False,2344.099099371337,1522.6638258239752,clock rival
+ORCL,5_Diffusion,5,True,False,False,False,-316.7318923507685,-914.0205610855098,mean stress pf top clock rival
+ORCL,5_Dislocation,5,True,True,False,False,8223.176584769439,6826.78912778244,rival
+TXN,1_0,1,False,False,True,False,1773.9599782882692,806.4114784439088,
+TXN,1_1,1,False,False,False,False,1787.4920482345588,1413.2815151870734,coverage
+TXN,1_2,1,False,False,False,False,-1210.9071354522707,-1528.439163925171,mean stress pf top clock rival
+TXN,2_0,2,False,False,True,False,5828.8148190063475,4938.264958728027,
+TXN,2_1,2,False,False,False,False,-353.96592932128874,-855.9717845458979,mean stress pf top clock rival
+TXN,2_2,2,True,False,False,False,-33.12938754119867,-295.7452152359009,mean stress pf top clock
+TXN,3_Calendar,3,False,False,False,False,236.17887629547033,-295.2931080520628,stress pf top clock rival
+TXN,3_Visibility,3,True,False,False,False,594.8400724700925,294.8046351348878,pf top clock rival
+TXN,3_Persistence,3,True,False,False,False,-2703.4182185592654,-3146.4950212783815,coverage mean stress pf top clock rival
+TXN,4_Continuity,4,True,True,False,False,1230.1352680603027,722.3610422180182,clock rival
+TXN,4_Participation,4,False,False,False,False,1731.7592012741095,683.3619806533811,pf clock
+TXN,4_Intermediation,4,True,False,False,False,281.62098713378896,-449.0072192626948,stress pf top clock rival
+TXN,5_Reclaim,5,True,True,False,False,773.9146551437376,-107.38852541351267,stress pf clock rival
+TXN,5_Diffusion,5,True,False,False,False,-363.70325411987284,-910.8002982482903,mean stress pf top rival
+TXN,5_Dislocation,5,False,False,True,False,6498.945735478211,5106.605555433654,
+BAC,1_0,1,True,False,False,False,-1591.5251360866534,-2325.785036403275,mean stress pf top clock rival
+BAC,1_1,1,False,False,False,False,-836.6710690891256,-1372.3191684185026,mean stress pf top clock
+BAC,1_2,1,False,False,False,False,-3163.2661356491085,-3529.4635189468386,mean stress pf top clock rival
+BAC,2_0,2,True,True,False,False,-1946.4387648933414,-2735.5677601341245,mean stress pf top clock rival
+BAC,2_1,2,False,False,False,False,1446.5168305782324,910.7672765552522,clock rival
+BAC,2_2,2,False,False,False,False,-2786.725290619278,-3169.0962232677457,mean stress pf top clock rival
+BAC,3_Calendar,3,True,False,False,False,-1649.2558572402954,-2184.7462451217652,mean stress pf top clock rival
+BAC,3_Visibility,3,False,False,True,False,4252.390149861908,3892.0508984992985,
+BAC,3_Persistence,3,False,False,False,False,5160.532002016069,4672.109561193465,coverage rival
+BAC,4_Continuity,4,True,False,False,False,2758.1006544261945,2198.0248745029453,clock rival
+BAC,4_Participation,4,False,False,False,False,8238.918737123491,7124.360253271102,rival
+BAC,4_Intermediation,4,True,False,True,False,5918.520885451508,5220.84517893753,
+BAC,5_Reclaim,5,False,False,True,False,3985.732503456116,3162.5816512985234,
+BAC,5_Diffusion,5,True,True,False,False,4379.249874627686,3858.5492842224126,rival
+BAC,5_Dislocation,5,True,False,True,False,7739.981457470702,6339.8145930542,
+GS,1_0,1,True,False,True,False,6340.317573654175,5436.236748062133,
+GS,1_1,1,False,False,False,False,3484.2806339080817,2862.1958140777588,coverage clock rival
+GS,1_2,1,False,False,False,False,-661.0037473754883,-904.6920282592772,mean stress pf top clock rival
+GS,2_0,2,True,True,False,False,-373.3096786560063,-1163.8292434875489,mean stress pf top clock rival
+GS,2_1,2,False,False,True,False,5107.321965075684,4563.672255090333,
+GS,2_2,2,True,False,True,False,1219.5670179840085,921.2146342742922,
+GS,3_Calendar,3,True,False,False,False,1595.5717305633539,1068.5397461334233,clock
+GS,3_Visibility,3,True,True,True,True,8102.539004653931,7778.574441940307,
+GS,3_Persistence,3,True,False,False,False,5536.786139022826,5040.56010774231,coverage clock rival
+GS,4_Continuity,4,False,False,False,False,5058.458285244751,4491.291329122925,clock rival
+GS,4_Participation,4,False,False,False,False,10335.379970812986,9224.013569665527,clock
+GS,4_Intermediation,4,True,False,True,False,6051.189363006593,5334.233006011963,
+GS,5_Reclaim,5,True,False,False,False,2252.614809606934,1358.640571398926,clock rival
+GS,5_Diffusion,5,False,False,False,False,3468.3043025390625,3011.8366747070313,clock rival
+GS,5_Dislocation,5,True,False,False,False,5083.321267129516,3740.4732313201903,clock rival
+AXP,1_0,1,True,False,False,False,2786.7730813018798,1944.3745246673584,clock
+AXP,1_1,1,True,False,False,False,1603.9440095504767,1065.1464640762329,coverage clock
+AXP,1_2,1,True,False,False,False,-150.86918601226802,-453.1674182662963,mean stress pf top clock rival
+AXP,2_0,2,True,True,False,False,0.44777379455604205,-791.5280946319575,mean stress pf top clock rival
+AXP,2_1,2,False,False,False,False,-3629.4171872375487,-4231.437034124757,mean stress pf top clock rival
+AXP,2_2,2,True,False,True,False,940.5756425170899,646.1930225219729,
+AXP,3_Calendar,3,True,False,False,False,2057.507131564331,1523.3598175445554,clock
+AXP,3_Visibility,3,True,False,True,False,12548.159060206606,12241.956967607117,
+AXP,3_Persistence,3,False,False,False,False,2039.3416193099974,1523.7870545852666,coverage top clock rival
+AXP,4_Continuity,4,False,False,False,False,2171.4512534088126,1560.060392306519,top clock rival
+AXP,4_Participation,4,True,False,False,False,5986.797273666382,4913.677115188599,clock
+AXP,4_Intermediation,4,True,True,True,True,6646.007353660583,5929.983671699524,
+AXP,5_Reclaim,5,False,False,False,False,3444.575515087891,2530.2873045410156,clock
+AXP,5_Diffusion,5,True,False,False,False,-283.2388643157956,-792.0954894317626,mean stress pf top clock rival
+AXP,5_Dislocation,5,True,True,True,True,9394.754067291262,8082.833086883544,
+USB,1_0,1,False,False,False,False,-4098.283177188874,-4988.871134044647,mean stress pf top clock rival
+USB,1_1,1,False,False,False,False,-667.265991955184,-1082.997384587478,coverage mean stress pf top clock
+USB,1_2,1,True,False,False,False,694.6118378345489,423.13827793846116,top
+USB,2_0,2,True,False,False,False,-714.0527066867835,-1630.5611594585416,mean stress pf top clock rival
+USB,2_1,2,False,False,False,False,-880.7183664539328,-1336.9717666896815,mean stress pf top clock rival
+USB,2_2,2,True,False,False,False,393.99641342353806,81.07304901695252,pf top
+USB,3_Calendar,3,False,False,False,False,-459.6796460620884,-994.3360944057463,mean stress pf top clock
+USB,3_Visibility,3,True,False,True,False,5865.623860137559,5567.774191344071,
+USB,3_Persistence,3,False,False,False,False,3479.9264357498173,3055.088945310974,coverage
+USB,4_Continuity,4,False,False,False,False,673.503734125137,170.84576215934666,pf top clock rival
+USB,4_Participation,4,False,False,True,False,5324.2410191738145,4227.737108882524,
+USB,4_Intermediation,4,True,False,True,False,4599.640450299454,3893.809536170578,
+USB,5_Reclaim,5,False,False,False,False,-4737.238823622131,-5726.295530314636,mean stress pf top clock rival
+USB,5_Diffusion,5,False,False,False,False,377.82883645401034,-165.97473117752025,stress pf top clock rival
+USB,5_Dislocation,5,True,False,False,False,4410.248381290818,3060.808829327774,coverage clock rival
+NKE,1_0,1,True,False,False,False,-2967.2173056472775,-3722.325702342224,mean stress pf top clock rival
+NKE,1_1,1,False,False,False,False,-2890.064145751953,-3344.2537177734375,coverage mean stress pf top clock rival
+NKE,1_2,1,True,False,False,False,-3247.135742369079,-3534.8891057693477,mean stress pf top clock rival
+NKE,2_0,2,True,False,False,False,-3595.309579982757,-4325.5939270210265,mean stress pf top clock
+NKE,2_1,2,False,False,False,False,-1577.5883474212642,-1965.7730024688722,mean stress pf top clock rival
+NKE,2_2,2,True,False,False,False,-1716.1091028594976,-2074.199730453491,mean stress pf top clock rival
+NKE,3_Calendar,3,True,False,False,False,-4204.175684867859,-4737.358788002014,mean stress pf top clock rival
+NKE,3_Visibility,3,False,False,False,False,942.3278750793456,641.1414548278807,pf top
+NKE,3_Persistence,3,False,False,False,False,-750.4752885986321,-1140.8162936523431,coverage mean stress pf top clock rival
+NKE,4_Continuity,4,False,False,False,False,-4017.4250078880314,-4487.203199628449,mean stress pf top risk clock rival
+NKE,4_Participation,4,False,False,False,False,-4681.844537323762,-5684.263798433686,mean stress pf top risk clock rival
+NKE,4_Intermediation,4,True,True,False,False,-648.4799570533755,-1334.0617647758484,mean stress pf top clock rival
+NKE,5_Breadth,5,True,True,True,True,2447.647137068175,1611.0038947250366,
+NKE,5_Depth,5,True,False,False,False,-1545.4744050712575,-2461.740645938873,mean stress pf top clock
+NKE,5_Overhang,5,False,False,False,False,4843.724482108307,3848.419035619354,coverage
+LOW,1_0,1,False,False,False,False,1265.3926492309565,227.3104916381842,pf clock rival
+LOW,1_1,1,False,False,False,False,4868.223214442443,4406.351763078307,coverage
+LOW,1_2,1,False,False,True,False,1511.1398984771727,1194.652355343628,
+LOW,2_0,2,True,False,True,False,3571.559383126831,2692.05541378479,
+LOW,2_1,2,True,True,True,True,5427.943063839721,4879.850035025023,
+LOW,2_2,2,False,False,True,False,1129.348212371826,820.621516998291,
+LOW,3_Calendar,3,False,False,False,False,-711.8338414550788,-1242.922789013672,mean stress pf top clock rival
+LOW,3_Visibility,3,True,True,True,True,7914.273385812379,7602.03813229065,
+LOW,3_Persistence,3,True,False,False,False,2918.162680996704,2464.759264913941,coverage clock
+LOW,4_Continuity,4,True,True,True,True,7362.904759921264,6814.334744851683,
+LOW,4_Participation,4,False,False,False,False,1861.4902771438606,853.2543488876339,clock rival
+LOW,4_Intermediation,4,True,True,True,True,6417.6135619842535,5741.444830239868,
+LOW,5_Breadth,5,True,False,False,False,310.5274072891241,-466.0176102859496,stress pf top clock rival
+LOW,5_Depth,5,True,False,False,False,-928.5218680389403,-1807.6878636383055,mean stress pf top clock rival
+LOW,5_Overhang,5,False,False,False,False,694.2454909057612,-265.5735370483391,coverage stress pf top clock rival
+TGT,1_0,1,False,False,False,False,-1503.2261902664195,-2417.473582395934,mean stress pf top clock rival
+TGT,1_1,1,True,False,False,False,-2773.971983177185,-3201.985547309877,coverage mean stress pf top clock
+TGT,1_2,1,True,False,False,False,664.4328708908079,306.37746215972874,top rival
+TGT,2_0,2,True,False,False,False,1514.5114993133548,663.2225399322513,top
+TGT,2_1,2,False,False,False,False,-661.5641933700563,-1079.7133497634888,mean stress pf top clock rival
+TGT,2_2,2,False,False,False,False,-2361.8697783477783,-2660.726993734742,mean stress pf top clock rival
+TGT,3_Calendar,3,False,False,False,False,-4202.096239924622,-4734.0350424057015,mean stress pf top clock rival
+TGT,3_Visibility,3,True,False,False,False,-3819.6896443191526,-4088.5643669174196,mean stress pf top clock rival
+TGT,3_Persistence,3,False,False,False,False,4185.910557225037,3772.3273253616335,coverage
+TGT,4_Continuity,4,True,False,False,False,3781.2276624862666,3286.134333283997,rival
+TGT,4_Participation,4,False,False,False,False,-772.4288068817145,-1788.6044223541253,coverage mean stress pf top clock rival
+TGT,4_Intermediation,4,True,True,False,False,-2662.109431054688,-3344.1100827148425,mean stress pf top clock rival
+TGT,5_Breadth,5,False,False,False,False,-1912.6621299118037,-2707.3898485977165,mean stress pf top clock
+TGT,5_Depth,5,True,True,False,False,-1133.8516019104006,-2103.9850913757323,mean stress pf top clock
+TGT,5_Overhang,5,True,False,False,False,-1618.096091978455,-2467.168778254699,coverage mean stress pf top clock
+COST,1_0,1,False,False,False,False,3973.9154943237304,3116.533895080567,rival
+COST,1_1,1,False,False,True,False,6399.363231182863,5922.104803411865,
+COST,1_2,1,False,False,False,False,233.39093646850563,-36.49187565307624,stress pf top clock rival
+COST,2_0,2,True,True,False,False,4419.032511291504,3539.4620846557623,rival
+COST,2_1,2,False,False,True,False,5640.72981734619,5110.293895397949,
+COST,2_2,2,False,False,False,False,1256.2950094543457,1075.6864809997555,coverage
+COST,3_Calendar,3,False,False,True,False,3883.1405794555662,3362.184043054199,
+COST,3_Visibility,3,True,False,False,False,-161.2780406311039,-439.1541780456538,mean stress pf top clock rival
+COST,3_Persistence,3,True,False,False,False,1154.0601208068845,647.1035924011235,coverage clock
+COST,4_Continuity,4,False,False,True,False,8632.769534509274,8078.287583020019,
+COST,4_Participation,4,False,False,False,False,3506.849849206543,2364.8799382446286,coverage clock rival
+COST,4_Intermediation,4,True,True,True,True,4689.603755096435,3988.6668292541503,
+COST,5_Breadth,5,True,False,True,False,7112.470402294922,6123.55024008789,
+COST,5_Depth,5,True,False,True,False,6143.766364831542,5224.86141871338,
+COST,5_Overhang,5,True,False,False,False,2624.30641708374,1660.8192536926256,coverage rival
+MRK,1_0,1,False,False,False,False,-3438.9817482894896,-4362.477429316712,mean stress pf top clock rival
+MRK,1_1,1,False,False,False,False,1454.7230003862912,1008.4123136950077,coverage
+MRK,1_2,1,False,False,False,False,231.03628245556655,-134.4871246977538,stress pf top rival
+MRK,2_0,2,True,False,False,False,-527.5403752456664,-1459.962140507507,mean stress pf top clock
+MRK,2_1,2,False,False,False,False,1702.1567121749877,1239.754758717346,coverage clock
+MRK,2_2,2,False,False,False,False,-1108.6380815734863,-1354.7109671325684,mean stress pf top clock rival
+MRK,3_Calendar,3,False,False,False,False,1492.8476179214476,958.7017435348511,rival
+MRK,3_Visibility,3,False,False,True,False,5868.258892606995,5547.3005118727415,
+MRK,3_Persistence,3,True,False,False,False,-2067.347644806823,-2440.320374894103,coverage mean stress pf top clock
+MRK,4_Continuity,4,False,False,False,False,-35.81281137243582,-473.2419440567621,mean stress pf top clock
+MRK,4_Participation,4,False,False,False,False,-1969.061367935181,-3037.397011764526,coverage mean stress pf top clock rival
+MRK,4_Intermediation,4,False,False,True,False,2494.9413203216554,1847.6803357208255,
+MRK,5_Breadth,5,True,False,True,False,3980.2576506056516,3070.221141483947,
+MRK,5_Depth,5,False,False,True,False,2312.741937585449,1483.3369604614263,
+MRK,5_Overhang,5,True,False,False,False,3177.777108639526,2291.024199453735,coverage rival
+PFE,1_0,1,True,True,False,False,1628.5230207824702,604.9053849792483,rival
+PFE,1_1,1,False,False,False,False,-346.43936337939465,-737.8555643559571,coverage mean stress pf top clock
+PFE,1_2,1,False,False,False,False,-750.2829972698212,-1060.407839923477,mean stress pf top clock rival
+PFE,2_0,2,True,False,True,False,3100.001982388687,2061.3595261150354,
+PFE,2_1,2,True,False,True,False,3263.08023684758,2830.684159634293,
+PFE,2_2,2,True,False,True,False,1011.1901001621248,746.9388086345671,
+PFE,3_Calendar,3,True,True,False,False,1062.0879858856972,526.642848725205,top
+PFE,3_Visibility,3,False,False,False,False,-3281.164973402649,-3591.3152786303094,mean stress pf top clock rival
+PFE,3_Persistence,3,False,False,False,False,-1568.1445200717924,-1854.5001588787081,coverage mean stress pf top clock
+PFE,4_Continuity,4,True,False,False,False,4236.121260937042,3827.66556060898,clock
+PFE,4_Participation,4,False,False,False,False,-859.0864539949649,-1824.8346549638977,coverage mean stress pf top clock rival
+PFE,4_Intermediation,4,True,False,False,False,-1458.4153698310856,-2104.0395485191348,mean stress pf top clock rival
+PFE,5_Breadth,5,True,False,False,False,-1586.3391327330771,-2528.7130316672506,mean stress pf top clock rival
+PFE,5_Depth,5,True,False,False,False,-1075.3768730243687,-1993.14386019249,mean stress pf top clock
+PFE,5_Overhang,5,False,False,False,False,-1276.207867731095,-2169.8563889904026,mean stress pf top clock rival
+ABT,1_0,1,False,False,True,False,4054.243460820008,3074.0770273574835,
+ABT,1_1,1,False,False,False,False,-185.74011073760954,-647.7401936630247,coverage mean stress pf top clock
+ABT,1_2,1,False,False,False,False,697.6449425888061,481.758451423645,coverage
+ABT,2_0,2,True,False,True,False,2253.9325577499394,1274.0719829422,
+ABT,2_1,2,False,False,False,False,-577.681281518555,-1030.6278594482424,mean stress pf top clock rival
+ABT,2_2,2,True,False,False,False,-332.9636644317628,-595.8844674163818,mean stress pf top clock rival
+ABT,3_Calendar,3,True,False,True,False,1923.0735109512332,1388.4987768722542,
+ABT,3_Visibility,3,True,False,True,False,1489.391275010681,1162.6870959060673,
+ABT,3_Persistence,3,True,False,False,False,-2360.5525959915167,-2741.040177500916,coverage mean stress pf top clock
+ABT,4_Continuity,4,False,False,True,False,2760.5054116424562,2258.7766817047127,
+ABT,4_Participation,4,False,False,False,False,1025.2430731964105,-18.342394180296992,stress pf top clock
+ABT,4_Intermediation,4,True,True,True,True,1423.3377919387822,769.759050254822,
+ABT,5_Breadth,5,True,False,False,False,-1493.2863876892093,-2448.0999260070803,mean stress pf top clock rival
+ABT,5_Depth,5,True,True,False,False,-137.4758669784542,-1076.2708107742308,mean stress pf top clock rival
+ABT,5_Overhang,5,True,False,False,False,-522.460650161743,-1399.1031785125733,coverage mean stress pf top clock rival
+BMY,1_0,1,False,False,False,False,-1464.659738963319,-2461.2981225296026,mean stress pf top clock rival
+BMY,1_1,1,False,False,False,False,-1467.552130365753,-1810.719242354584,coverage mean stress pf top clock rival
+BMY,1_2,1,True,False,True,False,798.1643071243288,542.731203843689,
+BMY,2_0,2,True,False,False,False,334.7007827644338,-702.2762164649967,stress pf top rival
+BMY,2_1,2,True,False,False,False,-1675.7611955215457,-2042.1278626876833,coverage mean stress pf top clock rival
+BMY,2_2,2,True,False,False,False,-788.2679161788941,-1059.1276407485961,mean stress pf top clock rival
+BMY,3_Calendar,3,False,False,True,False,1338.8816082824703,805.1116333190914,
+BMY,3_Visibility,3,True,False,False,False,715.9185342697135,348.7594901382446,pf top
+BMY,3_Persistence,3,False,False,False,False,623.0307516029358,295.9635234245301,coverage pf top rival
+BMY,4_Continuity,4,False,False,False,False,-2638.733965683746,-3060.9608847831723,mean stress pf top clock rival
+BMY,4_Participation,4,False,False,False,False,-4586.963222929384,-5677.921944789125,coverage mean stress pf top clock rival
+BMY,4_Intermediation,4,False,False,False,False,68.93979641418454,-585.3109098297118,mean stress pf top
+BMY,5_Breadth,5,True,False,False,False,265.2458357040402,-635.900384733582,stress pf top
+BMY,5_Depth,5,True,True,False,False,-5861.5475692482,-6688.547769695282,mean stress pf top clock rival
+BMY,5_Overhang,5,False,False,False,False,1150.0947729316713,184.29145777206404,coverage
+BA,1_0,1,True,False,False,False,626.3329440963737,-271.13692515716497,stress pf top clock rival
+BA,1_1,1,True,False,False,False,7245.692521438597,6782.812702255249,coverage rival
+BA,1_2,1,True,False,False,False,915.8401107879637,747.9130630767821,coverage top
+BA,2_0,2,True,True,False,False,-256.2264995666509,-1239.2966251647958,mean stress pf top clock rival
+BA,2_1,2,True,True,True,True,4945.938705688476,4538.613297241211,
+BA,2_2,2,True,False,False,False,1849.5999347045897,1642.690307043457,coverage
+BA,3_Calendar,3,True,False,False,False,703.2335191619873,168.14583946838377,pf top clock
+BA,3_Visibility,3,False,False,True,False,7842.450849804687,7538.032969335938,
+BA,3_Persistence,3,False,False,False,False,-5787.352139724731,-6190.553520004271,coverage mean stress pf top risk clock rival
+BA,4_Continuity,4,False,False,False,False,1924.429162399292,1477.2780572662343,clock rival
+BA,4_Participation,4,False,False,False,False,3642.665047409058,2511.9843084869385,rival
+BA,4_Intermediation,4,True,True,True,True,5259.148910726928,4550.238693850708,
+BA,5_Exhaustion,5,True,False,True,False,1486.964323599243,1130.853267428589,
+BA,5_Overhang,5,False,False,True,False,5389.026868914792,4783.044840142821,
+BA,5_Transmission,5,False,False,False,False,-1280.3872178085333,-1978.678026106262,coverage mean stress pf top clock
+HON,1_0,1,True,True,True,True,1098.498516650391,203.0674493652342,
+HON,1_1,1,False,False,False,False,-196.02327542407272,-624.1834256315914,mean stress pf top clock rival
+HON,1_2,1,True,False,False,False,316.12326911315927,-9.251194857787965,stress pf top rival
+HON,2_0,2,True,False,False,False,1848.4374475226432,872.90447668219,rival
+HON,2_1,2,False,False,True,False,1695.0728020152585,1266.567292426635,
+HON,2_2,2,True,True,False,False,-239.30543076245095,-509.7379271857908,mean stress pf top clock rival
+HON,3_Calendar,3,False,False,True,False,1938.0344327792966,1405.5872222324224,
+HON,3_Visibility,3,True,False,True,False,2922.557934998535,2603.388223304198,
+HON,3_Persistence,3,False,False,False,False,-2339.6957859470212,-2719.356301364502,coverage mean stress pf top clock rival
+HON,4_Continuity,4,False,False,False,False,1876.5230930858156,1375.5692117320555,clock rival
+HON,4_Participation,4,False,False,False,False,1238.9374610471198,279.1551778562015,pf top clock
+HON,4_Intermediation,4,True,True,True,True,1993.779184925171,1262.289866730591,
+HON,5_Exhaustion,5,False,False,False,False,81.3318176228027,-188.2828759440917,stress pf top clock rival
+HON,5_Overhang,5,False,False,False,False,-1760.1434597817374,-2409.8236399819334,mean stress pf top clock rival
+HON,5_Transmission,5,False,False,False,False,32.460443162962974,-538.2313464427496,mean stress pf top clock
+DE,1_0,1,False,False,False,False,825.6307156036376,-102.11604044494675,stress pf top clock rival
+DE,1_1,1,False,False,False,False,5798.976161163329,5246.849081634523,coverage
+DE,1_2,1,True,False,True,False,1464.3382110565183,1205.7546539215086,
+DE,2_0,2,False,False,False,False,-747.0666367492673,-1573.2813091735838,mean stress pf top clock rival
+DE,2_1,2,False,False,False,False,5463.523336270141,4933.852619894409,rival
+DE,2_2,2,True,False,True,False,3201.999332272338,2863.9532763580323,
+DE,3_Calendar,3,False,False,False,False,-1037.9310498901368,-1563.9123830688472,mean stress pf top clock rival
+DE,3_Visibility,3,False,False,False,False,4588.226490527344,4319.581754296874,rival
+DE,3_Persistence,3,True,False,False,False,5285.925043310547,4842.7330034667975,coverage clock rival
+DE,4_Continuity,4,False,False,False,False,7196.300791860963,6705.095211276244,clock
+DE,4_Participation,4,True,True,False,False,6067.811870361328,4965.270274169921,clock
+DE,4_Intermediation,4,True,False,False,False,1215.991639172363,501.21855765380946,pf clock
+DE,5_Exhaustion,5,False,False,True,False,4902.165055877686,4641.477831207276,
+DE,5_Overhang,5,False,False,False,False,6482.752844635011,5757.332281463623,clock rival
+DE,5_Transmission,5,True,False,False,False,3367.079283468628,2838.755070864868,clock rival
+UPS,1_0,1,True,False,False,False,-4626.595135722351,-5570.423431459046,mean stress pf top clock rival
+UPS,1_1,1,False,False,False,False,-1372.8349231597904,-1833.4012221160888,coverage mean stress pf top clock
+UPS,1_2,1,True,False,True,False,590.8700217483519,312.61121087493893,
+UPS,2_0,2,True,False,False,False,-201.10885646209778,-964.2671327407834,mean stress pf top clock
+UPS,2_1,2,True,False,False,False,-993.1680633804324,-1408.027854081726,mean stress pf top clock rival
+UPS,2_2,2,False,False,False,False,-1692.313786755371,-1953.754287512207,mean stress pf top clock rival
+UPS,3_Calendar,3,True,True,False,False,-1805.448015531922,-2337.8237676651,mean stress pf top clock rival
+UPS,3_Visibility,3,False,False,False,False,373.6451292266851,31.97510569763199,pf top clock rival
+UPS,3_Persistence,3,True,False,False,False,2080.963736138915,1714.8301158874508,coverage top
+UPS,4_Continuity,4,False,False,True,False,2635.625686398315,2150.1782579254154,
+UPS,4_Participation,4,False,False,False,False,-5842.146000347901,-6959.3512859558095,mean stress pf top risk clock rival
+UPS,4_Intermediation,4,True,False,True,False,3381.240844885254,2649.463425769043,
+UPS,5_Exhaustion,5,False,False,True,False,3235.0570034530638,2956.0062917312625,
+UPS,5_Overhang,5,False,False,False,False,-4049.577172193908,-4681.839697123718,mean stress pf top risk clock rival
+UPS,5_Transmission,5,False,False,False,False,-1722.8502256057739,-2405.955164732361,coverage mean stress pf top clock rival
+COP,1_0,1,True,False,False,False,2212.900010636139,1319.8250352653492,coverage clock rival
+COP,1_1,1,True,False,False,False,-422.1593486160272,-877.9128883773803,mean stress pf top clock
+COP,1_2,1,True,False,False,False,238.64049728012088,-64.29669144821139,stress pf top clock
+COP,2_0,2,True,False,False,False,3361.495629427337,2532.757421424103,rival
+COP,2_1,2,True,True,False,False,-2087.1667441459645,-2550.39623188858,mean stress pf top clock rival
+COP,2_2,2,False,False,True,False,2986.3757866287233,2625.9094747543345,
+COP,3_Calendar,3,True,True,True,True,4113.923778820419,3577.3927108203893,
+COP,3_Visibility,3,True,False,True,False,5567.412965380478,5254.319773064043,
+COP,3_Persistence,3,True,False,False,False,-2511.6022502845767,-2845.952634337616,coverage mean stress pf top clock rival
+COP,4_Continuity,4,False,False,False,False,-1357.4914227592458,-1786.7176188026415,mean stress pf top clock rival
+COP,4_Participation,4,True,False,False,False,-729.4610854389175,-1797.1715972286229,mean stress pf top clock rival
+COP,4_Intermediation,4,True,False,False,False,400.52595625457786,-214.1172694808956,stress pf top clock rival
+COP,5_Exhaustion,5,True,False,True,False,2219.385347283173,1923.517300089264,
+COP,5_Overhang,5,True,True,False,False,3592.9208748947144,2928.7460493667595,clock rival
+COP,5_Transmission,5,False,False,False,False,-2002.3692036216723,-2599.8934681037904,mean stress pf top clock rival
+SLB,1_0,1,False,False,True,False,3860.0767133802406,2950.3732128793717,
+SLB,1_1,1,False,False,False,False,-3879.0362489585877,-4373.632260669709,coverage mean stress pf top clock
+SLB,1_2,1,True,False,True,False,4221.011652558517,3898.312168216324,
+SLB,2_0,2,True,False,True,False,8765.458002761077,7855.0086143012995,
+SLB,2_1,2,True,False,False,False,-2630.682917734527,-3142.317256926726,mean stress pf top clock rival
+SLB,2_2,2,False,False,True,False,6262.316496527671,5890.34465964222,
+SLB,3_Calendar,3,False,False,True,False,3038.6209935522074,2501.0596381425853,
+SLB,3_Visibility,3,False,False,True,False,4456.44493082962,4143.632575691986,
+SLB,3_Persistence,3,True,False,False,False,-3755.880136135864,-4066.471812826538,mean stress pf top risk clock
+SLB,4_Continuity,4,False,False,False,False,1170.0695296216963,720.8168460824972,pf top clock rival
+SLB,4_Participation,4,False,False,True,False,12541.137286132049,11498.677416410064,
+SLB,4_Intermediation,4,True,False,False,False,-2038.7794086999895,-2638.333764964103,mean stress pf top clock rival
+SLB,5_Exhaustion,5,False,False,False,False,6633.635729198837,6358.897460576249,rival
+SLB,5_Overhang,5,True,False,False,False,-3270.211631281663,-3926.2209907993315,mean stress pf top risk clock rival
+SLB,5_Transmission,5,True,False,False,False,2267.8828424964904,1652.3066265495304,clock
+OXY,1_0,1,False,False,False,False,7792.603111865424,6787.60414173336,rival
+OXY,1_1,1,False,False,False,False,-3086.203482539179,-3542.212812653543,coverage mean stress pf top clock rival
+OXY,1_2,1,True,False,False,False,4187.567577230073,3954.140377564241,coverage
+OXY,2_0,2,False,False,True,False,8606.168274866104,7685.896148603439,
+OXY,2_1,2,False,False,False,False,-3447.417424240495,-3902.5554518901836,mean stress pf top risk clock rival
+OXY,2_2,2,True,False,True,False,4534.89808466034,4253.293613417053,
+OXY,3_Calendar,3,True,False,True,False,7449.197863786126,6909.114254734231,
+OXY,3_Visibility,3,False,False,True,False,10724.952551284408,10423.280323378372,
+OXY,3_Persistence,3,False,False,False,False,4309.974876273536,3949.3139282133125,coverage clock rival
+OXY,4_Continuity,4,False,False,False,False,-1581.146490961074,-2006.5369971446976,mean stress pf top clock rival
+OXY,4_Participation,4,False,False,False,False,1664.2650853931414,504.7037940822602,coverage pf top clock
+OXY,4_Intermediation,4,True,False,False,False,2278.1192922235487,1654.3257414319985,clock rival
+OXY,5_Exhaustion,5,False,False,True,False,3705.1142034179684,3376.3996947570818,
+OXY,5_Overhang,5,False,False,False,False,7523.732497221185,6895.212497843362,clock
+OXY,5_Transmission,5,True,True,False,False,2142.1988521114354,1558.3329634998308,top clock rival
+VLO,1_0,1,True,False,False,False,1869.6876154212953,865.6765697135935,pf clock rival
+VLO,1_1,1,False,False,False,False,6350.658920464326,5878.555569071197,coverage rival
+VLO,1_2,1,False,False,False,False,2408.409357163239,2176.8044646171575,coverage
+VLO,2_0,2,False,False,False,False,9125.528129261778,8110.797116056825,rival
+VLO,2_1,2,False,False,True,False,12123.737863034821,11545.510327690889,
+VLO,2_2,2,False,False,True,False,3799.4766505752564,3558.3712786300657,
+VLO,3_Calendar,3,False,False,False,False,3038.815210884094,2503.4211068954455,clock
+VLO,3_Visibility,3,True,True,True,True,8072.20165232773,7798.600288098905,
+VLO,3_Persistence,3,False,False,False,False,916.0578079597453,557.3801484275808,pf top clock rival
+VLO,4_Continuity,4,False,False,True,False,10772.45001916504,10299.001873901367,
+VLO,4_Participation,4,False,False,False,False,-1066.8478310516352,-2157.4941932281495,mean stress pf top clock rival
+VLO,4_Intermediation,4,True,False,False,False,3512.6392042610164,2889.876823903657,rival
+VLO,5_Exhaustion,5,True,False,False,False,5468.514024811555,5115.607823030854,rival
+VLO,5_Overhang,5,False,False,False,False,9523.319081288148,8866.205154020692,clock rival
+VLO,5_Transmission,5,True,False,False,False,-2192.1895503372207,-2781.1831157333354,mean stress pf top clock rival

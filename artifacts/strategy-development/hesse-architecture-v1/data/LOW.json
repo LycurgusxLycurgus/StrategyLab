@@ -1,0 +1,53 @@
+{
+  "symbol": "LOW",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "LOW.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/LOW?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "853fd8369c23ac7edceca0164e11a2628bd3f400dbe97d40e5cecc7fd51207af",
+      "retrieved_utc": "2026-12-20T01:50:00.225303+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "0f0e43a9560d57ac54fb8b460bd5bcb6f8720012ec0acc627a9321cc3dcd9027"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "aa6e85fe3c9c154d8e1c0b6d5fa79d8958ff8f0c0fd24b6712135c149750fca3"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "169cc9c26a9991185d7a3747665916bb050d8482cb488c371971950fa0db6c3f"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1151933400": {
+      "date": 1151933400,
+      "numerator": 2.0,
+      "denominator": 1.0,
+      "splitRatio": "2:1"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 285445776.47094727
+}

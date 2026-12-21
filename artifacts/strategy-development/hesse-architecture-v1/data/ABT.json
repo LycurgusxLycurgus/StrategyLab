@@ -1,0 +1,53 @@
+{
+  "symbol": "ABT",
+  "crypto": false,
+  "sources": [
+    {
+      "name": "ABT.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ABT?period1=1104537600&period2=1767225600&interval=1d&events=div%2Csplits",
+      "sha256": "1f73f889853fe0f38bb556dc41e4ad6b1c596a8233bff8b4864c1257114e08a4",
+      "retrieved_utc": "2026-12-20T01:50:00.637418+00:00"
+    }
+  ],
+  "parts": {
+    "dev": {
+      "rows": 2517,
+      "start": "2005-01-03 14:30",
+      "end": "2014-12-31 14:30",
+      "sha256": "9e2564ed3d60ff3d026b8dfc48c681b46126de0eaf13edde84775f414845e691"
+    },
+    "val": {
+      "rows": 1258,
+      "start": "2015-01-02 14:30",
+      "end": "2019-12-31 14:30",
+      "sha256": "4a537cdbbf0b6503f9627cf6d1468c5b9abe51189db8c407dfc1d64d04df629a"
+    },
+    "confirm": {
+      "rows": 1508,
+      "start": "2020-01-02 14:30",
+      "end": "2025-12-31 14:30",
+      "sha256": "8fb7e0ea77b62779d8b912cb17d3d0391c7b057f0801476a2c94732497220c48"
+    }
+  },
+  "dividends": 84,
+  "splits": {
+    "1357137000": {
+      "date": 1357137000,
+      "numerator": 10000.0,
+      "denominator": 4798.0,
+      "splitRatio": "10000:4798"
+    }
+  },
+  "gaps": [
+    [
+      "2007-01-03 14:30",
+      432000
+    ],
+    [
+      "2012-10-31 13:30",
+      432000
+    ]
+  ],
+  "zero_volume": 0,
+  "median_dev_notional": 310435430.9023018
+}

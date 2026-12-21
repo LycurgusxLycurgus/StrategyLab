@@ -1,0 +1,409 @@
+﻿STRATEGYLAB  /  PHASES 1–3                                RESEARCH VERDICT
+========================================================================
+
+Keep the current workflow. No tested approach has earned a universal role.
+More research is needed for both strategy translation and creation.
+
+  KEEP      The current Phase 1 process and the Phase 2 and 3 requirements.
+  SKIP      The proposed tournament that assigns one proposal slot to
+            each eligible source type. It added no verified findings
+            beyond those of the current workflow.
+  PILOT     Ask for a concrete case where the proposed rule and its
+            closest alternative disagree, and one where they agree.
+  ADVANCE   Nothing from this comparison. It produced zero complete gold
+            strategies ready for Phase 2.
+
+The study covered all nine methods and tried four additional approaches.
+It measured how well researchers read sources and designed tests. It
+never established whether a team could reproduce the intended trades
+or create a complete strategy on new assignments across markets.
+
+The current process (A01) produced two accepted findings in the final
+group. The rival-first approach (A03, using method M08) produced zero.
+Yet my review of the scores found that the challenger earned top marks
+for test design on 9 of 10 later assignments, versus 3 of 10 for A01.
+That makes the extra check worth a trial. The combination is unproven.
+
+
+THE BIG PICTURE
+========================================================================
+
+What the experiment actually reached
+
+  18 research assignments, all aimed at gold
+       |
+       +-- 6 development assignments
+       |      9 individual methods and 8 complete research approaches
+       |
+       +-- 6 new assignments to compare the two finalists
+       |      Current workflow vs. starting with a rival explanation
+       |
+       +-- 6 final assignments, held back until the choice was fixed
+              Current workflow vs. the same challenger
+                         |
+                         v
+          Useful source checks and proposed tests
+                         |
+             0 complete gold strategies
+                         |
+             Phase 2 comparison blocked
+                         |
+             No Phase 3 base to reproduce
+
+What each phase should do now
+
+  PHASE 1    Keep the current research process. Pilot the extra check
+  Research   described below on new cases. Record what is known, what
+             was designed, and what still prevents a test.
+       |
+       |  At least 3 genuinely different, complete candidates, a fixed
+       |  comparison plan, usable inputs and approval for the batch.
+       v
+  PHASE 2    Keep the existing tests. Check whether the rules were
+  Compare    measured correctly, whether the signal adds information,
+             and whether the full strategy works after costs and risk.
+       |
+       |  Advance only a candidate that meets every predeclared limit.
+       v
+  PHASE 3    Reproduce that exact candidate with its accepted settings,
+  Reproduce  data, costs and execution rules. A behavior change goes
+             back for comparison.
+
+The experiment compared written research. It did not run competing
+Phase 2 batches or establish that a Phase 3 implementation matched the
+source. Later Aznar trading simulations examined one strategy and its
+variants. They cannot rank the methods that produced the research.
+
+
+WHY THE APPARENT WINNER CHANGED
+========================================================================
+
+A brief is one research assignment. An accepted finding below is a
+checked account of a source or a precisely specified test of a rule.
+A brief can yield either while the full strategy remains incomplete.
+Each group had five opportunities for positive work and one deliberate
+case where the correct decision was to stop.
+
+  Briefs with at least one accepted finding, out of five opportunities
+
+                          Development      Selection        Final check
+  Current workflow         ###..  3         #....  1         ##...  2
+  Rival-first workflow     #####  5         #....  1         .....  0
+
+  Complete strategies         0                0                0
+
+The challenger led on the same development cases used to choose its
+method. It tied on the next group and lost its lead on the final group.
+Across all three groups the totals happen to be six each. Pooling them
+would hide both the reversal and the different kinds of work being counted.
+
+The two final successes for the current workflow were precise but narrow.
+It extracted the stock rules from the ConnorsRSI guide and distinguished
+two versions of a pairs-trading study. The pairs strategy requires two
+instruments. The gold-only assignment could not reproduce that trade.
+
+The challenger sometimes bundled a correct source finding with a proposed
+gold test that still lacked inputs. The whole submission remained
+conditional. The reviewers did not split it after seeing the results.
+This makes the score sensitive to how a response was organized.
+
+I also checked which part of the job each approach did well. I used the
+ten later briefs after setting aside the two planned stop cases. I kept
+the assignment with a missing source in the count. For each skill, I
+counted a brief once if any proposal received the top score, 2 out of 2.
+This is an additional analysis of the ratings, made after the study.
+
+  Briefs with a top score             Current workflow    Rival first
+  Evidence for the source or measure        4/10              1/10
+  Rules fully specified for the task        2/10              1/10
+  Test that separates the explanations      3/10              9/10
+  Reasoning about transfer and costs         6/10              7/10
+
+For test design, the two groups gave the same direction of result.
+The challenger led 4 to 1 in selection and 5 to 2 in the final check.
+One of the current workflow's three top ratings came from a proposal
+marked inapplicable. Excluding it gives 2/10 versus 9/10. All five of
+the challenger's final proposals on those five briefs still had material
+gaps. A good test can be specified before the data needed to run it exist.
+
+Several current-workflow proposals already used the rival method.
+The challenger had to use it exclusively. The current workflow submitted
+33 proposals on the twelve later briefs. The challenger submitted 14.
+Scoring the best result per brief gives the larger set more chances.
+The comparison cannot isolate the benefit of adding a single check.
+
+
+WHAT TO TRY IN PHASE 1
+========================================================================
+
+  TRANSLATING EXISTING RULES             CREATING A NEW STRATEGY
+  Identify the exact source, version     State the behavior expected,
+  and user settings.                     why, where and for how long.
+               |                                      |
+  Write down every decision, state       Define the event, available data,
+  change and unresolved judgment.        alternative explanation and cost.
+               |                                      |
+               +------------------+-------------------+
+                                  |
+                  Can we observe the required
+                  facts before the decision?
+                       /                  \
+                     NO                    YES
+                     |                      |
+              Name the missing       Give the same event to
+              input and stop.        both explanations.
+                                             |
+                                     Do their predictions
+                                     ever differ?
+                                       /          \
+                                     NO            YES
+                                     |              |
+                               Redesign the     Record the result
+                               comparison.      that would disprove
+                                                the claim.
+                                                     |
+                                     Complete the trading rules
+                                     and check Phase 1 readiness.
+
+Three examples show why this matters.
+
+  1. Aznar. The profile supplies 12,000 stop points and 8,000 target
+     points at 0.001 per point. That means 12 and 8 in gold price.
+     Preserve the supplied settings. In a separate test, give the
+     program an accepted order request with no confirmed execution.
+     The position must not be treated as filled. A translation that
+     records a fill on request acceptance fails this test.
+
+  2. Volatility and momentum. Start flat with the momentum indicator
+     above its buy threshold. Set volatility equal to its average.
+     The source requires volatility strictly above average, so it sends
+     no buy request. A momentum-only version sends one. Raise volatility
+     above average and both send the request. This tests rule fidelity.
+     A separate comparison must establish whether the filter adds value.
+
+  3. Opening-range breakout. One proposed comparison used recent price
+     direction as the rival. At the first qualifying breakout, the
+     earlier reference price was necessarily inside the range. Both
+     rules therefore picked the same direction on every eligible event.
+     The comparison could never isolate the value of the breakout rule.
+
+Record each source finding, proposed test and complete strategy separately
+from the start. A valid source finding can then survive even if its
+proposed adaptation fails. Only a complete strategy counts toward the
+minimum of three. For ambiguous discretionary rules, state exactly which
+parts match, which were omitted and which were newly designed.
+
+
+THE EIGHT APPROACHES
+========================================================================
+
+An approach decides how to organize a whole research assignment.
+The two numbers count distinct accepted findings and the number of
+development briefs that produced them. Multiple findings can come from
+one brief. The codes let reviewers find the saved work.
+
+  Approach                              Findings   Briefs   Decision
+  A00  One slot per eligible source         3        3      Skip as default
+  A01  Current Phase 1 workflow             3        3      Keep as baseline
+  A02  Prioritize strongest evidence        5        4      Retest
+  A03  Use only the rival-first method      5        5      Pilot the check
+  A04  Check missing prerequisites first    4        3      Use as a check
+  A05  Build rival predictions in pairs     5        3      Use selectively
+  A06  Rescue a part of a failed strategy   0        0      Needs evidence
+  A07  Resolve the most decisive unknown    2        2      Use when blocked
+
+A00 and A01 both documented Aznar, the Bollinger example and the opening
+breakout script. They received credit for the same findings. A00's source
+allocation rule added no verified finding over the baseline. A03 covered
+five briefs with six calls and 13,754 output words versus A00's six calls
+and 15,019 words. This triggered four more approaches, A04 through A07.
+That meets the lower end of the requested four-to-eight fallback.
+
+A02, A03 and A05 each produced five accepted findings. A03 covered the
+most briefs. Its five were tests of how to interpret rules. A02 produced four
+source findings and one interpretation test. A05 drew three of its five
+findings from Aznar alone. These are different accomplishments. Only A01
+and A03 were compared on the later briefs. A02 remains an open question.
+
+The four additional approaches changed the order of work and how effort
+was allocated. They reused methods from the same nine-method set. The
+study did not establish four independent new sets of research methods.
+
+
+THE NINE INDIVIDUAL METHODS
+========================================================================
+
+Each method received six development assignments. The count excludes the
+deliberate stop case. These results apply only to the supplied material.
+
+  Code  Accepted   Method and recommended use
+
+  M01      1       Read and reproduce inspectable code. Use it to check
+                   the exact rules and the times at which they apply.
+  M02      0       Generate ideas without sources. Keep ideas provisional
+                   until their assumptions and inputs can be verified.
+  M03      1       Reproduce a published effect. First check the original
+                   data, population and timing. Label any changes.
+  M04      2       Start with a reason a price might move. Test this
+                   method on assignments to create a strategy from scratch.
+  M05      1       Extract discretionary rules. Require examples showing
+                   when to act, when to abstain and what happens at a tie.
+  M06      0       Recover a useful part of a failed strategy. Identify
+                   what worked and why the full strategy failed.
+  M07      1       Transfer a result in steps. Change one assumption at a
+                   time so the team can identify where the transfer fails.
+  M08      3       Start with a rival explanation. Best supported for
+                   designing a test that could expose a wrong assumption.
+  M09      1       Check execution first. Use it to identify impossible
+                   fills, missing price data or prohibitive trading costs.
+
+Seven of the ten accepted method results came from one Bollinger example
+(D04). Five methods earned their only positive result there. Removing
+that single example leaves M08 with two, M04 with one and all others
+with zero. That concentration makes a universal ranking unreliable.
+
+The three M08 results concerned Aznar, the Bollinger example and an
+opening-range script. In the third case a branch described as short
+negated the share count twice. The code therefore requested a positive
+quantity. A faithful translation must disclose this conflict. Correcting
+the sign changes behavior and requires a separately tested version.
+
+
+THE EIGHT SOURCE LANES
+========================================================================
+
+A lane identifies where information came from. A method describes how
+the researcher used it. The same source can support several methods.
+
+  Lane  Evidence source           When it earns a place
+
+  L01   Inspectable code          Version, permission and dependencies
+                                  are known. Check code against comments.
+  L02   Model-generated ideas     Useful for proposing an idea. Confirm
+                                  factual claims independently.
+  L03   Primary studies           Recover the actual population, timing,
+                                  comparison and assumptions.
+  L04   User rules and settings   Preserve the user's intended behavior
+                                  and resolve conflicts with defaults.
+  L05   Practitioner examples     Check how ambiguous cases are handled.
+                                  Ask for counterexamples and boundaries.
+  L06   Venue or event records    Verify what was knowable and tradable
+                                  at the moment of the decision.
+  L07   Prior internal results    Reuse a component only with evidence
+                                  from a documented previous failure.
+  L08   Original design           State which rules are new and what
+                                  observation would cause rejection.
+
+Only L01, L04, L07 and L08 appeared as labels on A00's nine proposals.
+A label records a source considered, even on a rejected proposal. Other
+approaches used additional sources. The experiment never isolated the
+incremental contribution of all eight lanes.
+
+Let each source earn a proposal through evidence. L06 lacked the
+necessary historical records. L07 lacked a documented gold failure with
+a supported component. L02 had no verified tool isolation. The value of
+these lanes remains unresolved. No replacement lane was proven superior.
+
+
+WHAT THE ORIGINAL INSTRUCTION STILL NEEDS
+========================================================================
+
+Four gaps still prevent adoption across strategies.
+
+  * All assignments targeted gold. Thirteen of eighteen explicitly asked
+    researchers to extract rules and assess how they would transfer.
+    None focused on creating a strategy from scratch. Some assignments
+    shared software, including Hummingbot in selection and confirmation.
+  * All approaches correctly stopped on their assigned planned blocker.
+    The cases tested missing broker coverage, a missing second price
+    series and an indicator without a complete trading rule. A system
+    that always refused could also avoid false approvals. We need cases
+    where a correct, complete answer is known to be possible.
+  * The original goal was complete strategies per unit of effort. The
+    archive recorded calls and words. It lacks verified resource costs,
+    tool use and token counts. Shorter answers may still cost more.
+  * No full strategy qualified for either planned round of revisions.
+    There was no controlled test of replacing a weak method or source
+    and measuring the effect on a revised strategy.
+
+The next comparison should answer a smaller, decisive question first.
+Does requiring the explicit disagreement test improve the current process
+without reducing faithful translations or increasing false approvals?
+
+  A   Current Phase 1 instructions, unchanged.
+  B   Same instructions plus a required disagreement case and a case
+      where the rules agree. The researcher must show why each can occur.
+  C   Strongest evidence first (A02), if a third comparison fits.
+
+Give every approach the same new assignments, information, output fields
+and time and token limits. Record actual resource use. Have reviewers who
+cannot see the approach name grade source findings, tests and strategies
+separately. Change only the research instruction under comparison.
+
+Use separate groups for executable code translation, discretionary rule
+translation and original creation. Cover multiple markets and execution
+styles. Include complete, independently solvable examples as well as
+missing inputs, misleading duplicates and impossible fills. Hold entire
+source families back for the final check. Keep the eighteen used cases
+for development. The next final group must be new.
+
+For translation, compare decisions and order sequences with independently
+prepared examples. Record any invented or changed behavior. For creation,
+count distinct, fully specified ideas that can actually be tested. For
+both, track correct stops, missed solvable cases, complete candidates per
+measured hour and how often a batch reaches three distinct candidates.
+Keep the final trading-data holdout separate.
+
+Before starting, set the minimum worthwhile improvement, sample size,
+uncertainty rule and stopping budget. Adopt a change only if it clears
+that threshold on new families, preserves the existing safeguards and
+does not trade away performance on one task to improve another. If it
+helps only one task, restrict it to that task. If the evidence is weak,
+keep the current process. A separate approved Phase 2 comparison must
+establish trading results before any Phase 3 handoff.
+
+
+EVIDENCE AND CHECKS
+========================================================================
+
+Review basis    StrategyLab handoff of 15 November 2026 and the saved
+                GOLD comparison of 16–17 November 2026.
+Study revision  1898e77a018d53cc41ca1eceacde9337ebb9621b
+Local archive   artifacts/strategy-development/gold-methods-20261116/
+
+I replayed the five saved scoring stages in an isolated temporary copy.
+All five summaries matched exactly and all 1,656 input hashes checked out.
+I also verified the 131 saved response hashes and that the Phase 1 prompt
+and operator used in the study match the current working copies. This
+reproduces the scoring of the saved responses. Generating fresh responses
+could give different results.
+
+The 131 calls include five original responses excluded after a source
+mapping error. The 126 retained comparisons comprise 54 method runs,
+48 development runs of full approaches, 12 selection runs and 12 final
+runs. They produced 207 judged records across the same eighteen briefs.
+One retained method run (D05/M03) reported a file read outside the
+allowed list and received no positive credit. Actual access could not
+be independently verified for the other 125. This limits claims about
+what a model can do without reading a source.
+
+To check the findings in the local archive, start with REPORT.md and
+RESULTS.json. CASES.csv lists the assignments. TRIALS.csv links each run
+to its saved answer. The scoring rules are in protocol/rubric.json.
+The additional ratings table uses mechanical/summary_selection.json and
+mechanical/summary_confirmation.json. For each of S01–S05 and C01–C05,
+take the highest proposal score in each of the four dimensions for each
+approach. Count scores of 2. The third row uses control_falsifier.
+I checked all 72 workflow results against the accepted findings in
+control/root_*adjudications.jsonl. The separate exclusion records explain
+why some accurate fragments did not qualify as complete findings.
+
+Phase requirements under agents/translation and generation/
+  agents/codex_phase_operator.md
+  whitebox/01_research.md
+  whitebox/02_approach_trials.md
+  whitebox/03_base_strategy.md
+
+Related records under agentic/research/
+  phase1-3-fork-handoff-2026-11-15.md
+  phase1-phase2-quality-audit-2026-10-29.md
