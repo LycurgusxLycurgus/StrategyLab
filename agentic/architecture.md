@@ -1,5 +1,9 @@
 # StrategyLab evidence architecture and handoff map
 
+## Repository collaboration
+
+Before publishing, follow the [shared Git workflow](../README.md#git-workflow-for-contributors-and-agents). Use LycurgusxLycurgus/StrategyLab as origin. Push clean, validated changes directly to the shared default branch. For integration conflicts preserve the committed branch and open a PR for the other collaborator to resolve. The [VPS research handoff](research/StrategyLab-v1-VPS-handoff.md) explains how to resume offline optimization.
+
 ## Research-quality and return-loop correction — 2026-10-29
 
 Current operator/Phase 1/2 contracts supersede earlier smaller-batch readiness

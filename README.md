@@ -2,6 +2,17 @@
 
 StrategyLab's new default is Python2Pine: create or translate an executable Python reference first, check its meaning and data, freeze a baseline, and research changes under explicit authorization. Pine and TradingView are a late selected-target corroboration step, not a prerequisite for creating a strategy. Existing Pine-first lineages remain available as `legacy_pine_v1`; they are not silently migrated. The migration rationale is in [`agentic/reference-first-migration-plan.md`](agentic/reference-first-migration-plan.md), and the phase contract is [`agents/translation and generation/agents/codex_phase_operator.md`](agents/translation%20and%20generation/agents/codex_phase_operator.md).
 
+## Git workflow for contributors and agents
+
+Use [LycurgusxLycurgus/StrategyLab](https://github.com/LycurgusxLycurgus/StrategyLab) as `origin` for both fetch and push. Target its default branch, currently `master`. Use `main` if the shared repository switches to it.
+
+1. Fetch the shared default branch before starting and immediately before publishing. Check the working tree, outgoing commits and diff. Isolate unrelated work and private data. Commit only the intended changes on a clean base or a separate worktree.
+2. When the changes integrate cleanly, validate the combined result and push directly to the shared default branch with a normal fast-forward push. Verify the published commit. If another push wins the race, fetch again and repeat the check. Never force-push or overwrite another contributor's work.
+3. When integration conflicts, leave the resolution to the other collaborator. Preserve the original committed change on a separate branch, push that branch and open a ready-for-review PR against the shared default branch. Identify the conflicting paths, intended behavior, base and head commits, and test status. Do not commit conflict markers, silently choose a side or merge that PR yourself.
+4. If permissions or branch protection prevent a clean direct push, report the restriction and use a PR when permitted. Keep failed validation separate from merge conflicts and fix or report it before publishing.
+
+For offline research on an existing VPS bot, see the [StrategyLab 1.0 handoff](agentic/research/StrategyLab-v1-VPS-handoff.md).
+
 ## Strategy Research Lifecycle
 
 The active research sequence is systematic and Python-reference-first. Define
