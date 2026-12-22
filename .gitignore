@@ -50,3 +50,10 @@ mergefull1.txt
 issues.txt
 prev-convo.txt
 tv_constitution-codex-v2.md
+
+# Private research packages, vendor histories and broker exports
+/.private-research/
+/temporary/
+/artifacts/exness_mtf/
+/artifacts/exness_strategy/
+/strategies/*_observed.json

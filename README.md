@@ -13,6 +13,10 @@ Use [LycurgusxLycurgus/StrategyLab](https://github.com/LycurgusxLycurgus/Strateg
 
 For offline research on an existing VPS bot, see the [StrategyLab 1.0 handoff](agentic/research/StrategyLab-v1-VPS-handoff.md).
 
+### Private research files
+
+Keep local handoffs and checksum inventories under `.private-research/`. Keep broker snapshots, account-specific settings, native tester receipts and licensed market data out of commits. For machine-specific modules outside ignored directories, add their exact paths to `.git/info/exclude` before copying them. Check `git ls-files` as well as `git check-ignore -v`. Ignore rules do not protect files already tracked or earlier commits. Review the staged diff and all outgoing commits before pushing. A fresh clone requires its own authorized data copies to reproduce offline research.
+
 ## Strategy Research Lifecycle
 
 The active research sequence is systematic and Python-reference-first. Define
